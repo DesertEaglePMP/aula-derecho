@@ -192,7 +192,7 @@ Ley 31143::Extendió los topes del BCRP a ciertos créditos del sistema financie
 > e) No se debe
 >
 > > [!success]- Ver respuesta
-> > **a)** Es igual a la renta que devenguen o, a falta de ella, al interés legal. Cotización de cierre.
+> > **a)** Es igual a la renta que devenguen o, a falta de ella, al interés legal. Si se aplica el interés legal, el valor del título se fija por su cotización en bolsa o, en su defecto, por su valor en plaza al día siguiente del vencimiento.
 
 > [!question] Pregunta 9
 > **El pacto de capitalización de intereses al momento de contraer la obligación (art. 1249):**

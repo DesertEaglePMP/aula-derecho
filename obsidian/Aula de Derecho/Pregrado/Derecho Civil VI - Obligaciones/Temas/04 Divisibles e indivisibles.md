@@ -34,7 +34,7 @@ mindmap
     Incumplimiento · 1180
       Se resuelve en indemnizar
       Cada deudor debe el íntegro, salvo el que estuvo dispuesto a cumplir: solo su porción
-      Remisión a normas de la solidaridad · 1181
+      Remisión a los arts. 1184, 1188, 1192 a 1194, 1196 a 1199, 1203 y 1204 de la solidaridad · 1181
 ```
 
 ## Esquema
@@ -56,7 +56,7 @@ mindmap
 - **Incumplimiento (1180)**
   - Se resuelve en indemnizar
   - Cada deudor debe el íntegro, salvo el que estuvo dispuesto a cumplir: solo su porción
-  - Remisión a normas de la solidaridad (1181)
+  - Remisión a los arts. 1184, 1188, 1192 a 1194, 1196 a 1199, 1203 y 1204 de la solidaridad (1181)
 
 ## Cuadro comparativo
 | Criterio | Divisible | Indivisible | Solidaria |

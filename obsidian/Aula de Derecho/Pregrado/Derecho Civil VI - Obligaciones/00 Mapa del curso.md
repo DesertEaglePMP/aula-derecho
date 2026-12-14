@@ -75,7 +75,7 @@ mindmap
 - Cambiar plazo, lugar o tasa no nova. *(1279)*
 - Compensación prohibida con bienes depositados, en comodato, despojados o créditos inembargables. *(1290)*
 - Culpa leve: solo daño previsible; dolo y culpa inexcusable: todo daño directo. La culpa leve se presume. *(1321, 1329)*
-- Más de dos cuotas impagas: se acelera el saldo. *(1323)*
+- Tres cuotas impagas, sucesivas o no: se acelera el saldo. *(1323)*
 - Mora: regla, intimación; cuatro casos automáticos. En recíprocas, nadie está en mora hasta que el otro cumpla. *(1333, 1335)*
 - Pena moratoria: pena más cumplimiento; compensatoria: la sustituye; reducible si es excesiva. *(1341, 1342, 1346)*
 

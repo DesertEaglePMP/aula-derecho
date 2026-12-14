@@ -18,7 +18,7 @@ mindmap
   root((Obligaciones de hacer))
     Cumplimiento
       Plazo y modo pactados; si no, los que exigen la naturaleza o las circunstancias · 1148
-      Puede ejecutarlo un tercero, salvo pacto, intuitu personae o ley · 1149
+      Puede ejecutarlo un tercero, salvo que del pacto o de las circunstancias resulte que el deudor fue elegido por sus cualidades personales · 1149
       Sin plazo: exigible de inmediato · 1240
     Inejecución total con culpa · 1150
       1 - Ejecución forzada, sin violencia sobre la persona
@@ -39,7 +39,7 @@ mindmap
 ## Esquema
 - **Cumplimiento**
   - Plazo y modo pactados; si no, los que exigen la naturaleza o las circunstancias (1148)
-  - Puede ejecutarlo un tercero, salvo pacto, intuitu personae o ley (1149)
+  - Puede ejecutarlo un tercero, salvo que del pacto o de las circunstancias resulte que el deudor fue elegido por sus cualidades personales (1149)
   - Sin plazo: exigible de inmediato (1240)
 - **Inejecución total con culpa (1150)**
   - 1. Ejecución forzada, sin violencia sobre la persona
@@ -93,7 +93,7 @@ flowchart TD
 ## Fichas de recuerdo activo
 #flashcards/obligaciones/hacer
 
-¿Cuándo no puede ejecutar la prestación un tercero? (1149)::Cuando del pacto o de las circunstancias resulta que el deudor fue elegido por sus cualidades personales (intuitu personae), o la ley lo impide.
+¿Cuándo no puede ejecutar la prestación un tercero? (1149)::Cuando del pacto o de las circunstancias resulta que el deudor fue elegido por sus cualidades personales (intuitu personae). El 1149 no menciona otra excepción.
 
 Las tres opciones del 1150::1) Ejecución forzada, salvo violencia contra la persona. 2) Ejecución por tercero a costa del deudor. 3) Dejar sin efecto la obligación. Más daños (1152).
 
@@ -130,7 +130,7 @@ Imposibilidad sin culpa (1156)::Se resuelve y el deudor devuelve lo recibido: el
 > e) El tercero carece de interés en el cumplimiento
 >
 > > [!success]- Ver respuesta
-> > **a)** Del pacto o de las circunstancias resulta que el deudor fue elegido por sus cualidades personales. Art. 1149. El asentimiento del acreedor no es la regla: la sustitución se permite salvo pacto, intuitu personae o ley.
+> > **a)** Del pacto o de las circunstancias resulta que el deudor fue elegido por sus cualidades personales. Art. 1149: la prestación puede ejecutarla persona distinta del deudor, «a no ser que del pacto o de las circunstancias resultara que éste fue elegido por sus cualidades personales». No exige asentimiento del acreedor.
 
 > [!question] Pregunta 3
 > **Ante la inejecución total por culpa del deudor, ¿cuál NO es una de las opciones del art. 1150?**

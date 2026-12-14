@@ -31,7 +31,7 @@ mindmap
       Culpa leve: solo el previsible al contraer la obligación
       Daño moral · 1322; valoración equitativa si no se prueba el monto · 1332
     Supuestos especiales
-      Más de dos cuotas impagas, sucesivas o no: se acelera el saldo · 1323
+      Tres cuotas impagas, sucesivas o no: se dan por vencidas las pendientes y se exige el saldo, salvo pacto · 1323
       Deudas de dinero: interés legal desde la mora sin probar daño · 1324
       Responde por los terceros de los que se vale · 1325
     Reducción y nulidad
@@ -60,7 +60,7 @@ mindmap
   - Culpa leve: solo el previsible al contraer la obligación
   - Daño moral (1322); valoración equitativa si no se prueba el monto (1332)
 - **Supuestos especiales**
-  - Más de dos cuotas impagas, sucesivas o no: se acelera el saldo (1323)
+  - Tres cuotas impagas, sucesivas o no: se dan por vencidas las pendientes y se exige el saldo, salvo pacto (1323)
   - Deudas de dinero: interés legal desde la mora sin probar daño (1324)
   - Responde por los terceros de los que se vale (1325)
 - **Reducción y nulidad**
@@ -116,7 +116,7 @@ Diferencia de resarcimiento por factor (1321)::Dolo y culpa inexcusable: todo da
 
 ¿Qué culpa se presume? (1329)::La culpa leve. Dolo y culpa inexcusable los prueba el acreedor (1330).
 
-Aceleración de cuotas (1323)::Si se incumplen más de dos cuotas, sucesivas o no, el acreedor puede exigir el saldo, salvo pacto.
+Aceleración de cuotas (1323)::El incumplimiento de tres cuotas, sucesivas o no, permite al acreedor exigir el pago inmediato del saldo, dándose por vencidas las cuotas pendientes, salvo pacto en contrario.
 
 Pactos de exoneración (1328)::Nula toda estipulación que excluya o limite la responsabilidad por dolo o culpa inexcusable del deudor o de sus auxiliares.
 
@@ -240,11 +240,11 @@ Causalidad contractual (1321)::Consecuencias inmediatas y directas, frente a la 
 > a) La mitad de las cuotas
 > b) Tres cuotas sucesivas, exclusivamente
 > c) Una cuota
-> d) Más de dos cuotas, sucesivas o no
+> d) Tres cuotas, sucesivas o no
 > e) Dos cuotas sucesivas
 >
 > > [!success]- Ver respuesta
-> > **d)** Más de dos cuotas, sucesivas o no. Salvo pacto en contrario.
+> > **d)** Tres cuotas, sucesivas o no. Salvo pacto en contrario.
 
 > [!question] Pregunta 12
 > **Las obligaciones de dar sumas de dinero devengan, desde la mora (art. 1324):**

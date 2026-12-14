@@ -25,7 +25,7 @@ mindmap
       Elige el deudor, salvo que se atribuya al acreedor o a un tercero · 1162
       No se elige parte de una y parte de otra · 1162
       Plazo para elegir: 1144
-      Se elige ejecutando · solo el deudor o declarando; es irrevocable · 1163
+      Se elige ejecutando una prestación o declarando la elección comunicada a la otra parte · 1163; la doctrina la tiene por irrevocable · 1145 por analogía
       Prestaciones periódicas: la elección vale para los siguientes períodos · 1164
     Alternativas: imposibilidad
       Elige el deudor · 1165: todas por su culpa, indemniza la última que se hizo imposible; algunas, elige entre las subsistentes; todas sin culpa, se extingue
@@ -49,7 +49,7 @@ mindmap
   - Elige el deudor, salvo que se atribuya al acreedor o a un tercero (1162)
   - No se elige parte de una y parte de otra (1162)
   - Plazo para elegir: 1144
-  - Se elige ejecutando (solo el deudor) o declarando; es irrevocable (1163)
+  - Se elige ejecutando una prestación o declarando la elección comunicada a la otra parte (1163); la doctrina la tiene por irrevocable (1145 por analogía)
   - Prestaciones periódicas: la elección vale para los siguientes períodos (1164)
 - **Alternativas: imposibilidad**
   - Elige el deudor (1165): todas por su culpa, indemniza la última que se hizo imposible; algunas, elige entre las subsistentes; todas sin culpa, se extingue
@@ -115,7 +115,7 @@ Principio del 1161::Unidad de pago: el obligado alternativamente a varias presta
 
 ¿Quién elige en la alternativa?::El deudor, salvo que se atribuya al acreedor o a un tercero (1162). Plazo según el 1144.
 
-¿Cómo se elige y cuándo es irrevocable? (1163)::Ejecutando (solo si elige el deudor) o con declaración comunicada. Es irrevocable.
+¿Cómo se elige? (1163)::Ejecutando una de las prestaciones (en la práctica, solo si elige el deudor) o con declaración comunicada a la otra parte, o a ambas si elige un tercero o el juez. El 1163 no dice «irrevocable»: la irrevocabilidad la toma la doctrina del 1145.
 
 Todas las alternativas se pierden por culpa del deudor que elegía::Indemniza el valor de la última que se hizo imposible (1165.1).
 
@@ -181,7 +181,7 @@ Duda entre alternativa y facultativa (1171)::Se presume facultativa. Favorece al
 > e) Puede revocarse dentro de 5 días
 >
 > > [!success]- Ver respuesta
-> > **a)** Es irrevocable. Art. 1163.
+> > **a)** Es irrevocable. El 1163 regula cómo se elige; la irrevocabilidad no está en su texto: la doctrina la extrae del 1145 («la elección es irrevocable luego de ejecutada la prestación», y la comunicada surte iguales efectos).
 
 > [!question] Pregunta 6
 > **En prestaciones periódicas, la elección hecha para un período (art. 1164):**
