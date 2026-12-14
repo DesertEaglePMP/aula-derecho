@@ -1,0 +1,243 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Pago indebido]{Pago indebido}
+\subtitle{C07 $\cdot$ Arts. 1267-1276 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Pago indebido: idea central}
+\begin{block}{Idea central en 30 segundos}Quien por \textbf{error de hecho o de derecho} paga lo que no debe puede \textbf{repetir} (1267). El \emph{accipiens} de \textbf{mala fe} responde agravado (interés legal o frutos desde el pago, pérdida por cualquier causa, 1269); el de \textbf{buena fe}, atenuado (frutos percibidos y pérdida solo en cuanto se enriqueció, 1271). El error \textbf{se presume} si se pagó lo nunca debido o lo ya pagado (1273). \textbf{Prescribe a los 5 años} del pago (1274). \textbf{No se repite}: deuda prescrita, deberes morales, fin inmoral o ilícito (1275).\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Pago indebido}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Concepto}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Condictio indebiti - 1267\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No es verdadero pago\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Fundamento: enriquecimiento sin causa};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Requisitos}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Entrega en pago\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Sin deuda\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Error de hecho o de derecho\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Sin causa que impida repetir};
+\node[mbox=mmC,anchor=north east] (L2) at ([yshift=-2.2mm]L1.south east) {\textbf{\footnotesize\textcolor{mmC!70!black}{Accipiens de mala fe}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Interés legal o frutos desde el pago - 1269\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pérdida por cualquier causa\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Enajenación - 1270};
+\node[mbox=mmD,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmD!70!black}{Accipiens de buena fe}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Frutos percibidos - 1271\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pérdida en cuanto se enriqueció\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Enajenación - 1272\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Exención: inutilizó título o garantías - 1268};
+\node[mbox=mmE,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{Prueba - 1273}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,El solvens prueba el error\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Se presume si nunca se debió o ya se pagó};
+\node[mbox=mmF,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{Prescripción - 5 años - 1274}}};
+\node[mbox=mmA,anchor=north west] (R3) at ([yshift=-2.2mm]R2.south west) {\textbf{\footnotesize\textcolor{mmA!70!black}{No se repite - 1275}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Deuda prescrita\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Deberes morales\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Fin inmoral o ilícito};
+\node[mbox=mmB,anchor=north west] (R4) at ([yshift=-2.2mm]R3.south west) {\textbf{\footnotesize\textcolor{mmB!70!black}{Hacer y no hacer - 1276}}};
+\path let \p1=(L0.north), \p2=(L2.south), \p3=(R4.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Pago indebido};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L2.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R3.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R4.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Pago indebido: buena fe vs. mala fe del que recibe}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.4cm] (S) at (-4.4,1.6) {\emph{Solvens}\\paga por\\error};
+\node[persona,minimum size=1.4cm,fill=warnorange!70] (A) at (0,1.6) {\emph{Accipiens}\\recibe lo\\no debido};
+\draw[flecha,line width=1.2pt] (S) -- node[etq,above]{pago indebido} (A);
+\draw[flecha,okgreen,line width=1.2pt] (A) to[bend right=35] node[etq,above]{acción de repetición (1267)\\prescribe a los \textbf{5 años} (1274)} (S);
+\node[cajav,text width=3.4cm,align=left] at (4.1,1.6) {\textbf{Requisitos:} 1) pago; 2) deuda inexistente o ya pagada; 3) \textbf{error} de hecho o de derecho. Se presume en el caso 2 (1273).};
+\node[cajar,text width=5cm,align=left,anchor=north] at (-2.75,0.15) {\textbf{Mala fe (1269-1270)}\\$\bullet$ Interés legal o frutos (percibidos y que debió percibir) desde el pago.\\$\bullet$ Responde por pérdida o deterioro \textbf{por cualquier causa}.\\$\bullet$ Si enajenó: restitución o valor, más indemnización, según el tercero (1270).};
+\node[cajav,text width=5cm,align=left,anchor=north] at (2.75,0.15) {\textbf{Buena fe (1271-1272)}\\$\bullet$ Restituye solo los frutos percibidos.\\$\bullet$ Responde por pérdida solo \textbf{en cuanto se enriqueció}.\\$\bullet$ Si enajenó: restituye el precio o cede la acción.};
+\node[caja,fill=white,text width=10.6cm,align=left] at (0,-2.85) {\textbf{No se repite (1275):} deuda prescrita, deberes morales o de solidaridad social, o lo pagado con fin inmoral o ilícito. \textbf{Art. 1268:} si el que recibió de buena fe inutilizó el título o dejó prescribir su acción, no restituye; el \emph{solvens} se dirige contra el verdadero deudor.};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Esquema de decisión}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.544in,minimum height=0.215in,text width=1.474in] (A) at (1.521,4.625) {Se pagó algo que no se debía};
+\node[fdia,minimum width=1.976in,minimum height=0.420in,text width=1.906in] (B) at (1.521,4.042) {\textbf{¿Fue deuda prescrita, deber moral\\o fin inmoral o ilícito? (1275)}};
+\node[fend,minimum width=2.756in,minimum height=0.340in,text width=2.686in] (NO) at (1.396,3.299) {No hay repetición\\(fin ilícito: va a la entidad de bienestar familiar)};
+\node[fdia,minimum width=2.027in,minimum height=0.295in,text width=1.957in] (C) at (3.924,3.299) {\textbf{¿Hubo error de hecho o de derecho?}};
+\node[fdia,minimum width=1.926in,minimum height=0.295in,text width=1.856in] (D) at (3.924,2.396) {\textbf{¿El accipiens actuó de buena fe?}};
+\node[fbox,minimum width=2.605in,minimum height=0.340in,text width=2.535in] (E) at (3.424,1.160) {Restituye + interés legal o frutos desde el pago\\+ pérdida por cualquier causa + perjuicios (1269)};
+\node[fdia,minimum width=2.280in,minimum height=0.420in,text width=2.210in] (F) at (4.910,1.681) {\textbf{¿Inutilizó el título, canceló garantías\\o dejó prescribir? (1268)}};
+\node[fend,minimum width=2.554in,minimum height=0.215in,text width=2.484in] (G) at (4.896,0.674) {Exento: el solvens va contra el verdadero deudor};
+\node[fbox,minimum width=1.948in,minimum height=0.340in,text width=1.878in] (H) at (7.271,0.674) {Restituye frutos percibidos; pérdida\\solo en cuanto se enriqueció (1271)};
+\node[fend,minimum width=1.847in,minimum height=0.215in,text width=1.777in] (P) at (3.521,0.125) {Plazo: 5 años desde el pago (1274)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.521,4.499) .. controls (1.521,4.470) and (1.521,4.438) .. (1.521,4.405);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.484,3.817) .. controls (1.474,3.759) and (1.462,3.694) .. (1.452,3.631);
+\node[elab] at (1.514,3.653) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.222,3.819) .. controls (2.562,3.718) and (2.966,3.598) .. (3.295,3.500);
+\node[elab] at (3.007,3.653) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.441,3.138) .. controls (3.385,3.101) and (3.335,3.056) .. (3.299,3.000) .. controls (3.219,2.875) and (3.216,2.790) .. (3.299,2.667) .. controls (3.300,2.664) and (3.302,2.661) .. (3.304,2.659);
+\node[elab] at (3.896,2.833) {Se presume si nunca se\\ debió\\ o ya se pagó (1273)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.316,3.138) .. controls (4.370,3.101) and (4.418,3.055) .. (4.451,3.000) .. controls (4.527,2.873) and (4.530,2.792) .. (4.451,2.667) .. controls (4.450,2.664) and (4.448,2.661) .. (4.446,2.659);
+\node[elab] at (4.569,2.833) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.741,2.231) .. controls (3.710,2.199) and (3.681,2.163) .. (3.660,2.125) .. controls (3.548,1.931) and (3.489,1.684) .. (3.458,1.491);
+\node[elab] at (3.979,2.069) {No (mala fe)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.138,2.233) .. controls (4.242,2.160) and (4.372,2.069) .. (4.495,1.983);
+\node[elab] at (4.500,2.069) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.441,0.970) .. controls (3.456,0.810) and (3.479,0.571) .. (3.497,0.390);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.907,1.454) .. controls (4.905,1.304) and (4.902,1.102) .. (4.899,0.943);
+\node[elab] at (4.944,1.160) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (5.416,1.457) .. controls (5.799,1.298) and (6.325,1.080) .. (6.718,0.917);
+\node[elab] at (6.632,1.160) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (6.284,0.494) .. controls (6.266,0.492) and (6.247,0.489) .. (6.229,0.486) .. controls (5.696,0.407) and (5.101,0.330) .. (4.606,0.269);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.104\linewidth}>{\raggedright\arraybackslash}p{0.465\linewidth}>{\raggedright\arraybackslash}p{0.364\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1267} & Repetición por error de hecho o de derecho &  \\
+\textbf{Art. 1268} & Exento quien de buena fe inutilizó el título, limitó garantías o dejó prescribir & El \emph{solvens} va contra el verdadero deudor \\
+\rowcolor{unschpale}\textbf{Art. 1269} & Mala fe: interés legal o frutos desde el pago; pérdida por cualquier causa & Salvo que pruebe que igual se perdía \\
+\textbf{Art. 1270} & Enajenación por \emph{accipiens} de mala fe: tres supuestos (tercero de mala fe; oneroso de buena fe; gratuito de buena fe) &  \\
+\rowcolor{unschpale}\textbf{Art. 1271} & Buena fe: frutos percibidos; pérdida en lo enriquecido & Excepción al 908 \\
+\textbf{Art. 1272} & Enajenación por \emph{accipiens} de buena fe &  \\
+\rowcolor{unschpale}\textbf{Art. 1273} & Prueba del error; presunción & \emph{Iuris tantum} \\
+\textbf{Art. 1274} & Prescribe a los \textbf{5 años} del pago & No 10 años (2001) \\
+\rowcolor{unschpale}\textbf{Art. 1275} & No hay repetición: prescrita, moral, ilícito & Lo ilícito va a la institución de bienestar familiar \\
+\textbf{Art. 1276} & Aplicación a hacer y no hacer & Restitución por equivalente \\
+\rowcolor{unschpale}\textbf{Art. 180} & Pago antes del plazo suspensivo: solo se repite si se ignoraba el plazo &  \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} Doble pago de factura (Lima)}Paga dos veces S/ 18,000; el proveedor lo sabe y usa el dinero.\end{block}
+\begin{exampleblock}{Solución}Error presumido; mala fe: restituye S/ 18,000 + interés legal desde el 2.\textsuperscript{o} pago + perjuicios. Plazo: 5 años (1267, 1269, 1273, 1274).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Heredero que paga la deuda del tío (Piura)}Juan paga S/ 40,000 creyendo que era deuda de la herencia; era del tío. El banco levantó la hipoteca.\end{block}
+\begin{exampleblock}{Solución}El banco, de buena fe, canceló garantías: exento. Juan va contra el tío (1268).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Prescribe a los 10 años''} & \textbf{5 años} desde el pago (1274). \\
+\emph{``Si pagué una deuda prescrita por error, repito''} & no: obligación natural (1275). \\
+\rowcolor{badbg}\emph{``El de buena fe nunca responde por la pérdida''} & en cuanto se enriqueció (1271). \\
+\emph{``El solvens siempre prueba el error''} & se presume en ciertos casos (1273). \\
+\rowcolor{badbg}\emph{``Pagar antes del plazo siempre permite repetir''} & solo si se ignoraba el plazo (180). \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿En qué plazo prescribe la acción por pago indebido?\item ¿Cuándo se presume el error en el pago indebido?\item ¿Qué debe restituir el accipiens de mala fe?\item ¿Hasta dónde responde el accipiens de buena fe por la pérdida del bien?\item ¿En qué casos no hay repetición de lo pagado?\item ¿Cuándo queda exento de restituir el accipiens de buena fe?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿En qué plazo prescribe la acción por pago indebido?} & A los cinco años de efectuado el pago (1274). \\
+\textbf{¿Cuándo se presume el error en el pago indebido?} & Cuando se pagó lo que nunca se debió o lo ya pagado (1273); el accipiens puede probar liberalidad u otra causa. \\
+\rowcolor{unschpale}\textbf{¿Qué debe restituir el accipiens de mala fe?} & Lo recibido más el interés legal (si son capitales) o los frutos percibidos o que debió percibir desde el pago; responde por pérdida o deterioro por cualquier causa y por los perjuicios (1269). \\
+\textbf{¿Hasta dónde responde el accipiens de buena fe por la pérdida del bien?} & Solo en cuanto se hubiese enriquecido (1271). \\
+\rowcolor{unschpale}\textbf{¿En qué casos no hay repetición de lo pagado?} & Deuda prescrita, cumplimiento de deberes morales o de solidaridad social, o fin inmoral o ilícito (1275). \\
+\textbf{¿Cuándo queda exento de restituir el accipiens de buena fe?} & Si creyendo cobrar un crédito legítimo inutilizó el título, limitó o canceló garantías o dejó prescribir la acción contra el verdadero deudor (1268). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1267-1276.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

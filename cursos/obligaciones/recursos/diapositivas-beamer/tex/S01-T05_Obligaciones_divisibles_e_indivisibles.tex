@@ -1,0 +1,263 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Obligaciones divisibles e indivi\ldots{}]{Obligaciones divisibles e indivisibles}
+\subtitle{T05 $\cdot$ Arts. 1172-1181 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Obligaciones divisibles e indivisibles: idea central}
+\begin{block}{Idea central en 30 segundos}Solo existen si hay \textbf{varios acreedores o deudores} (con uno y uno rige la integridad, 1220). \textbf{Divisible}: cada uno pide o paga \textbf{su parte}, presumida igual (1173). \textbf{Indivisible} (por ley, naturaleza o pacto, 1175): cualquiera exige \textbf{todo} a cualquiera, pero el deudor paga \textbf{a todos juntos o a uno que garantice} (1176). La indivisibilidad \textbf{pasa a los herederos} (1177); la solidaridad no.\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Divisibilidad}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Presupuesto}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pluralidad de sujetos\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Si no, integridad - 1220};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Divisibles - 1172 a 1174}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Cada uno su parte\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Partes iguales - 1173\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Sin beneficio de división - 1174};
+\node[mbox=mmC,anchor=north east] (L2) at ([yshift=-2.2mm]L1.south east) {\textbf{\footnotesize\textcolor{mmC!70!black}{Indivisibles - 1175}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Por ley\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Por naturaleza\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Por pacto};
+\node[mbox=mmD,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmD!70!black}{Efectos de la indivisibilidad}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Exigir todo a cualquiera - 1176\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pagar a todos o a uno con garantía\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pasa a herederos - 1177\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Consolidación - 1178\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Novación y otros - 1179\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Indemnización - 1180\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Remisión a solidaridad - 1181};
+\path let \p1=(L0.north), \p2=(L2.south), \p3=(R0.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Divisibilidad};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L2.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Divisible vs. indivisible: quién paga, quién cobra}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+% divisible
+\node[font=\small\bfseries\sffamily,text=unsch] at (-3.1,2.25) {DIVISIBLE (1172-1174)};
+\node[persona] (A) at (-3.1,1.25) {Acreedor\\S/ 9000};
+\foreach \i/\x in {1/-4.6,2/-3.1,3/-1.6}{\node[persona,fill=unschlight,text=unschdark,minimum size=.95cm] (d\i) at (\x,-0.6) {D\i}; \draw[flecha] (d\i) -- node[etq]{S/ 3000} (A);}
+\node[caja,text width=4.9cm] at (-3.1,-1.95) {Cada uno paga \textbf{su parte}; se presume igual (1173). La insolvencia de uno la sufre el acreedor.};
+% indivisible
+\node[font=\small\bfseries\sffamily,text=warnorange] at (3.1,2.25) {INDIVISIBLE (1175-1181)};
+\node[persona,fill=warnorange!60] (B) at (3.1,1.25) {Acreedor\\un auto};
+\foreach \i/\x in {1/1.6,2/3.1,3/4.6}{\node[persona,fill=warnbg,text=warnorange,minimum size=.95cm] (e\i) at (\x,-0.6) {D\i};}
+\draw[flecha,warnorange,line width=1.2pt] (B) -- node[etq]{exige\\el todo} (e2);
+\draw[flecha,warnorange,dashed] (B) -- (e1); \draw[flecha,warnorange,dashed] (B) -- (e3);
+\node[cajan,text width=4.9cm] at (3.1,-1.95) {Cualquiera exige \textbf{todo} a cualquiera; el deudor paga \textbf{a todos juntos o a uno que garantice} (1176). Pasa a herederos (1177).};
+\draw[dashed,gray] (0,2.4) -- (0,-2.6);
+\node[caja,fill=white,text width=10.8cm,align=left] at (0,-3.25) {\textbf{Regla previa:} con un solo acreedor y un solo deudor no hay divisibilidad que valga: rige la \textbf{integridad} del pago (1220). La indivisibilidad viene de la ley, la naturaleza o el pacto (1175).};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Calificar en tres pasos}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.847in,minimum height=0.215in,text width=1.777in] (A) at (1.042,3.764) {¿Hay varios acreedores o deudores?};
+\node[fend,minimum width=1.746in,minimum height=0.215in,text width=1.676in] (Z) at (0.889,3.083) {No hay tema: pago íntegro (1220)};
+\node[fdia,minimum width=1.573in,minimum height=0.420in,text width=1.502in] (B) at (2.681,3.083) {\textbf{¿Pactaron indivisibilidad\\o la impone la ley?}};
+\node[fbox,minimum width=0.685in,minimum height=0.215in,text width=0.616in] (IND) at (2.625,0.736) {INDIVISIBLE};
+\node[fdia,minimum width=1.673in,minimum height=0.420in,text width=1.603in] (C) at (3.389,2.306) {\textbf{¿La prestación es divisible\\por naturaleza?}};
+\node[fdia,minimum width=1.623in,minimum height=0.420in,text width=1.553in] (D) at (4.347,1.528) {\textbf{¿Se puede dividir entre el\\número de sujetos?}};
+\node[fend,minimum width=2.150in,minimum height=0.215in,text width=2.080in] (DIV) at (4.347,0.736) {DIVISIBLE: cada uno su parte (1172-1173)};
+\node[fend,minimum width=2.302in,minimum height=0.340in,text width=2.232in] (E) at (2.625,0.188) {Cualquiera exige todo a cualquiera;\\se paga a todos o a uno con garantía (1176)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.015,3.636) .. controls (0.996,3.557) and (0.971,3.447) .. (0.948,3.348);
+\node[elab] at (1.069,3.472) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.323,3.638) .. controls (1.515,3.562) and (1.777,3.457) .. (2.019,3.361);
+\node[elab] at (1.910,3.472) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.586,2.858) .. controls (2.546,2.760) and (2.506,2.640) .. (2.486,2.528) .. controls (2.433,2.221) and (2.516,1.389) .. (2.571,1.000);
+\node[elab] at (2.535,1.917) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.878,2.861) .. controls (2.944,2.790) and (3.020,2.710) .. (3.092,2.634);
+\node[elab] at (3.153,2.694) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.625,0.607) .. controls (2.625,0.579) and (2.625,0.549) .. (2.625,0.517);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.997,2.083) .. controls (2.874,1.997) and (2.752,1.885) .. (2.681,1.750) .. controls (2.559,1.520) and (2.561,1.216) .. (2.583,1.005);
+\node[elab] at (3.076,1.528) {No (un auto, un\\ caballo)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.656,2.083) .. controls (3.750,2.009) and (3.857,1.925) .. (3.959,1.845);
+\node[elab] at (4.201,1.917) {Sí (dinero)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.731,1.305) .. controls (3.638,1.270) and (3.545,1.233) .. (3.458,1.194) .. controls (3.284,1.117) and (3.097,1.019) .. (2.944,0.934);
+\node[elab] at (3.896,1.083) {No (5 botellas / 2\\ deudores)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.347,1.305) .. controls (4.347,1.211) and (4.347,1.100) .. (4.347,1.001);
+\node[elab] at (4.396,1.083) {Sí};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.105\linewidth}>{\raggedright\arraybackslash}p{0.468\linewidth}>{\raggedright\arraybackslash}p{0.361\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1172} & Cada acreedor pide su parte; cada deudor paga la suya & Supone pluralidad \\
+\textbf{Art. 1173} & Se presume división en partes iguales; créditos independientes & \emph{Iuris tantum}; aplica a mancomunadas (1182) \\
+\rowcolor{unschpale}\textbf{Art. 1174} & No oponen beneficio de división: heredero encargado, poseedor de la cosa, adquirente del bien en garantía &  \\
+\textbf{Art. 1175} & Indivisible por ley, naturaleza o modo de constitución & El pacto puede hacer indivisible lo divisible \\
+\rowcolor{unschpale}\textbf{Art. 1176} & Cualquiera exige el todo; el deudor paga a todos o a uno con garantía & Contrasta con 1185 (solidaridad: paga a cualquiera) \\
+\textbf{Art. 1177} & La indivisibilidad opera frente a herederos & La solidaridad no (1187) \\
+\rowcolor{unschpale}\textbf{Art. 1178} & Consolidación con un deudor: no extingue para los demás & Reembolsar o garantizar su parte \\
+\textbf{Art. 1179} & Novación (y compensación, condonación, transacción) con un acreedor & Los demás exigen reembolsando su parte \\
+\rowcolor{unschpale}\textbf{Art. 1180} & Se resuelve en indemnizar; cada deudor por el íntegro & Salvo los dispuestos a cumplir: solo su porción \\
+\textbf{Art. 1181} & Remite a los arts. 1184, 1188, 1192-1194, 1196-1199, 1203 y 1204 & Si es indivisible y solidaria: solidaridad + 1177 \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro: Indivisibilidad vs solidaridad}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.193\linewidth}>{\raggedright\arraybackslash}p{0.371\linewidth}>{\raggedright\arraybackslash}p{0.371\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Criterio}} & \textcolor{unsch}{\textbf{Indivisibilidad}} & \textcolor{unsch}{\textbf{Solidaridad}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Depende de} & La \textbf{prestación} (ley, naturaleza, pacto) & La \textbf{forma de obligarse} (ley o título expreso) \\
+\textbf{¿Se presume?} & No: rige la divisibilidad & No (1183) \\
+\rowcolor{unschpale}\textbf{Exigir el todo} & Cualquiera a cualquiera (1176) & Cualquiera a cualquiera (1186) \\
+\textbf{¿A quién paga el deudor?} & A todos juntos o a uno que garantice (1176) & A cualquier acreedor (1185) \\
+\rowcolor{unschpale}\textbf{Herederos} & \textbf{Pasa} a los herederos (1177) & \textbf{No} pasa: se divide (1187) \\
+\textbf{Incumplimiento} & Se resuelve en indemnizar; los dispuestos a cumplir solo su porción (1180) & Todos deben el valor; daños solo los culpables (1195) \\
+\rowcolor{unschpale}\textbf{Consolidación / novación con uno} & No extingue para los demás; reembolso o garantía (1178-1179) & Sobre el todo libera a todos (1188); consolidación solo su parte (1191) \\
+\textbf{Relaciones internas} & Remisión al 1203 (1181) & Partes iguales (1203) \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} El auto de los tres hermanos (Chiclayo)}Tres hermanos deben entregar una camioneta de S/ 60,000; el comprador demanda a uno.\end{block}
+\begin{exampleblock}{Solución}Indivisible por naturaleza: se le exige toda; luego repite contra los otros (1175, 1176, 1181 $\rightarrow$ 1203).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} El padre acreedor muere}El comprador era el padre de un hermano, su único heredero.\end{block}
+\begin{exampleblock}{Solución}Consolidación en el hijo: no extingue para los otros dos. Solo puede exigir la camioneta reembolsando o garantizando el valor de su propia parte como codeudor, S/ 20,000 (1178).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Caso 3 \textperiodcentered{} Préstamo de S/ 60,000 (Cusco)}Tres prestamistas prestan S/ 60,000 a dos prestatarios, sin pacto.\end{block}
+\begin{exampleblock}{Solución}Divisible y mancomunada: cada prestamista cobra S/ 10,000 a cada prestatario (1172, 1173, 1182).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``El dinero siempre es divisible''} & por pacto puede ser indivisible (1175). \\
+\emph{``Un solo deudor de prestación divisible puede pagar por partes''} & no: integridad (1220). \\
+\rowcolor{badbg}\emph{``En la indivisible se paga a cualquier acreedor''} & a todos o a uno que garantice (1176). \\
+\emph{``La indivisibilidad no pasa a herederos''} & sí pasa (1177). \\
+\rowcolor{badbg}\emph{``Si uno incumple, todos pagan el íntegro de los daños''} & los dispuestos a cumplir solo su porción (1180). \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Cuál es el presupuesto para hablar de obligaciones divisibles o indivisibles?\item ¿Cuáles son las tres fuentes de la indivisibilidad (1175)?\item En la obligación indivisible, ¿a quién puede pagar el deudor para liberarse?\item ¿La indivisibilidad pasa a los herederos?\item ¿Cómo se presume dividido el crédito o la deuda divisible?\item Si una obligación indivisible se incumple, ¿cuánto pagan los codeudores que estaban dispuestos a cumplir?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Cuál es el presupuesto para hablar de obligaciones divisibles o indivisibles?} & Pluralidad de acreedores o de deudores; con uno y uno rige la integridad del pago (1220). \\
+\textbf{¿Cuáles son las tres fuentes de la indivisibilidad (1175)?} & La ley, la naturaleza de la prestación y el modo en que fue considerada al constituirse (pacto). \\
+\rowcolor{unschpale}\textbf{En la obligación indivisible, ¿a quién puede pagar el deudor para liberarse?} & A todos los acreedores conjuntamente, o a uno si este garantiza a los demás el reembolso de su parte (1176). \\
+\textbf{¿La indivisibilidad pasa a los herederos?} & Sí (1177). La solidaridad no (1187). \\
+\rowcolor{unschpale}\textbf{¿Cómo se presume dividido el crédito o la deuda divisible?} & En partes iguales, como créditos o deudas distintos e independientes (1173). \\
+\textbf{Si una obligación indivisible se incumple, ¿cuánto pagan los codeudores que estaban dispuestos a cumplir?} & Solo su porción del valor de la prestación (1180). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1172-1181.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

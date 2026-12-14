@@ -1,0 +1,222 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Reconocimiento de las obligaciones]{Reconocimiento de las obligaciones}
+\subtitle{T07 $\cdot$ Art. 1205 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Reconocimiento de las obligaciones: idea central}
+\begin{block}{Idea central en 30 segundos}Acto \textbf{unilateral del deudor} que \textbf{admite} una obligación que ya existe. Es \textbf{declarativo}, no constitutivo: \textbf{no nova}. Por testamento o entre vivos; entre vivos, si la obligación exigía una forma, \textbf{en la misma forma}. Sirve para dar prueba, reemplazar un documento perdido e \textbf{interrumpir la prescripción} (1996.1).\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Reconocimiento - 1205}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Naturaleza}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Unilateral del deudor\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Declarativo, no constitutivo\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No es novación\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No es confirmación};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Fines}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Dar título o prueba\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Reemplazar documento perdido\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Interrumpir prescripción - 1996.1};
+\node[mbox=mmC,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmC!70!black}{Formas}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Mortis causa - solo testamento\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Inter vivos - cualquier forma\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Misma forma si la obligación la exigía};
+\node[mbox=mmD,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmD!70!black}{Solidaridad}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Efecto personal - 1199};
+\path let \p1=(L0.north), \p2=(L1.south), \p3=(R1.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {\tiny Reconocimiento - 1205};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Reconocimiento: qué es y qué no es}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[caja,text width=3cm] (o) at (-4.3,1) {\textbf{Obligación}\\\textbf{preexistente}\\(contrato de 2019)};
+\node[persona,minimum size=1.6cm] (r) at (0,1) {Recono-\\cimiento\\1205};
+\node[cajav,text width=3.1cm] (e1) at (4.2,2.05) {Prueba la deuda};
+\node[cajav,text width=3.1cm] (e2) at (4.2,1.0) {Sustituye el título perdido};
+\node[cajav,text width=3.1cm] (e3) at (4.2,-0.05) {\textbf{Interrumpe la prescripción} (1996.1)};
+\draw[flecha] (o) -- node[etq]{el deudor\\la admite} (r);
+\foreach \e in {e1,e2,e3} \draw[flecha,okgreen] (r) -- (\e.west);
+\node[cajar,text width=3.1cm] (x) at (0,-1.1) {\textbf{No} crea una obligación nueva: \textbf{no nova}};
+\draw[flecha,badred,dashed] (r) -- (x);
+\node[caja,fill=white,text width=10.8cm,align=left] at (0,-2.65) {\textbf{Forma (1205):} por testamento o entre vivos. Entre vivos, si la obligación exigía una forma, el reconocimiento debe hacerse \textbf{en la misma forma}.\\[2pt] \textbf{Unilateral:} no requiere aceptación del acreedor. \textbf{Declarativo:} la deuda vale desde su origen.};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: ¿vale el reconocimiento?}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.410in,minimum height=0.215in,text width=1.340in] (A) at (0.972,2.778) {El deudor admite la deuda};
+\node[fdia,minimum width=1.136in,minimum height=0.295in,text width=1.066in] (B) at (0.972,2.257) {\textbf{¿Por testamento?}};
+\node[fend,minimum width=1.663in,minimum height=0.215in,text width=1.593in] (T) at (0.847,1.542) {Vale; surte efecto a su muerte};
+\node[fdia,minimum width=2.179in,minimum height=0.420in,text width=2.109in] (C) at (2.903,1.542) {\textbf{¿La obligación original exigía\\una forma (p. ej. escritura pública)?}};
+\node[fbox,minimum width=1.817in,minimum height=0.215in,text width=1.747in] (D) at (1.778,0.799) {Debe hacerse en ESA forma (1205)};
+\node[fbox,minimum width=1.630in,minimum height=0.340in,text width=1.560in] (E) at (3.639,0.799) {Vale en cualquier forma:\\carta, correo, WhatsApp, oral};
+\node[fend,minimum width=2.673in,minimum height=0.340in,text width=2.603in] (F) at (2.694,0.188) {Efectos: prueba + interrumpe prescripción (1996.1)\\NO crea obligación nueva};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.972,2.650) .. controls (0.972,2.622) and (0.972,2.591) .. (0.972,2.559);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.944,2.091) .. controls (0.929,2.006) and (0.910,1.900) .. (0.892,1.804);
+\node[elab] at (0.979,1.931) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.386,2.096) .. controls (1.619,2.013) and (1.915,1.907) .. (2.184,1.812);
+\node[elab] at (2.389,1.931) {No, entre vivos};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.571,1.317) .. controls (2.413,1.217) and (2.226,1.097) .. (2.073,1.000);
+\node[elab] at (2.424,1.153) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.120,1.317) .. controls (3.193,1.246) and (3.276,1.165) .. (3.354,1.089);
+\node[elab] at (3.403,1.153) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.954,0.672) .. controls (2.054,0.609) and (2.181,0.528) .. (2.303,0.451);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.356,0.610) .. controls (3.275,0.560) and (3.186,0.505) .. (3.100,0.452);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro comparativo}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.199\linewidth}>{\raggedright\arraybackslash}p{0.297\linewidth}>{\raggedright\arraybackslash}p{0.177\linewidth}>{\raggedright\arraybackslash}p{0.249\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{}} & \textcolor{unsch}{\textbf{Reconocimiento}} & \textcolor{unsch}{\textbf{Novación}} & \textcolor{unsch}{\textbf{Confirmación}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Arts.} & 1205 & 1277-1287 & 230-232 \\
+\textbf{¿Crea obligación nueva?} & No & Sí & No \\
+\rowcolor{unschpale}\textbf{¿Quién?} & Deudor & Acuerdo de partes & Quien puede pedir la anulación \\
+\textbf{Efecto} & Prueba e interrupción de prescripción & Extingue la anterior & Sanea el acto anulable \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} La donación de la casa (Arequipa)}Se perdió la escritura de donación de un inmueble; la tía la reconoce por correo.\end{block}
+\begin{exampleblock}{Solución}No basta. La donación de inmuebles exige escritura pública (1625); el reconocimiento debe hacerse igual (1205).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} El WhatsApp (Tacna)}``Sé que te debo los 15 mil, te pago en marzo''.\end{block}
+\begin{exampleblock}{Solución}Reconocimiento válido (el mutuo no exige forma); prueba la deuda e interrumpe la prescripción. No crea deuda nueva (1205 y 1996.1).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Caso 3 \textperiodcentered{} El codeudor que reconoce}Uno de dos codeudores solidarios reconoce ante notario.\end{block}
+\begin{exampleblock}{Solución}No afecta al otro (1199).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Crea una nueva obligación''} & declarativo; no es novación. \\
+\emph{``Siempre en cualquier forma''} & si la obligación exigía forma, la misma (1205). \\
+\rowcolor{badbg}\emph{``Reconocer un acto anulable lo confirma''} & no; se conserva la acción. \\
+\emph{``La novación está en los arts. 1302-1312''} & está en 1277-1287; 1302 y ss. es transacción. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿El reconocimiento de una obligación es constitutivo o declarativo?\item ¿En qué forma debe hacerse el reconocimiento entre vivos?\item ¿Qué efecto tiene el reconocimiento sobre la prescripción?\item ¿Puede reconocerse una obligación por testamento?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.465\linewidth}>{\raggedright\arraybackslash}p{0.481\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿El reconocimiento de una obligación es constitutivo o declarativo?} & Declarativo: admite una obligación existente sin crear una nueva (no nova). \\
+\textbf{¿En qué forma debe hacerse el reconocimiento entre vivos?} & En la misma forma prescrita para constituir la obligación, si se prescribió alguna; si no, en cualquier forma (1205). \\
+\rowcolor{unschpale}\textbf{¿Qué efecto tiene el reconocimiento sobre la prescripción?} & La interrumpe (art. 1996, inc. 1). \\
+\textbf{¿Puede reconocerse una obligación por testamento?} & Sí; surte efecto a la muerte del deudor (1205). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, art. 1205.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

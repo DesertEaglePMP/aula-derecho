@@ -1,0 +1,245 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Pago con subrogación]{Pago con subrogación}
+\subtitle{C05 $\cdot$ Arts. 1260-1264 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Pago con subrogación: idea central}
+\begin{block}{Idea central en 30 segundos}Paga un tercero (o con fondos de un tercero): la deuda se extingue \textbf{frente al acreedor}, pero \textbf{no frente al deudor}. El tercero \textbf{ocupa el lugar del acreedor} con derechos, acciones y \textbf{garantías}, \textbf{hasta lo pagado} (1262). \textbf{Legal} (1260): codeudor solidario o indivisible, tercero con legítimo interés, acreedor que paga al preferente. \textbf{Convencional} (1261): con el acreedor, con aprobación del deudor, o mutuo con fecha cierta. El codeudor solidario que paga solo cobra \textbf{cuotas} (1263).\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Subrogación}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Concepto}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pago por tercero o con fondos de tercero\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Extingue frente al acreedor\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Subsiste frente al deudor};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Legal - 1260}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Codeudor solidario o indivisible\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Tercero con legítimo interés\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Acreedor que paga al preferente};
+\node[mbox=mmC,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmC!70!black}{Convencional - 1261}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Acuerdo con el acreedor\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Tercero con aprobación del deudor\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Mutuo con fecha cierta};
+\node[mbox=mmD,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmD!70!black}{Efectos}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pasan derechos, acciones y garantías - 1262\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Hasta lo pagado\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Codeudor solo cobra cuotas - 1263\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Parcial: concurren igual - 1264};
+\node[mbox=mmE,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{No confundir}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pago sin asentimiento - 1222\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Cesión de derechos - 1206};
+\path let \p1=(L0.north), \p2=(L1.south), \p3=(R2.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Subrogación};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Subrogación: el tercero ocupa la silla del acreedor}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.4cm] (A) at (-4,1.5) {Acreedor\\original};
+\node[persona,minimum size=1.4cm,fill=okgreen!70] (T) at (4,1.5) {Tercero\\que paga};
+\node[persona,minimum size=1.4cm,fill=warnorange!70] (D) at (0,-1.1) {Deudor};
+\draw[flecha,okgreen,line width=1.2pt] (T) -- node[etq,above]{1. paga S/ 20,000} (A);
+\draw[badred,line width=1pt,dashed] (A) -- node[etq,pos=.35,left=3pt]{2. sale de\\la relación} (D);
+\draw[flecha,line width=1.2pt] (T) -- node[etq,pos=.35,right=3pt]{3. cobra hasta S/ 20,000\\con las \textbf{mismas garantías} (1262)} (D);
+\node[cajav,text width=3.2cm,align=left,anchor=north west] at (2.3,-1.0) {\textbf{Legal (1260):} codeudor solidario o indivisible; tercero con legítimo interés; acreedor que paga al preferente.};
+\node[caja,text width=3.2cm,align=left,anchor=north east] at (-2.3,-1.0) {\textbf{Convencional (1261):} con el acreedor, con aprobación del deudor, o por mutuo con fecha cierta para pagar.};
+\node[cajar,text width=10.8cm,align=left] at (0,-3.3) {\textbf{Límites:} solo hasta lo efectivamente pagado (1262). El codeudor solidario que paga solo cobra la \textbf{cuota} de cada uno (1263). Sin subrogación (pago de tercero no interesado y sin asentimiento): solo lo útil (1222).};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Tercero que paga}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.645in,minimum height=0.215in,text width=1.575in] (A) at (2.611,3.250) {Un tercero paga la deuda ajena};
+\node[fdia,minimum width=1.875in,minimum height=0.545in,text width=1.805in] (B) at (2.611,2.604) {\textbf{¿Está en el art. 1260?\\(codeudor, interesado, acreedor\\que paga al preferente)}};
+\node[fbox,minimum width=1.494in,minimum height=0.340in,text width=1.423in] (L) at (1.736,1.764) {Subrogación LEGAL, de pleno\\derecho};
+\node[fdia,minimum width=1.774in,minimum height=0.420in,text width=1.704in] (C) at (3.500,1.764) {\textbf{¿Acuerdo con el acreedor o\\aprobación del deudor? (1261)}};
+\node[fbox,minimum width=1.342in,minimum height=0.215in,text width=1.272in] (V) at (2.681,1.021) {Subrogación CONVENCIONAL};
+\node[fend,minimum width=1.696in,minimum height=0.340in,text width=1.625in] (R) at (4.333,1.021) {Sin subrogación: solo acción de\\reembolso por lo útil (1222)};
+\node[fend,minimum width=1.696in,minimum height=0.465in,text width=1.625in] (E) at (2.681,0.250) {Ocupa el lugar del acreedor con\\garantías,\\hasta lo pagado (1262)};
+\node[fdia,minimum width=1.522in,minimum height=0.295in,text width=1.452in] (F) at (0.875,1.021) {\textbf{¿Era codeudor solidario?}};
+\node[fend,minimum width=1.696in,minimum height=0.465in,text width=1.625in] (G) at (0.861,0.250) {Solo cobra a cada uno su cuota;\\el insolvente se reparte (1263,\\1204)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.611,3.123) .. controls (2.611,3.095) and (2.611,3.064) .. (2.611,3.031);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.315,2.315) .. controls (2.222,2.229) and (2.120,2.134) .. (2.028,2.049);
+\node[elab] at (2.215,2.153) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.912,2.315) .. controls (2.992,2.242) and (3.080,2.162) .. (3.162,2.087);
+\node[elab] at (3.194,2.153) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.741,1.575) .. controls (1.754,1.379) and (1.799,1.062) .. (1.944,0.833) .. controls (2.001,0.744) and (2.077,0.664) .. (2.158,0.593);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.523,1.573) .. controls (1.413,1.482) and (1.277,1.369) .. (1.158,1.270);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.259,1.539) .. controls (3.150,1.445) and (3.023,1.334) .. (2.916,1.240);
+\node[elab] at (3.160,1.375) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.745,1.539) .. controls (3.831,1.466) and (3.927,1.383) .. (4.017,1.306);
+\node[elab] at (4.056,1.375) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.681,0.891) .. controls (2.681,0.823) and (2.681,0.734) .. (2.681,0.644);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.872,0.860) .. controls (0.871,0.798) and (0.870,0.723) .. (0.868,0.647);
+\node[elab] at (0.924,0.667) {Sí};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.100\linewidth}>{\raggedright\arraybackslash}p{0.449\linewidth}>{\raggedright\arraybackslash}p{0.385\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1260} & Subrogación legal: 3 supuestos & Opera \emph{ope legis} \\
+\textbf{Art. 1261} & Convencional: 3 supuestos & Inc. 3 exige mutuo con fecha cierta y expresar procedencia \\
+\rowcolor{unschpale}\textbf{Art. 1262} & Sustituye en derechos, acciones y garantías hasta lo pagado &  \\
+\textbf{Art. 1263} & El codeudor solidario o indivisible que paga solo cobra la parte de cada uno & Se aplica el 1204 \\
+\rowcolor{unschpale}\textbf{Art. 1264} & Subrogación parcial: acreedor y subrogado concurren con igual derecho & Rechaza la preferencia del original \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro: Cesión de derechos, subrogación y pago por tercero}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.176\linewidth}>{\raggedright\arraybackslash}p{0.234\linewidth}>{\raggedright\arraybackslash}p{0.289\linewidth}>{\raggedright\arraybackslash}p{0.223\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Criterio}} & \textcolor{unsch}{\textbf{Cesión de derechos}} & \textcolor{unsch}{\textbf{Pago con subrogación}} & \textcolor{unsch}{\textbf{Pago por tercero sin asentimiento}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Arts.} & 1206-1217 & 1260-1264 & 1222 \\
+\textbf{¿Requiere pago previo?} & No & Sí & Sí \\
+\rowcolor{unschpale}\textbf{¿Fin?} & Transmitir (puede ser especulativo) & Recuperar lo pagado & Recuperar lo útil \\
+\textbf{¿Hasta cuánto cobra?} & Todo el crédito, aunque pagó menos & Hasta lo pagado (1262) & Lo que fue útil al deudor \\
+\rowcolor{unschpale}\textbf{¿Pasan las garantías?} & Sí, salvo pacto (1211) & Sí (1262) & No: nace una acción nueva \\
+\textbf{¿Asentimiento del deudor?} & No (1206) & Según el caso (1260 legal; 1261 convencional) & No \\
+\rowcolor{unschpale}\textbf{Forma} & Escrito bajo nulidad (1207) & Mutuo con fecha cierta en 1261.3 & Libre \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} El hermano que hipotecó (Huancayo)}Pedro hipotecó su casa por la deuda de S/ 60,000 de su hermano y paga para evitar el remate.\end{block}
+\begin{exampleblock}{Solución}Tercero con legítimo interés: subrogación legal. Cobra S/ 60,000 al hermano con las garantías del banco (1260.2 y 1262).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Socios solidarios (Ica)}Tres socios deben S/ 90,000 solidariamente; uno paga todo y otro es insolvente.\end{block}
+\begin{exampleblock}{Solución}Cuota de S/ 30,000 c/u; la del insolvente se reparte: puede exigir S/ 45,000 al solvente (1260.1, 1263, 1204).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Todo tercero que paga se subroga''} & solo en 1260 o 1261; si no, reembolso de lo útil (1222). \\
+\emph{``El codeudor que paga cobra todo a otro''} & solo cuotas (1263). \\
+\rowcolor{badbg}\emph{``En la parcial cobra primero el acreedor original''} & concurren igual (1264). \\
+\emph{``Subrogación = cesión''} & la subrogación exige pago previo y se limita a lo pagado. \\
+\rowcolor{badbg}\emph{``Con la subrogación se extinguen las garantías''} & pasan (1262); se extinguen en la novación. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Cuáles son los tres supuestos de subrogación legal (1260)?\item ¿Hasta qué monto se subroga el que paga?\item ¿Puede el codeudor solidario que pagó todo cobrar el total a otro codeudor?\item En la subrogación parcial, ¿quién cobra primero si no alcanzan los bienes?\item ¿Qué tiene el tercero que paga sin asentimiento del deudor y sin subrogación?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Cuáles son los tres supuestos de subrogación legal (1260)?} & 1) Quien paga una deuda a la que estaba obligado indivisible o solidariamente; 2) quien con legítimo interés cumple la obligación; 3) el acreedor que paga a otro acreedor preferente. \\
+\textbf{¿Hasta qué monto se subroga el que paga?} & Hasta el monto de lo que hubiese pagado (1262). \\
+\rowcolor{unschpale}\textbf{¿Puede el codeudor solidario que pagó todo cobrar el total a otro codeudor?} & No; solo la parte de cada uno, repartiendo la del insolvente (1263 y 1204). \\
+\textbf{En la subrogación parcial, ¿quién cobra primero si no alcanzan los bienes?} & Nadie: acreedor y subrogado concurren con igual derecho (1264). \\
+\rowcolor{unschpale}\textbf{¿Qué tiene el tercero que paga sin asentimiento del deudor y sin subrogación?} & Solo una acción de reembolso por aquello en que el pago fue útil (1222). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1260-1264.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

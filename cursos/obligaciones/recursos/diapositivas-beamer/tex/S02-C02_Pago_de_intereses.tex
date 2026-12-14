@@ -1,0 +1,238 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Pago de intereses]{Pago de intereses}
+\subtitle{C02 $\cdot$ Arts. 1242-1250 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Pago de intereses: idea central}
+\begin{block}{Idea central en 30 segundos}\textbf{Compensatorio} = retribuye el uso; \textbf{moratorio} = indemniza la mora (1242). El BCRP fija la tasa \textbf{máxima} convencional (1243: el exceso se devuelve o imputa al capital, a elección del deudor) y la tasa \textbf{legal} (1244). Sin moratorio pactado: corre el \textbf{compensatorio pactado} o, si no, el \textbf{legal} (1246). \textbf{Anatocismo prohibido al contraer} la obligación (1249), salvo cuentas mercantiles o bancarias; solo vale el convenio \textbf{posterior, escrito, con $\geq$ 1 año de atraso} (1250).\end{block}
+\vspace{2mm}\begin{alertblock}{Actualización}\small La \textbf{Circular 0008-2021-BCRP} (vigente desde el 10-05-2021) dejó sin efecto las Circulares 0018-2019, 0020-2019 y 0018-2020-BCRP. La tasa de interés legal equivale a la TIPMN (soles) y a la TIPMEX (dólares).\end{alertblock}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Intereses}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Clases}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Por función - 1242: Compensatorio; Moratorio\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Por fuente: Convencional; Legal};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Tasas}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Máxima convencional - BCRP - 1243: Exceso se devuelve o imputa\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Legal - BCRP - 1244\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Sin tasa pactada - legal - 1245};
+\node[mbox=mmC,anchor=north east] (L2) at ([yshift=-2.2mm]L1.south east) {\textbf{\footnotesize\textcolor{mmC!70!black}{Mora sin moratorio pactado - 1246}}};
+\node[mbox=mmD,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmD!70!black}{No pecuniarias - 1247}}};
+\node[mbox=mmE,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{Títulos valores - 1248}}};
+\node[mbox=mmF,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{Capitalización}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Prohibida al contraer - 1249\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Excepción cuentas bancarias\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Convenio posterior - 1250};
+\node[mbox=mmA,anchor=north west] (R3) at ([yshift=-2.2mm]R2.south west) {\textbf{\footnotesize\textcolor{mmA!70!black}{Deudas de dinero - 1324}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Interés legal desde la mora sin probar daño};
+\path let \p1=(L0.north), \p2=(L2.south), \p3=(R3.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Intereses};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L2.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R3.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Ejemplo numérico: compensatorio, moratorio y anatocismo}
+\small
+\begin{block}{Supuesto}
+Mutuo civil (no bancario) de \textbf{S/ 10,000} a 6 meses, con interés compensatorio pactado de \textbf{2\% mensual} (asumimos que no supera el tope del BCRP). No se pactó interés moratorio. El deudor paga con 3 meses de atraso.
+\end{block}
+\vspace{1mm}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{p{3.4cm}p{3.6cm}r}
+\toprule
+\textcolor{unsch}{\textbf{Tramo}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Monto}}\\\midrule
+\rowcolor{unschpale} Meses 1 a 6 (uso del dinero) & Compensatorio pactado (1242) & $10,000\times2\%\times6 = 1,200$\\
+Meses 7 a 9 (mora) & Sin moratorio pactado: corre el \textbf{compensatorio pactado} (1246) & $10,000\times2\%\times3 = 600$\\
+\rowcolor{unschpale} \textbf{Total a pagar} & capital + intereses (interés simple) & \textbf{S/ 11,800}\\
+\bottomrule
+\end{tabular}
+\vspace{2mm}
+\begin{columns}[T]
+\column{.49\textwidth}
+\begin{alertblock}{¿Y si pactaron 8\% mensual?}
+\scriptsize Si excede la tasa máxima del BCRP, el exceso \textbf{se devuelve o se imputa al capital}, a elección del deudor (1243).
+\end{alertblock}
+\column{.49\textwidth}
+\begin{exampleblock}{¿Intereses sobre los S/ 1,800?}
+\scriptsize Pacto al contraer: \textbf{nulo} (1249). Vale solo un convenio \textbf{posterior, por escrito, con al menos 1 año} de intereses vencidos (1250).
+\end{exampleblock}
+\end{columns}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: ¿qué interés corre desde la mora?}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.393in,minimum height=0.340in,text width=1.323in] (A) at (0.875,2.160) {Deuda de dinero vencida +\\intimación (1333)};
+\node[fdia,minimum width=1.724in,minimum height=0.295in,text width=1.654in] (B) at (0.875,1.576) {\textbf{¿Se pactó interés moratorio?}};
+\node[fend,minimum width=1.443in,minimum height=0.340in,text width=1.373in] (C) at (0.750,0.896) {Corre el moratorio pactado\\(tope BCRP, 1243)};
+\node[fdia,minimum width=1.522in,minimum height=0.295in,text width=1.452in] (D) at (2.361,0.896) {\textbf{¿Se pactó compensatorio?}};
+\node[fend,minimum width=1.696in,minimum height=0.340in,text width=1.625in] (E) at (1.472,0.188) {Sigue el compensatorio pactado,\\ahora como moratorio (1246)};
+\node[fend,minimum width=1.595in,minimum height=0.340in,text width=1.524in] (F) at (3.250,0.188) {Interés legal desde la mora,\\sin probar daño (1246 y 1324)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.875,1.970) .. controls (0.875,1.941) and (0.875,1.910) .. (0.875,1.878);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.846,1.411) .. controls (0.835,1.355) and (0.822,1.288) .. (0.810,1.222);
+\node[elab] at (0.882,1.250) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.208,1.416) .. controls (1.411,1.327) and (1.673,1.212) .. (1.896,1.114);
+\node[elab] at (1.778,1.250) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.168,0.734) .. controls (2.064,0.655) and (1.934,0.555) .. (1.813,0.463);
+\node[elab] at (2.021,0.542) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.554,0.734) .. controls (2.658,0.655) and (2.789,0.555) .. (2.909,0.463);
+\node[elab] at (2.931,0.542) {No};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.098\linewidth}>{\raggedright\arraybackslash}p{0.397\linewidth}>{\raggedright\arraybackslash}p{0.439\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1242} & Compensatorio vs moratorio & No define ``interés'' \\
+\textbf{Art. 1243} & Tasa máxima por el BCRP; exceso se devuelve o imputa & Ley 31143 (2021): topes también en ciertos créditos del sistema financiero \\
+\rowcolor{unschpale}\textbf{Art. 1244} & Tasa legal por el BCRP & TIPMN / TIPMEX (Circular 0008-2021-BCRP) \\
+\textbf{Art. 1245} & Interés sin tasa $\rightarrow$ legal & No crea intereses donde no se pactaron \\
+\rowcolor{unschpale}\textbf{Art. 1246} & Sin moratorio pactado $\rightarrow$ compensatorio pactado o legal & Concordar con 1324 \\
+\textbf{Art. 1247} & No pecuniarias: sobre valor del bien &  \\
+\rowcolor{unschpale}\textbf{Art. 1248} & Títulos valores: su renta o interés legal &  \\
+\textbf{Art. 1249} & Prohibido pactar capitalización al contraer & Orden público; nulidad solo de la cláusula \\
+\rowcolor{unschpale}\textbf{Art. 1250} & Capitalización: convenio posterior, escrito, $\geq$ 1 año de atraso & Solo sobre intereses ya devengados \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} Tasa excesiva en Gamarra}Préstamo entre particulares con tasa muy superior a la máxima; el deudor pagó todo.\end{block}
+\begin{exampleblock}{Solución}El pacto vale hasta la tasa máxima; el exceso se devuelve o imputa al capital, a elección del deudor (1243).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Mora sin moratorio pactado (Trujillo)}S/ 100,000 con compensatorio mayor al legal; sin moratorio. Hay carta notarial.\end{block}
+\begin{exampleblock}{Solución}Desde la intimación sigue corriendo el compensatorio como moratorio; no se suma otro (1246, 1324, 1333).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``El 1245 obliga a pagar interés legal en toda deuda''} & solo suple la tasa si se pactaron intereses sin fijarla. \\
+\emph{``Se puede pactar capitalización en el mismo préstamo''} & nulo, salvo cuentas bancarias (1249). \\
+\rowcolor{badbg}\emph{``El exceso sobre la tasa máxima anula todo el pacto''} & solo el exceso (1243). \\
+\emph{``El moratorio exige probar el daño''} & en dinero no (1324). \\
+\rowcolor{badbg}\emph{``Tasa legal = intereses legales''} & la tasa la fija el BCRP; los intereses legales los impone la ley. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Cuál es la diferencia entre interés compensatorio y moratorio?\item ¿Qué pasa con lo pagado por encima de la tasa máxima del BCRP?\item Si no se pactó interés moratorio, ¿qué se paga por la mora?\item ¿Cuándo es válido pactar la capitalización de intereses?\item ¿Debe probarse el daño para cobrar interés moratorio en deudas de dinero?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Cuál es la diferencia entre interés compensatorio y moratorio?} & El compensatorio retribuye el uso del dinero o bien; el moratorio indemniza la mora en el pago (1242). \\
+\textbf{¿Qué pasa con lo pagado por encima de la tasa máxima del BCRP?} & Se devuelve o se imputa al capital, a elección del deudor (1243). \\
+\rowcolor{unschpale}\textbf{Si no se pactó interés moratorio, ¿qué se paga por la mora?} & El compensatorio pactado y, en su defecto, el legal (1246). \\
+\textbf{¿Cuándo es válido pactar la capitalización de intereses?} & Por convenio escrito posterior a contraer la obligación, con al menos un año de atraso en el pago de intereses (1250). Al contraer, solo en cuentas mercantiles, bancarias o similares (1249). \\
+\rowcolor{unschpale}\textbf{¿Debe probarse el daño para cobrar interés moratorio en deudas de dinero?} & No; se devenga el interés legal desde la mora sin probar daño (1324). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1242-1250.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

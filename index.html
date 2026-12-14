@@ -25,8 +25,12 @@
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const C=window.CATALOGO;
+const card=c=>c.estado==='activo'?`<a class="cc" href="${esc(c.ruta)}"><b>${esc(c.titulo)}</b><span>${esc(c.desc)}</span></a>`:`<div class="cc off"><b>${esc(c.titulo)}</b><span>En preparación</span></div>`;
+const usadas=new Set(C.cursos.map(c=>c.area));
 document.getElementById('cat').innerHTML=C.niveles.map(n=>{const cs=C.cursos.filter(c=>c.nivel===n);
-  return `<section><h2>${esc(n)}</h2>${cs.length?`<div class="cat">${cs.map(c=>c.estado==='activo'?`<a class="cc" href="${esc(c.ruta)}"><b>${esc(c.titulo)}</b><span>${esc(c.area)} · ${esc(c.desc)}</span></a>`:`<div class="cc off"><b>${esc(c.titulo)}</b><span>${esc(c.area)} · en preparación</span></div>`).join('')}</div>`:'<p class="empty">Aún no hay cursos en este nivel.</p>'}</section>`}).join('');
+  const areas=[...new Set(cs.map(c=>c.area))];
+  return `<section><h2>${esc(n)}</h2>${cs.length?areas.map(a=>`<h3 class="area">${esc(a)}</h3><div class="cat">${cs.filter(c=>c.area===a).map(card).join('')}</div>`).join(''):'<p class="empty">Aún no hay cursos en este nivel.</p>'}</section>`}).join('')
+ +`<section><h2>Áreas del Derecho</h2><p class="empty">Las áreas se irán llenando con cursos, diplomados y maestrías.</p><div class="chips">${(C.areas||[]).map(a=>`<span class="chip${usadas.has(a)?' on':''}">${esc(a)}</span>`).join('')}</div></section>`;
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>

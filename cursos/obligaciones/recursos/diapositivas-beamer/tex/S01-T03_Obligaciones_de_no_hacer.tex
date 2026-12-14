@@ -1,0 +1,246 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Obligaciones de no hacer]{Obligaciones de no hacer}
+\subtitle{T03 $\cdot$ Arts. 1158-1160 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Obligaciones de no hacer: idea central}
+\begin{block}{Idea central en 30 segundos}\textbf{Abstención} del deudor (incluye el \emph{no dar}). Se incumple con el solo acto prohibido, por eso casi no hay mora ni cumplimiento tardío. El art. 1158 es el \textbf{espejo del 1150}, pero cambia ``ejecución por tercero'' por \textbf{destrucción de lo hecho}. Siempre se acumula la indemnización (1159). El 1160 remite a 1154 (solo 1.er párrafo), 1155, 1156 y 1157.\end{block}
+\vspace{2mm}\begin{alertblock}{Precisión procesal}\small El CPC de 1993 \textbf{no} tiene ``interdicto de obra nueva'' autónomo. La perturbación por obras va como \textbf{interdicto de retener} (art. 606 CPC, solo poseedor). La pretensión de fondo es la del 1158 y cabe la cautelar de \textbf{no innovar} (art. 687 CPC).\end{alertblock}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: No hacer}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Concepto}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Abstención del deudor\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Incluye el no dar\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Tercera clase por el objeto};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Características}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Prestación negativa\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Casi siempre intuitu personae\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Puede pasar a herederos\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Incumplimiento reversible o irreversible};
+\node[mbox=mmC,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmC!70!black}{Incumplimiento culposo - 1158}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Ejecución forzada sin violencia\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Destrucción de lo ejecutado\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Dejar sin efecto\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Indemnización - 1159};
+\node[mbox=mmD,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmD!70!black}{Remisión - 1160}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,1154 primer párrafo\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,1155\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,1156\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,1157};
+\node[mbox=mmE,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{Vía procesal}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Interdicto de retener - 606 CPC\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Medida de no innovar - 687 CPC};
+\path let \p1=(L0.north), \p2=(L1.south), \p3=(R2.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {No hacer};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Hacer vs. no hacer: el espejo 1150 $\leftrightarrow$ 1158}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.5cm] (h) at (-4,1.6) {HACER\\1150};
+\node[persona,minimum size=1.5cm,fill=okgreen!60] (n) at (4,1.6) {NO\\HACER\\1158};
+\node[caja,text width=3.4cm] (h1) at (-3.2,0) {1. Ejecución forzada\\(sin violencia sobre la persona)};
+\node[caja,text width=3.4cm,fill=badbg,draw=badred] (h2) at (-3.2,-1.05) {2. \textbf{Ejecución por tercero} a costa del deudor};
+\node[caja,text width=3.4cm] (h3) at (-3.2,-2.1) {3. Dejar sin efecto la obligación};
+\node[cajav,text width=3.4cm] (n1) at (3.2,0) {1. Ejecución forzada\\(orden de cese; excepcional)};
+\node[cajav,text width=3.4cm,fill=okbg,draw=okgreen,line width=1pt] (n2) at (3.2,-1.05) {2. \textbf{Destrucción de lo ejecutado} (o destruirlo a su costa)};
+\node[cajav,text width=3.4cm] (n3) at (3.2,-2.1) {3. Dejar sin efecto la obligación};
+\draw[<->,unsch,thick] (h1) -- node[etq]{igual} (n1);
+\draw[<->,badred,thick] (h2) -- node[etq,text=badred]{\textbf{cambia}} (n2);
+\draw[<->,unsch,thick] (h3) -- node[etq]{igual} (n3);
+\draw[flecha] (h) -- (h1.north -| h); \draw[flecha] (n) -- (n1.north -| n);
+\node[cajan,text width=10.8cm,align=left] at (0,-3.25) {\textbf{En ambos:} indemnización acumulable (1152 / 1159). \textbf{Ojo con el 1160:} remite a 1154 \emph{solo 1.\textsuperscript{er} párrafo}, 1155, 1156 y 1157. No hay mora útil: el acto prohibido consuma el incumplimiento. \textbf{Límite:} no vale el pacto de no enajenar ni gravar un bien (art. 882), salvo que la ley lo permita.};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Esquema de decisión}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.342in,minimum height=0.340in,text width=1.272in] (A) at (2.132,2.674) {El deudor hace lo que se\\obligó a no hacer};
+\node[fdia,minimum width=1.320in,minimum height=0.545in,text width=1.250in] (B) at (2.132,1.965) {\textbf{¿Dejó un resultado\\material?\\(pared, obra, local)}};
+\node[fbox,minimum width=1.291in,minimum height=0.715in,text width=1.221in] (C) at (0.660,0.861) {1158.2: exigir que lo\\destruya\\o destruirlo a su costa\\(con autorización\\judicial)};
+\node[fbox,minimum width=1.393in,minimum height=0.590in,text width=1.323in] (D) at (2.132,0.861) {1158.1: ejecución forzada\\/ orden de cese\\(sin violencia sobre la\\persona)};
+\node[fbox,minimum width=1.342in,minimum height=0.340in,text width=1.272in] (E) at (3.632,0.861) {1158.3: dejar sin efecto\\la obligación};
+\node[fend,minimum width=1.241in,minimum height=0.215in,text width=1.171in] (F) at (2.132,0.125) {+ Indemnización (1159)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.132,2.485) .. controls (2.132,2.456) and (2.132,2.425) .. (2.132,2.393);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.760,1.680) .. controls (1.612,1.571) and (1.438,1.444) .. (1.272,1.323);
+\node[elab] at (1.625,1.458) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.132,1.680) .. controls (2.132,1.570) and (2.132,1.440) .. (2.132,1.317);
+\node[elab] at (2.660,1.458) {No, pero la conducta\\ continúa};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.807,1.788) .. controls (2.947,1.734) and (3.086,1.662) .. (3.201,1.569) .. controls (3.329,1.466) and (3.429,1.315) .. (3.500,1.180);
+\node[elab] at (3.896,1.458) {No, y es irreversible\\ (reveló el secreto)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.323,0.508) .. controls (1.338,0.501) and (1.353,0.493) .. (1.368,0.486) .. controls (1.490,0.427) and (1.624,0.365) .. (1.746,0.310);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.132,0.547) .. controls (2.132,0.497) and (2.132,0.446) .. (2.132,0.397);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.274,0.673) .. controls (3.150,0.614) and (3.010,0.547) .. (2.882,0.486) .. controls (2.759,0.428) and (2.625,0.366) .. (2.505,0.310);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.110\linewidth}>{\raggedright\arraybackslash}p{0.334\linewidth}>{\raggedright\arraybackslash}p{0.490\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1158} & Forzada / destrucción / dejar sin efecto & Espejo del 1150; la forzada es excepcional \\
+\textbf{Art. 1159} & Indemnización acumulable & Rige por 1314 y ss. \\
+\rowcolor{unschpale}\textbf{Art. 1160} & Remite a 1154 (1.er párr.), 1155, 1156, 1157 & \textbf{Excluye} el 2.\textsuperscript{o} párrafo del 1154 (mora) y no remite a 1148, 1151 ni 1153 \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro: Dar, hacer y no hacer}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.185\linewidth}>{\raggedright\arraybackslash}p{0.287\linewidth}>{\raggedright\arraybackslash}p{0.297\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Criterio}} & \textcolor{unsch}{\textbf{Dar (1132-1147)}} & \textcolor{unsch}{\textbf{Hacer (1148-1157)}} & \textcolor{unsch}{\textbf{No hacer (1158-1160)}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Objeto} & Entregar un bien & Ejecutar un hecho o servicio & Abstenerse (incluye no dar) \\
+\textbf{Ejecución por tercero} & Sí (1222) & Sí, salvo intuitu personae (1149) & No, por su naturaleza \\
+\rowcolor{unschpale}\textbf{Remedio específico} & Entrega forzada del bien & Ejecución por tercero a costa del deudor (1150.2) & Destrucción de lo hecho (1158.2) \\
+\textbf{Ejecución forzada} & Sí, recae sobre el bien & Solo sin violencia sobre la persona & Excepcional \\
+\rowcolor{unschpale}\textbf{Cumplimiento defectuoso} & Reglas del pago e inejecución & Art. 1151 (cuatro opciones) & Sin regla propia \\
+\textbf{Mora} & Sí & Sí (1154, 2.\textsuperscript{o} párrafo) & Prácticamente no: el acto consuma el incumplimiento \\
+\rowcolor{unschpale}\textbf{Riesgo sin culpa} & --- & Deudor devuelve lo recibido (1156) & Igual, por remisión (1160) \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} La bodega vecina}El vendedor de una bodega pacta no abrir otra en el mismo distrito por 2 años; al mes abre una a dos cuadras.\end{block}
+\begin{exampleblock}{Solución}Pedir el cierre (1158.1) + daños por ventas perdidas (1159).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} El tercer piso}El vecino se obligó a no construir un tercer piso (para no tapar la vista) y lo construye.\end{block}
+\begin{exampleblock}{Solución}Demolición a su costa (1158.2) + daños (1159).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Caso 3 \textperiodcentered{} El secreto industrial revelado}Un ex gerente revela la fórmula que se obligó a guardar.\end{block}
+\begin{exampleblock}{Solución}Incumplimiento irreversible: solo dejar sin efecto (1158.3) + daños (1159).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Se aplica el 1149 (ejecución por tercero)''} & no tiene sentido en una abstención. \\
+\emph{``El 1160 remite a todo el 1154''} & solo al 1.er párrafo; en el no hacer casi no hay mora. \\
+\rowcolor{badbg}\emph{``El no hacer solo se opone al hacer''} & también al dar: incluye el \emph{no dar}. \\
+\emph{``Toda obligación de no hacer es personalísima''} & la de no construir en un predio puede pasar a herederos. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Qué remedio del 1150 se reemplaza en el 1158 y por cuál?\item ¿Qué parte del art. 1154 excluye la remisión del art. 1160?\item Si el incumplimiento de no hacer es irreversible, ¿qué le queda al acreedor?\item ¿Por qué casi no hay mora en el no hacer?\item ¿Qué vía procesal protege al poseedor perturbado por una obra?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Qué remedio del 1150 se reemplaza en el 1158 y por cuál?} & La ejecución por tercero se reemplaza por la destrucción de lo ejecutado (1158.2). \\
+\textbf{¿Qué parte del art. 1154 excluye la remisión del art. 1160?} & El segundo párrafo (imposibilidad durante la mora del deudor). \\
+\rowcolor{unschpale}\textbf{Si el incumplimiento de no hacer es irreversible, ¿qué le queda al acreedor?} & Dejar sin efecto la obligación (1158.3) e indemnización (1159). \\
+\textbf{¿Por qué casi no hay mora en el no hacer?} & Porque el incumplimiento se consuma con el solo acto prohibido. \\
+\rowcolor{unschpale}\textbf{¿Qué vía procesal protege al poseedor perturbado por una obra?} & El interdicto de retener (art. 606 CPC); no existe interdicto de obra nueva autónomo. \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1158-1160.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

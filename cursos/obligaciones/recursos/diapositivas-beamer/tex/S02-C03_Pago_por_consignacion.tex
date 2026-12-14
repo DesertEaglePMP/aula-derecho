@@ -1,0 +1,224 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Pago por consignación]{Pago por consignación}
+\subtitle{C03 $\cdot$ Arts. 1251-1255 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Pago por consignación: idea central}
+\begin{block}{Idea central en 30 segundos}El deudor se libera \textbf{depositando} la prestación cuando el acreedor no colabora. Requisitos (1251): \textbf{ofrecimiento} previo (o puesta a disposición pactada) + \textbf{mora del acreedor} o \textbf{negativa} (expresa o tácita). Ofrecimiento \textbf{judicial} o \textbf{extrajudicial} (carta notarial con \textbf{5 días} de anticipación, o \textbf{10} si no hay fecha). Si no hay oposición en \textbf{5 días} o se desestima, el pago vale \textbf{retroactivamente desde el ofrecimiento} (1254). Puede desistirse antes de la aceptación (1255).\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Consignación}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Naturaleza}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Es un pago\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Liberación coactiva\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Ius solvendi del deudor};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Requisitos - 1251}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Obligación exigible\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Ofrecimiento previo\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Mora del acreedor o negativa: Expresa; Tácita\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Depósito};
+\node[mbox=mmC,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmC!70!black}{Ofrecimiento - 1252}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Judicial: Si se pactó; Acreedor desconocido o incierto; Ausente o sin representante o apoyo; Crédito litigioso\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Extrajudicial: Forma pactada; Carta notarial 5 o 10 días};
+\node[mbox=mmD,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmD!70!black}{Trámite - 1253}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No contencioso - CPC 802 a 816\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Oposición en proceso contencioso};
+\node[mbox=mmE,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{Efecto - 1254}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Retroactivo al ofrecimiento};
+\node[mbox=mmF,anchor=north west] (R3) at ([yshift=-2.2mm]R2.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{Desistimiento - 1255}}};
+\path let \p1=(L0.north), \p2=(L1.south), \p3=(R3.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Consignación};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R3.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{La consignación en una línea de tiempo}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\draw[unsch,line width=2pt,-{Stealth[length=7pt]}] (-5.6,0) -- (5.8,0);
+\foreach \x/\n/\t/\b in {-4.6/1/{Ofrecimiento}/{judicial o extrajudicial (carta notarial: 5 días antes; 10 si no hay fecha)},-1.6/2/{Negativa o mora del acreedor}/{expresa o tácita: no recibe, no responde, no coopera (1251)},1.4/3/{Depósito}/{la prestación queda a disposición del juez},4.4/4/{Sin oposición en 5 días o se desestima}/{el pago queda válido}}{
+  \node[persona,minimum size=.7cm] at (\x,0) {\n};
+  \node[caja,text width=2.45cm,anchor=south] at (\x,0.55) {\textbf{\t}};
+  \node[text width=2.45cm,align=center,anchor=north,font=\tiny\sffamily] at (\x,-0.5) {\b};
+}
+\draw[okgreen,line width=1.2pt,-{Stealth[length=5pt]}] (4.4,-1.55) to[bend left=12] node[etq,text=okgreen,below=2pt]{\textbf{efecto retroactivo}: el deudor se libera desde el ofrecimiento (1254)} (-4.6,-1.55);
+\node[cajan,text width=5cm,align=left] at (-2.9,-3.15) {\textbf{Desistimiento (1255):} el deudor puede retirar el depósito antes de que el acreedor lo acepte o de que haya cosa juzgada.};
+\node[cajav,text width=5cm,align=left] at (2.9,-3.15) {\textbf{Para qué sirve:} el deudor diligente no carga con la mora, los intereses ni el riesgo por la negativa del acreedor.};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Esquema de decisión}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.897in,minimum height=0.215in,text width=1.827in] (A) at (2.375,3.194) {El acreedor no recibe o no colabora};
+\node[fbox,minimum width=2.403in,minimum height=0.215in,text width=2.333in] (B) at (2.375,2.708) {Ofrecimiento: judicial o extrajudicial (1252)};
+\node[fbox,minimum width=2.100in,minimum height=0.215in,text width=2.030in] (C) at (2.375,2.222) {Depósito / consignación judicial (1253)};
+\node[fdia,minimum width=2.280in,minimum height=0.295in,text width=2.210in] (D) at (1.153,1.674) {\textbf{¿El acreedor se opone dentro de 5 días?}};
+\node[fend,minimum width=1.847in,minimum height=0.340in,text width=1.777in] (OK) at (1.042,0.188) {Pago válido con efecto RETROACTIVO\\a la fecha del ofrecimiento (1254)};
+\node[fdia,minimum width=1.623in,minimum height=0.420in,text width=1.553in] (E) at (2.111,0.931) {\textbf{¿La oposición se desestima\\con cosa juzgada?}};
+\node[fend,minimum width=1.291in,minimum height=0.215in,text width=1.221in] (F) at (2.736,0.188) {No hay pago liberatorio};
+\node[fend,minimum width=2.352in,minimum height=0.340in,text width=2.282in] (G) at (3.597,1.674) {Antes de la aceptación o de la cosa juzgada,\\el deudor puede retirar el depósito (1255)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.375,3.065) .. controls (2.375,3.038) and (2.375,3.007) .. (2.375,2.977);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.375,2.579) .. controls (2.375,2.551) and (2.375,2.521) .. (2.375,2.490);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.110,2.095) .. controls (1.968,2.035) and (1.789,1.959) .. (1.625,1.889);
+\draw[dashed,-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.640,2.095) .. controls (2.763,2.043) and (2.913,1.979) .. (3.058,1.917);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.135,1.514) .. controls (1.123,1.412) and (1.107,1.274) .. (1.097,1.153) .. controls (1.079,0.942) and (1.066,0.703) .. (1.056,0.518);
+\node[elab] at (1.167,0.931) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.351,1.512) .. controls (1.457,1.433) and (1.591,1.333) .. (1.717,1.239);
+\node[elab] at (1.715,1.319) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.796,0.706) .. controls (1.679,0.627) and (1.544,0.537) .. (1.422,0.456);
+\node[elab] at (1.660,0.542) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.295,0.706) .. controls (2.374,0.616) and (2.466,0.510) .. (2.546,0.419);
+\node[elab] at (2.556,0.542) {No};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.102\linewidth}>{\raggedright\arraybackslash}p{0.457\linewidth}>{\raggedright\arraybackslash}p{0.375\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1251} & Libera si consigna con ofrecimiento + mora o negativa del acreedor & Negativa tácita: evasivas, inasistencia, no dar recibo \\
+\textbf{Art. 1252} & Ofrecimiento judicial o extrajudicial & Carta notarial: 5 días antes (10 si no hay fecha) \\
+\rowcolor{unschpale}\textbf{Art. 1253} & Proceso no contencioso; oposición en el contencioso & CPC 802-816 \\
+\textbf{Art. 1254} & Efecto retroactivo al ofrecimiento si no hay oposición en 5 días o se desestima &  \\
+\rowcolor{unschpale}\textbf{Art. 1255} & Desistimiento y retiro del depósito & Antes de aceptación o de cosa juzgada \\
+\textbf{Art. 1338} & Mora del acreedor & La consignación no es requisito de la mora del acreedor \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} El arrendador que no recibe (Miraflores)}Quiere desalojar y no recibe la renta, no contesta ni da recibos.\end{block}
+\begin{exampleblock}{Solución}Negativa tácita. Carta notarial + consignación; sin oposición en 5 días, vale desde el ofrecimiento (1251, 1252, 1254).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Acreedor fallecido, herederos inciertos (Cusco)}Dos personas dicen ser herederos del proveedor.\end{block}
+\begin{exampleblock}{Solución}Acreedor incierto y crédito reclamado por varios: ofrecimiento judicial y consignación; el juez decide (1252, 1253).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Procede sin ofrecimiento previo''} & requiere ofrecimiento (1251.1). \\
+\emph{``Extingue desde el depósito''} & desde el \textbf{ofrecimiento} (1254). \\
+\rowcolor{badbg}\emph{``Nunca se puede retirar el depósito''} & sí, antes de aceptación o cosa juzgada (1255). \\
+\emph{``La oposición se ve en el mismo no contencioso''} & va al contencioso (1253). \\
+\rowcolor{badbg}\emph{``El acreedor puede rechazar un pago parcial sin caer en mora''} & \textbf{Verdadero:} (1221). \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Cuáles son los requisitos del pago por consignación (1251)?\item ¿Con cuánta anticipación se hace el ofrecimiento extrajudicial por carta notarial?\item ¿Desde cuándo surte efecto el pago por consignación?\item ¿Hasta cuándo puede el deudor retirar el depósito?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Cuáles son los requisitos del pago por consignación (1251)?} & Ofrecimiento al acreedor (o puesta a disposición pactada) y mora del acreedor o negativa injustificada a recibir, expresa o tácita; más el depósito. \\
+\textbf{¿Con cuánta anticipación se hace el ofrecimiento extrajudicial por carta notarial?} & 5 días antes del vencimiento; 10 días antes de la fecha que señale el deudor si no hay plazo (1252). \\
+\rowcolor{unschpale}\textbf{¿Desde cuándo surte efecto el pago por consignación?} & Retroactivamente desde la fecha del ofrecimiento, si no hay oposición en 5 días o si esta se desestima con cosa juzgada (1254). \\
+\textbf{¿Hasta cuándo puede el deudor retirar el depósito?} & Antes de la aceptación del acreedor o, si hubo oposición, mientras no se desestime con cosa juzgada (1255). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1251-1255.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

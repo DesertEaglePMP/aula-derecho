@@ -1,0 +1,426 @@
+{
+ "nodes": [
+  {
+   "id": "inicio",
+   "type": "file",
+   "file": "00 Inicio.md",
+   "x": 560,
+   "y": -260,
+   "width": 420,
+   "height": 160,
+   "color": "1"
+  },
+  {
+   "id": "g0",
+   "type": "group",
+   "label": "S01 · Modalidades",
+   "x": -20,
+   "y": -40,
+   "width": 460,
+   "height": 900,
+   "color": "4"
+  },
+  {
+   "id": "n0_0",
+   "type": "file",
+   "file": "1 Temas/S01 Modalidades/T02 Obligaciones de hacer.md",
+   "x": 0,
+   "y": 0,
+   "width": 420,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "n0_1",
+   "type": "file",
+   "file": "1 Temas/S01 Modalidades/T03 Obligaciones de no hacer.md",
+   "x": 0,
+   "y": 120,
+   "width": 420,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "n0_2",
+   "type": "file",
+   "file": "1 Temas/S01 Modalidades/T04 Obligaciones alternativas y facultativas.md",
+   "x": 0,
+   "y": 240,
+   "width": 420,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "n0_3",
+   "type": "file",
+   "file": "1 Temas/S01 Modalidades/T05 Obligaciones divisibles e indivisibles.md",
+   "x": 0,
+   "y": 360,
+   "width": 420,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "n0_4",
+   "type": "file",
+   "file": "1 Temas/S01 Modalidades/T06 Obligaciones mancomunadas y solidarias.md",
+   "x": 0,
+   "y": 480,
+   "width": 420,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "n0_5",
+   "type": "file",
+   "file": "1 Temas/S01 Modalidades/T07 Reconocimiento de las obligaciones.md",
+   "x": 0,
+   "y": 600,
+   "width": 420,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "n0_6",
+   "type": "file",
+   "file": "1 Temas/S01 Modalidades/T08 Transmisión de las obligaciones (cesión de derechos).md",
+   "x": 0,
+   "y": 720,
+   "width": 420,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "g1",
+   "type": "group",
+   "label": "S02 · El pago",
+   "x": 540,
+   "y": -40,
+   "width": 460,
+   "height": 900,
+   "color": "5"
+  },
+  {
+   "id": "n1_0",
+   "type": "file",
+   "file": "1 Temas/S02 El pago/C01 Pago - Disposiciones generales.md",
+   "x": 560,
+   "y": 0,
+   "width": 420,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "n1_1",
+   "type": "file",
+   "file": "1 Temas/S02 El pago/C02 Pago de intereses.md",
+   "x": 560,
+   "y": 120,
+   "width": 420,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "n1_2",
+   "type": "file",
+   "file": "1 Temas/S02 El pago/C03 Pago por consignación.md",
+   "x": 560,
+   "y": 240,
+   "width": 420,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "n1_3",
+   "type": "file",
+   "file": "1 Temas/S02 El pago/C04 Imputación del pago.md",
+   "x": 560,
+   "y": 360,
+   "width": 420,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "n1_4",
+   "type": "file",
+   "file": "1 Temas/S02 El pago/C05 Pago con subrogación.md",
+   "x": 560,
+   "y": 480,
+   "width": 420,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "n1_5",
+   "type": "file",
+   "file": "1 Temas/S02 El pago/C06 Dación en pago.md",
+   "x": 560,
+   "y": 600,
+   "width": 420,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "n1_6",
+   "type": "file",
+   "file": "1 Temas/S02 El pago/C07 Pago indebido.md",
+   "x": 560,
+   "y": 720,
+   "width": 420,
+   "height": 90,
+   "color": "5"
+  },
+  {
+   "id": "g2",
+   "type": "group",
+   "label": "Extinción e inejecución",
+   "x": 1100,
+   "y": -40,
+   "width": 460,
+   "height": 540,
+   "color": "6"
+  },
+  {
+   "id": "n2_0",
+   "type": "file",
+   "file": "1 Temas/S03 Extinción e inejecución/E01 Otros medios extintivos.md",
+   "x": 1120,
+   "y": 0,
+   "width": 420,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "n2_1",
+   "type": "file",
+   "file": "1 Temas/S03 Extinción e inejecución/E02 Inejecución de obligaciones.md",
+   "x": 1120,
+   "y": 120,
+   "width": 420,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "n2_2",
+   "type": "file",
+   "file": "1 Temas/S03 Extinción e inejecución/E03 La mora.md",
+   "x": 1120,
+   "y": 240,
+   "width": 420,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "n2_3",
+   "type": "file",
+   "file": "1 Temas/S03 Extinción e inejecución/E04 Cláusula penal.md",
+   "x": 1120,
+   "y": 360,
+   "width": 420,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "tip",
+   "type": "text",
+   "text": "## Cómo leer este mapa\n- Cada tarjeta abre la nota del tema.\n- Las flechas naranjas unen figuras que se suelen confundir en el examen.\n- Cuadros: [[Cuadro - Indivisibilidad vs solidaridad]], [[Cuadro - Cesión, subrogación y pago por tercero]], [[Cuadro - Medios extintivos]]",
+   "x": 1700,
+   "y": -40,
+   "width": 420,
+   "height": 300,
+   "color": "3"
+  },
+  {
+   "id": "danger",
+   "type": "text",
+   "text": "## ⚠️ No olvidar\n- **1257**: intereses → gastos → capital\n- **1183**: la solidaridad no se presume\n- **1171**: en la duda, facultativa\n- **1217**: derogado\n- **1274**: pago indebido prescribe a 5 años",
+   "x": 1700,
+   "y": 300,
+   "width": 420,
+   "height": 300,
+   "color": "1"
+  }
+ ],
+ "edges": [
+  {
+   "id": "en0_1",
+   "fromNode": "n0_0",
+   "fromSide": "bottom",
+   "toNode": "n0_1",
+   "toSide": "top"
+  },
+  {
+   "id": "en0_2",
+   "fromNode": "n0_1",
+   "fromSide": "bottom",
+   "toNode": "n0_2",
+   "toSide": "top"
+  },
+  {
+   "id": "en0_3",
+   "fromNode": "n0_2",
+   "fromSide": "bottom",
+   "toNode": "n0_3",
+   "toSide": "top"
+  },
+  {
+   "id": "en0_4",
+   "fromNode": "n0_3",
+   "fromSide": "bottom",
+   "toNode": "n0_4",
+   "toSide": "top"
+  },
+  {
+   "id": "en0_5",
+   "fromNode": "n0_4",
+   "fromSide": "bottom",
+   "toNode": "n0_5",
+   "toSide": "top"
+  },
+  {
+   "id": "en0_6",
+   "fromNode": "n0_5",
+   "fromSide": "bottom",
+   "toNode": "n0_6",
+   "toSide": "top"
+  },
+  {
+   "id": "ei0",
+   "fromNode": "inicio",
+   "fromSide": "bottom",
+   "toNode": "n0_0",
+   "toSide": "top"
+  },
+  {
+   "id": "en1_1",
+   "fromNode": "n1_0",
+   "fromSide": "bottom",
+   "toNode": "n1_1",
+   "toSide": "top"
+  },
+  {
+   "id": "en1_2",
+   "fromNode": "n1_1",
+   "fromSide": "bottom",
+   "toNode": "n1_2",
+   "toSide": "top"
+  },
+  {
+   "id": "en1_3",
+   "fromNode": "n1_2",
+   "fromSide": "bottom",
+   "toNode": "n1_3",
+   "toSide": "top"
+  },
+  {
+   "id": "en1_4",
+   "fromNode": "n1_3",
+   "fromSide": "bottom",
+   "toNode": "n1_4",
+   "toSide": "top"
+  },
+  {
+   "id": "en1_5",
+   "fromNode": "n1_4",
+   "fromSide": "bottom",
+   "toNode": "n1_5",
+   "toSide": "top"
+  },
+  {
+   "id": "en1_6",
+   "fromNode": "n1_5",
+   "fromSide": "bottom",
+   "toNode": "n1_6",
+   "toSide": "top"
+  },
+  {
+   "id": "ei1",
+   "fromNode": "inicio",
+   "fromSide": "bottom",
+   "toNode": "n1_0",
+   "toSide": "top"
+  },
+  {
+   "id": "en2_1",
+   "fromNode": "n2_0",
+   "fromSide": "bottom",
+   "toNode": "n2_1",
+   "toSide": "top"
+  },
+  {
+   "id": "en2_2",
+   "fromNode": "n2_1",
+   "fromSide": "bottom",
+   "toNode": "n2_2",
+   "toSide": "top"
+  },
+  {
+   "id": "en2_3",
+   "fromNode": "n2_2",
+   "fromSide": "bottom",
+   "toNode": "n2_3",
+   "toSide": "top"
+  },
+  {
+   "id": "ei2",
+   "fromNode": "inicio",
+   "fromSide": "bottom",
+   "toNode": "n2_0",
+   "toSide": "top"
+  },
+  {
+   "id": "x0",
+   "fromNode": "n0_3",
+   "fromSide": "right",
+   "toNode": "n0_4",
+   "toSide": "left",
+   "label": "Indivisible vs solidaria",
+   "color": "2"
+  },
+  {
+   "id": "x1",
+   "fromNode": "n0_6",
+   "fromSide": "right",
+   "toNode": "n1_4",
+   "toSide": "left",
+   "label": "Cesión vs subrogación",
+   "color": "2"
+  },
+  {
+   "id": "x2",
+   "fromNode": "n0_4",
+   "fromSide": "right",
+   "toNode": "n1_4",
+   "toSide": "left",
+   "label": "Codeudor que paga: 1263",
+   "color": "2"
+  },
+  {
+   "id": "x3",
+   "fromNode": "n0_2",
+   "fromSide": "right",
+   "toNode": "n1_5",
+   "toSide": "left",
+   "label": "Facultativa vs dación",
+   "color": "2"
+  },
+  {
+   "id": "x4",
+   "fromNode": "n1_1",
+   "fromSide": "right",
+   "toNode": "n2_2",
+   "toSide": "left",
+   "label": "Moratorio: 1246 y 1324",
+   "color": "2"
+  },
+  {
+   "id": "x5",
+   "fromNode": "n0_0",
+   "fromSide": "right",
+   "toNode": "n2_1",
+   "toSide": "left",
+   "label": "Inejecución 1314 y ss.",
+   "color": "2"
+  }
+ ]
+}

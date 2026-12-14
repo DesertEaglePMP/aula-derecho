@@ -1,0 +1,283 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[El pago: disposiciones generales]{El pago: disposiciones generales}
+\subtitle{C01 $\cdot$ Arts. 1220-1241 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{El pago: disposiciones generales: idea central}
+\begin{block}{Idea central en 30 segundos}Pago = \textbf{ejecución íntegra} de la prestación (1220), de dar, hacer o no hacer. Requisitos: obligación preexistente, \textbf{identidad} (1132), \textbf{integridad} (1220-1221), circunstancias de lugar, tiempo y gastos. Puede pagar \textbf{cualquiera} (1222); el tercero sin asentimiento solo cobra \textbf{lo útil}. Se paga al acreedor o designado (1224) o al \textbf{acreedor aparente} de buena fe (1225). Lugar: \textbf{domicilio del deudor} (1238). Gastos: \textbf{del deudor} (1241).\end{block}
+\vspace{2mm}\begin{alertblock}{Corrección normativa}\small Desde el \textbf{D. Leg. 1384 (2018)} el art. 43 solo comprende a menores de 16 años y el 44 regula la capacidad restringida. Las personas con discapacidad tienen capacidad plena con apoyos (arts. 3, 42 y 659-A).\end{alertblock}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: El pago}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Concepto - 1220}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Ejecución íntegra\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Dar, hacer o no hacer};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Requisitos}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Obligación preexistente\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Identidad - 1132\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Integridad - 1220 y 1221\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Animus solvendi no esencial};
+\node[mbox=mmC,anchor=north east] (L2) at ([yshift=-2.2mm]L1.south east) {\textbf{\footnotesize\textcolor{mmC!70!black}{Solvens}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Deudor\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Tercero - 1222\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Aptitud legal - 1223};
+\node[mbox=mmD,anchor=north east] (L3) at ([yshift=-2.2mm]L2.south east) {\textbf{\footnotesize\textcolor{mmD!70!black}{Accipiens}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Acreedor o designado - 1224\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Acreedor aparente - 1225\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Portador de recibo - 1226\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Incapaz - 1227\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pago tras embargo - 1228};
+\node[mbox=mmE,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmE!70!black}{Prueba}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,La prueba el que paga - 1229\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Retención por recibo - 1230\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Presunciones - 1231 y 1232};
+\node[mbox=mmF,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{Títulos valores - 1233}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pro solvendo regla\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pro soluto por pacto};
+\node[mbox=mmA,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmA!70!black}{Moneda}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Nominalismo - 1234\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Valorismo - 1235 y 1236\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Moneda extranjera - 1237};
+\node[mbox=mmB,anchor=north west] (R3) at ([yshift=-2.2mm]R2.south west) {\textbf{\footnotesize\textcolor{mmB!70!black}{Circunstancias}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Lugar - 1238 y 1239\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Tiempo - 1240\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Gastos - 1241};
+\path let \p1=(L0.north), \p2=(L3.south), \p3=(R3.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {El pago};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L2.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L3.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R3.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{El pago en seis preguntas}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.7cm,font=\small\sffamily\bfseries] (P) at (0,0) {PAGO\\1220};
+\node[caja,text width=3.6cm,align=left] (q1) at (-4.1,1.9) {\textbf{¿Quién paga?} (\emph{solvens})\\El deudor o \textbf{cualquier tercero} (1222). Sin asentimiento del deudor, el tercero solo cobra \textbf{lo útil}. Excepción: \emph{intuitu personae}.};
+\node[caja,text width=3.6cm,align=left] (q2) at (4.1,1.9) {\textbf{¿A quién?} (\emph{accipiens})\\Al acreedor o al designado (1224). Libera el pago de buena fe al \textbf{acreedor aparente} (1225).};
+\node[caja,text width=3.6cm,align=left] (q3) at (-4.1,0) {\textbf{¿Qué?}\\\textbf{Identidad}: el bien debido y no otro (1132). \textbf{Integridad}: todo, no por partes (1220-1221).};
+\node[caja,text width=3.6cm,align=left] (q4) at (4.1,0) {\textbf{¿Dónde?}\\En el \textbf{domicilio del deudor}, salvo pacto, ley o naturaleza de la obligación (1238).};
+\node[caja,text width=3.6cm,align=left] (q5) at (-4.1,-1.9) {\textbf{¿Cuándo?}\\En el plazo pactado. Sin plazo: el acreedor puede exigir el pago \textbf{inmediatamente} (1240).};
+\node[caja,text width=3.6cm,align=left] (q6) at (4.1,-1.9) {\textbf{¿Quién lo prueba y quién lo costea?}\\Prueba quien dice haber pagado (1229). Gastos: \textbf{del deudor} (1241).};
+\foreach \q in {q1,q3,q5} \draw[flecha] (P) -- (\q.east);
+\foreach \q in {q2,q4,q6} \draw[flecha] (P) -- (\q.west);
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: ¿el pago extingue la obligación?}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.645in,minimum height=0.215in,text width=1.575in] (A) at (1.625,3.819) {Alguien entrega una prestación};
+\node[fdia,minimum width=1.219in,minimum height=0.295in,text width=1.149in] (B) at (1.625,3.299) {\textbf{¿Existía la deuda?}};
+\node[fend,minimum width=1.140in,minimum height=0.215in,text width=1.070in] (PI) at (1.472,2.646) {Pago indebido (1267)};
+\node[fdia,minimum width=1.471in,minimum height=0.295in,text width=1.401in] (C) at (2.903,2.646) {\textbf{¿Es lo debido, íntegro?}};
+\node[fdia,minimum width=1.320in,minimum height=0.295in,text width=1.250in] (C1) at (1.208,1.993) {\textbf{¿El acreedor acepta?}};
+\node[fend,minimum width=1.190in,minimum height=0.215in,text width=1.120in] (DP) at (0.611,1.264) {Dación en pago (1265)};
+\node[fend,minimum width=1.393in,minimum height=0.215in,text width=1.323in] (NO) at (2.028,1.264) {No paga: identidad (1132)};
+\node[fend,minimum width=1.796in,minimum height=0.215in,text width=1.726in] (C2) at (2.903,1.993) {El acreedor puede rechazar (1221)};
+\node[fdia,minimum width=1.168in,minimum height=0.295in,text width=1.098in] (D) at (4.514,1.993) {\textbf{¿A quién se pagó?}};
+\node[fbox,minimum width=0.888in,minimum height=0.215in,text width=0.818in] (OK) at (3.556,1.264) {Extingue (1224)};
+\node[fend,minimum width=1.443in,minimum height=0.215in,text width=1.373in] (D1) at (5.111,1.264) {Solo si le fue útil (1227)};
+\node[fend,minimum width=1.039in,minimum height=0.215in,text width=0.969in] (D2) at (6.486,1.264) {No extingue (1228)};
+\node[fdia,minimum width=1.168in,minimum height=0.295in,text width=1.098in] (E) at (3.556,0.743) {\textbf{¿Pagó un tercero?}};
+\node[fend,minimum width=1.796in,minimum height=0.215in,text width=1.726in] (E1) at (2.694,0.125) {Subrogación convencional (1261.2)};
+\node[fend,minimum width=1.393in,minimum height=0.215in,text width=1.323in] (E2) at (4.417,0.125) {Solo cobra lo útil (1222)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.625,3.691) .. controls (1.625,3.663) and (1.625,3.633) .. (1.625,3.601);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.588,3.133) .. controls (1.571,3.066) and (1.552,2.984) .. (1.533,2.908);
+\node[elab] at (1.639,2.972) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.928,3.137) .. controls (2.092,3.056) and (2.297,2.956) .. (2.477,2.868);
+\node[elab] at (2.396,2.972) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.506,2.485) .. controls (2.278,2.401) and (1.989,2.295) .. (1.742,2.204);
+\node[elab] at (2.410,2.319) {Otra cosa};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.903,2.481) .. controls (2.903,2.415) and (2.903,2.335) .. (2.903,2.261);
+\node[elab] at (3.076,2.319) {Parcial};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.280,2.485) .. controls (3.495,2.402) and (3.767,2.297) .. (4.000,2.206);
+\node[elab] at (3.854,2.319) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.082,1.830) .. controls (0.999,1.734) and (0.890,1.605) .. (0.798,1.497);
+\node[elab] at (1.035,1.611) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.382,1.830) .. controls (1.501,1.728) and (1.661,1.592) .. (1.792,1.480);
+\node[elab] at (1.833,1.611) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.913,1.842) .. controls (3.896,1.839) and (3.878,1.836) .. (3.861,1.833) .. controls (3.722,1.812) and (2.692,1.826) .. (2.597,1.722) .. controls (2.530,1.649) and (2.536,1.577) .. (2.597,1.500) .. controls (2.648,1.436) and (2.794,1.389) .. (2.957,1.355);
+\node[elab] at (3.146,1.611) {Acreedor o designado};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.977,1.832) .. controls (3.915,1.802) and (3.856,1.765) .. (3.806,1.722) .. controls (3.768,1.691) and (3.717,1.604) .. (3.670,1.515);
+\node[elab] at (4.375,1.611) {Acreedor aparente, de\\ buena fe};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.837,1.831) .. controls (4.882,1.800) and (4.924,1.764) .. (4.958,1.722) .. controls (5.004,1.667) and (5.036,1.597) .. (5.059,1.530);
+\node[elab] at (5.431,1.611) {Incapaz sin\\ representante};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (5.113,1.909) .. controls (5.336,1.870) and (5.588,1.811) .. (5.806,1.722) .. controls (5.958,1.660) and (6.114,1.562) .. (6.237,1.473);
+\node[elab] at (6.688,1.611) {Tras notificación\\ judicial de no pagar};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.556,1.136) .. controls (3.556,1.108) and (3.556,1.077) .. (3.556,1.045);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.343,0.583) .. controls (3.232,0.507) and (3.095,0.413) .. (2.975,0.331);
+\node[elab] at (3.632,0.417) {Con asentimiento};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.916,0.581) .. controls (3.978,0.549) and (4.042,0.512) .. (4.097,0.472) .. controls (4.143,0.439) and (4.187,0.399) .. (4.228,0.359);
+\node[elab] at (4.653,0.417) {Sin asentimiento};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa (lo más preguntado) (1/2)}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.113\linewidth}>{\raggedright\arraybackslash}p{0.442\linewidth}>{\raggedright\arraybackslash}p{0.379\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1220} & Pago = ejecución íntegra & \textbf{Integridad}. La identidad está en el 1132 \\
+\textbf{Art. 1221} & No hay que aceptar pagos parciales & Salvo ley o pacto; parte líquida exigible \\
+\rowcolor{unschpale}\textbf{Art. 1222} & Puede pagar cualquiera & Sin asentimiento: solo lo útil \\
+\textbf{Art. 1223} & Pago válido de quien tiene aptitud legal & Leer con D. Leg. 1384 (2018) \\
+\rowcolor{unschpale}\textbf{Art. 1224} & Pago al acreedor o designado & Salvo ratificación o aprovechamiento \\
+\textbf{Art. 1225} & Acreedor aparente & Buena fe del \emph{solvens} \\
+\rowcolor{unschpale}\textbf{Art. 1226} & El portador de recibo se presume autorizado & \emph{Iuris tantum} \\
+\textbf{Art. 1227} & Pago a incapaz sin asentimiento del representante & Extingue en lo útil \\
+\rowcolor{unschpale}\textbf{Art. 1228} & Pago tras notificación judicial de no pagar & No extingue \\
+\textbf{Art. 1229} & La prueba del pago es de quien lo alega &  \\
+\rowcolor{unschpale}\textbf{Art. 1230} & Retener el pago hasta tener recibo &  \\
+\textbf{Art. 1231} & Recibo de la última cuota $\rightarrow$ presume las anteriores & \emph{Iuris tantum} \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Base normativa (lo más preguntado) (2/2)}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.113\linewidth}>{\raggedright\arraybackslash}p{0.442\linewidth}>{\raggedright\arraybackslash}p{0.379\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1232} & Recibo de capital sin reserva $\rightarrow$ presume intereses &  \\
+\textbf{Art. 1233} & Títulos valores: extinguen cuando se pagan o se perjudican por culpa del acreedor & Pro solvendo; acción causal en suspenso \\
+\rowcolor{unschpale}\textbf{Art. 1234} & Nominalismo &  \\
+\textbf{Art. 1235-1236} & Cláusulas valoristas; obligaciones de valor al día del pago &  \\
+\rowcolor{unschpale}\textbf{Art. 1237} & Moneda extranjera: puede pagarse en soles & Con retraso, el acreedor elige la fecha del tipo de cambio \\
+\textbf{Art. 1238} & Lugar: domicilio del deudor & Salvo pacto, ley, naturaleza \\
+\rowcolor{unschpale}\textbf{Art. 1239} & Cambio de domicilio del deudor & Acreedor elige \\
+\textbf{Art. 1240} & Sin plazo: exigible de inmediato & Excepciones: 182 y 1656 (mutuo: 30 días) \\
+\rowcolor{unschpale}\textbf{Art. 1241} & Gastos del pago: deudor & Gastos del contrato: por mitades (1364) \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} El amigo que paga sin avisar (Arequipa)}Rosa debía S/ 20,000 a una cooperativa, que ya le condonó S/ 5,000; sin saberlo, Luis paga S/ 20,000 sin consultarla.\end{block}
+\begin{exampleblock}{Solución}Pago válido; Luis solo cobra a Rosa lo útil: S/ 15,000. Los S/ 5,000 los reclama a la cooperativa como pago indebido (1222 y 1267).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Dólares pagados en soles con retraso (Lima)}Debe US\$ 10,000 al 1 de marzo, paga en soles el 30 de abril; el tipo de cambio subió.\end{block}
+\begin{exampleblock}{Solución}Por el retraso, el \textbf{acreedor} elige el tipo de cambio del vencimiento o del pago (escogerá el más alto). El deudor lo evita pagando en dólares (1237).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``El tercero sin asentimiento cobra todo''} & solo lo útil (1222). \\
+\emph{``Entregar una letra extingue la deuda''} & pro solvendo, salvo pacto pro soluto (1233). \\
+\rowcolor{badbg}\emph{``Pagar al acreedor aparente nunca libera''} & libera si hay buena fe (1225). \\
+\emph{``Sin plazo, siempre exigible de inmediato''} & excepciones del 182 y del mutuo (1656). \\
+\rowcolor{badbg}\emph{``Gastos del pago y del contrato, igual regla''} & 1241 (deudor) vs 1364 (mitades). \\
+\emph{``El art. 1220 consagra la identidad''} & la integridad; la identidad es el 1132. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Qué principio consagra el art. 1220?\item ¿Qué puede exigir al deudor el tercero que pagó sin su asentimiento?\item ¿Cuándo libera el pago al acreedor aparente?\item ¿Dónde se paga si no hay pacto?\item ¿Quién asume los gastos del pago?\item ¿Qué efecto tiene, como regla, la entrega de un título valor?\item Si el deudor de moneda extranjera paga en soles con retraso, ¿quién elige el tipo de cambio?\item ¿El recibo de la última cuota prueba el pago de las anteriores?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Qué principio consagra el art. 1220?} & La integridad: el pago se entiende efectuado solo cuando se ejecuta íntegramente la prestación. La identidad está en el art. 1132. \\
+\textbf{¿Qué puede exigir al deudor el tercero que pagó sin su asentimiento?} & Solo aquello en que el pago le fue útil (1222). \\
+\rowcolor{unschpale}\textbf{¿Cuándo libera el pago al acreedor aparente?} & Cuando quien cobra está en posesión del derecho de cobrar y el deudor paga de buena fe (1225). \\
+\textbf{¿Dónde se paga si no hay pacto?} & En el domicilio del deudor (1238). \\
+\rowcolor{unschpale}\textbf{¿Quién asume los gastos del pago?} & El deudor (1241). \\
+\textbf{¿Qué efecto tiene, como regla, la entrega de un título valor?} & Pro solvendo: la obligación primitiva se extingue cuando el título se paga o se perjudica por culpa del acreedor, salvo pacto; mientras tanto la acción causal queda en suspenso (1233). \\
+\rowcolor{unschpale}\textbf{Si el deudor de moneda extranjera paga en soles con retraso, ¿quién elige el tipo de cambio?} & El acreedor: el del día del vencimiento o el del día del pago (1237). \\
+\textbf{¿El recibo de la última cuota prueba el pago de las anteriores?} & Lo presume, salvo prueba en contrario (1231). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1220-1241.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

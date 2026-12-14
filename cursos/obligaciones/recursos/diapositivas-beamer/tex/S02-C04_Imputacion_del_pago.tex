@@ -1,0 +1,237 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Imputación del pago]{Imputación del pago}
+\subtitle{C04 $\cdot$ Arts. 1256-1259 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Imputación del pago: idea central}
+\begin{block}{Idea central en 30 segundos}¿Qué deuda se extingue con un pago que no alcanza para todas? Orden: \textbf{1.\textsuperscript{o} deudor} (1256) $\rightarrow$ \textbf{2.\textsuperscript{o} acreedor} por recibo aceptado (1258) $\rightarrow$ \textbf{3.\textsuperscript{o} ley} (1259): menos garantizada $\rightarrow$ más onerosa $\rightarrow$ más antigua $\rightarrow$ proporcional. Dentro de una deuda, sin asentimiento del acreedor: \textbf{intereses $\rightarrow$ gastos $\rightarrow$ capital} (1257).\end{block}
+\vspace{2mm}\begin{alertblock}{Corrección importante}\small El art. 1257 imputa \textbf{primero a INTERESES, luego a GASTOS y al final a CAPITAL}. La síntesis del proyecto (\texttt{Sintesis\_Obligaciones\_Examen\_Final.docx}) dice ``gastos, intereses, capital'': \textbf{está mal}. El texto legal dice que el deudor no puede aplicar el pago ``al capital antes que a los gastos, ni a estos antes que a los intereses''.\end{alertblock}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Imputación del pago}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Presupuestos}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Mismo deudor y acreedor\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Varias deudas homogéneas\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pago insuficiente\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No cabe en no hacer};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{1 Por el deudor - 1256}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Al pagar o antes de aceptar recibo\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No a deuda ilíquida o no vencida sin asentimiento\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Respeta el 1257};
+\node[mbox=mmC,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmC!70!black}{Orden interno - 1257}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,1 Intereses\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,2 Gastos\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,3 Capital};
+\node[mbox=mmD,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmD!70!black}{2 Por el acreedor - 1258}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Recibo aceptado por el deudor};
+\node[mbox=mmE,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{3 Legal - 1259}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Menos garantizada\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Más onerosa\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Más antigua\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Proporcional};
+\path let \p1=(L0.north), \p2=(L1.south), \p3=(R2.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Imputación del pago};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Imputación con números}
+\begin{columns}[T]
+\column{.48\textwidth}
+\begin{block}{Caso A: dentro de una sola deuda (1257)}
+\footnotesize Debe: capital S/ 10,000, intereses S/ 800, gastos S/ 200. Paga \textbf{S/ 1,500}. El acreedor no acepta que vaya al capital.
+\end{block}
+\centering
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[cajav,minimum width=5cm] (i) at (0,0) {\textbf{1.\textsuperscript{o} Intereses:} 800 \ok\ (quedan 700)};
+\node[cajav,minimum width=5cm] (g) at (0,-.7) {\textbf{2.\textsuperscript{o} Gastos:} 200 \ok\ (quedan 500)};
+\node[cajan,minimum width=5cm] (c) at (0,-1.4) {\textbf{3.\textsuperscript{o} Capital:} 500 $\Rightarrow$ saldo 9,500};
+\draw[flecha] (i) -- (g); \draw[flecha] (g) -- (c);
+\end{tikzpicture}
+\column{.5\textwidth}
+\begin{block}{Caso B: varias deudas (1259)}
+\footnotesize Debe al mismo acreedor: deuda 1, S/ 4,000 \textbf{con hipoteca}; deuda 2, S/ 4,000 \textbf{sin garantía}. Ambas vencidas. Paga S/ 4,000 sin decir a cuál, y el recibo no imputa.
+\end{block}
+\centering
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[caja,minimum width=5.2cm,text width=5cm] (a) at (0,0) {1.\textsuperscript{o} ¿Imputó el deudor? (1256) \no};
+\node[caja,minimum width=5.2cm,text width=5cm] (b) at (0,-.7) {2.\textsuperscript{o} ¿Recibo aceptado? (1258) \no};
+\node[cajav,minimum width=5.2cm,text width=5cm] (c) at (0,-1.4) {3.\textsuperscript{o} Ley: a la \textbf{menos garantizada} $\Rightarrow$ deuda 2};
+\draw[flecha] (a) -- (b); \draw[flecha] (b) -- (c);
+\end{tikzpicture}
+\end{columns}
+\vspace{2mm}
+\begin{alertblock}{Orden correcto del 1257}
+\footnotesize \textbf{Intereses $\rightarrow$ gastos $\rightarrow$ capital.} La síntesis del curso lo trae como ``gastos, intereses, capital'': es un error.
+\end{alertblock}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Esquema de decisión}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=2.100in,minimum height=0.215in,text width=2.030in] (A) at (1.111,4.236) {Pago insuficiente para todas las deudas};
+\node[fdia,minimum width=1.825in,minimum height=0.420in,text width=1.755in] (B) at (1.111,3.653) {\textbf{¿El deudor indicó a qué deuda?\\(1256)}};
+\node[fend,minimum width=1.948in,minimum height=0.340in,text width=1.878in] (B1) at (0.986,2.875) {Se respeta, pero dentro de la deuda:\\INTERESES $\rightarrow$ GASTOS $\rightarrow$ CAPITAL (1257)};
+\node[fdia,minimum width=1.825in,minimum height=0.420in,text width=1.755in] (C) at (3.000,2.875) {\textbf{¿Aceptó un recibo del acreedor\\con imputación? (1258)}};
+\node[fend,minimum width=1.494in,minimum height=0.340in,text width=1.423in] (C1) at (2.556,2.132) {Vale la del acreedor\\(salvo causa que la impida)};
+\node[fbox,minimum width=1.291in,minimum height=0.215in,text width=1.221in] (D) at (4.083,2.132) {Imputación legal (1259)};
+\node[fbox,minimum width=1.140in,minimum height=0.215in,text width=1.070in] (D1) at (4.083,1.583) {1. Menos garantizada};
+\node[fbox,minimum width=0.837in,minimum height=0.215in,text width=0.767in] (D2) at (4.083,1.097) {2. Más onerosa};
+\node[fbox,minimum width=0.837in,minimum height=0.215in,text width=0.767in] (D3) at (4.083,0.611) {3. Más antigua};
+\node[fend,minimum width=0.888in,minimum height=0.215in,text width=0.818in] (D4) at (4.083,0.125) {4. Proporcional};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.111,4.110) .. controls (1.111,4.081) and (1.111,4.050) .. (1.111,4.016);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.076,3.430) .. controls (1.065,3.360) and (1.051,3.281) .. (1.039,3.205);
+\node[elab] at (1.118,3.264) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.637,3.430) .. controls (1.855,3.344) and (2.109,3.243) .. (2.338,3.152);
+\node[elab] at (2.250,3.264) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.869,2.650) .. controls (2.829,2.586) and (2.784,2.513) .. (2.740,2.443);
+\node[elab] at (2.840,2.486) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.319,2.650) .. controls (3.470,2.551) and (3.648,2.433) .. (3.795,2.336);
+\node[elab] at (3.694,2.486) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.083,2.002) .. controls (4.083,1.957) and (4.083,1.904) .. (4.083,1.851);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.083,1.454) .. controls (4.083,1.426) and (4.083,1.396) .. (4.083,1.365);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.083,0.968) .. controls (4.083,0.940) and (4.083,0.910) .. (4.083,0.879);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.083,0.482) .. controls (4.083,0.454) and (4.083,0.424) .. (4.083,0.393);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.109\linewidth}>{\raggedright\arraybackslash}p{0.466\linewidth}>{\raggedright\arraybackslash}p{0.360\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1256} & Imputa el deudor al pagar o antes de aceptar recibo & No a deuda ilíquida o no vencida sin asentimiento \\
+\textbf{Art. 1257} & \textbf{Intereses $\rightarrow$ gastos $\rightarrow$ capital} & Salvo asentimiento del acreedor \\
+\rowcolor{unschpale}\textbf{Art. 1258} & Imputación del acreedor por recibo aceptado & Puede impugnarse si hay causa que la impida \\
+\textbf{Art. 1259} & Legal: menos garantizada $\rightarrow$ más onerosa $\rightarrow$ más antigua $\rightarrow$ proporcional & ``Más onerosa'' $\neq$ mayor monto \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} Dos préstamos (Piura)}Ana debe S/ 10,000 con hipoteca y S/ 8,000 sin garantía; paga S/ 8,000 sin imputar.\end{block}
+\begin{exampleblock}{Solución}Imputación legal a la menos garantizada: se extingue la de S/ 8,000 sin garantía (1259).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} ``Para el capital'' (Chiclayo)}Debe S/ 50,000 de capital, S/ 2,000 de gastos y S/ 6,000 de intereses; paga S/ 50,000 ``para el capital''.\end{block}
+\begin{exampleblock}{Solución}Sin asentimiento del acreedor: S/ 6,000 a intereses, S/ 2,000 a gastos, S/ 42,000 a capital. Quedan S/ 8,000 de capital (1257).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Orden: capital, gastos, intereses'' o ``gastos, intereses, capital''} & \textbf{intereses, gastos, capital} (1257). \\
+\emph{``La más onerosa es la de mayor monto''} & la que impone más cargas (tasa mayor). \\
+\rowcolor{badbg}\emph{``El acreedor tiene prioridad para imputar''} & primero el deudor (1256). \\
+\emph{``La legal empieza por la más antigua''} & empieza por la menos garantizada. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿En qué orden se imputa un pago entre capital, gastos e intereses sin asentimiento del acreedor (1257)?\item ¿Quién tiene prioridad para imputar el pago?\item ¿Cuál es el orden de la imputación legal (1259)?\item ¿Puede el deudor imputar a una deuda no vencida sin asentimiento del acreedor?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿En qué orden se imputa un pago entre capital, gastos e intereses sin asentimiento del acreedor (1257)?} & Primero intereses, luego gastos y al final capital. \\
+\textbf{¿Quién tiene prioridad para imputar el pago?} & El deudor (1256); luego el acreedor mediante recibo aceptado (1258); si ninguno, la ley (1259). \\
+\rowcolor{unschpale}\textbf{¿Cuál es el orden de la imputación legal (1259)?} & Deuda menos garantizada; entre igualmente garantizadas, la más onerosa; entre iguales, la más antigua; si no, proporcionalmente. \\
+\textbf{¿Puede el deudor imputar a una deuda no vencida sin asentimiento del acreedor?} & No. Sin asentimiento del acreedor no se imputa el pago parcialmente ni a una deuda ilíquida o no vencida (1256). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1256-1259.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

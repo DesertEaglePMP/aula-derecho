@@ -1,0 +1,288 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Obligaciones alternativas y facu\ldots{}]{Obligaciones alternativas y facultativas}
+\subtitle{T04 $\cdot$ Arts. 1161-1171 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Obligaciones alternativas y facultativas: idea central}
+\begin{block}{Idea central en 30 segundos}\textbf{Alternativa}: varias prestaciones \emph{in obligatione} unidas por ``o''; se paga \textbf{una, completa}. Elige el \textbf{deudor} salvo pacto. \textbf{Facultativa}: se debe \textbf{una} principal; el deudor \emph{puede} pagar con la accesoria (\emph{in facultate solutionis}). Si cae la principal, se extingue; si cae la accesoria, queda simple. \textbf{En la duda: facultativa} (1171).\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Objeto plural}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Conjuntivas - doctrina}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Se deben todas, unidas por y\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No reguladas en el Código};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Alternativas - 1161 a 1167}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Varias in obligatione\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Se paga una completa\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Elección: Deudor por defecto - 1162; Acreedor o tercero si se pacta; Juez - remisión al 1144; Por ejecución o declaración - 1163; Irrevocable (1145, doctrina)\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Periódicas - 1164\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Imposibilidad: Elige deudor - 1165; Elige acreedor o tercero - 1166; Queda una - se vuelve simple - 1167};
+\node[mbox=mmC,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmC!70!black}{Facultativas - 1168 a 1171}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Una in obligatione\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Otra in facultate solutionis\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Principal nula o imposible - se extingue - 1169\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Accesoria nula o imposible - simple - 1170\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Duda - facultativa - 1171};
+\path let \p1=(L0.north), \p2=(L1.south), \p3=(R0.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Objeto plural};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Alternativa vs. facultativa: dónde está la pluralidad}
+\begin{columns}[T]
+\column{.49\textwidth}
+\begin{block}{Alternativa (1161-1167)}
+\centering
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[caja,minimum width=4.6cm] (o) at (0,0) {\textbf{Se deben:} A \textbf{o} B \textbf{o} C};
+\node[etq,fill=none] at (0,-.45) {pluralidad \emph{in obligatione}};
+\node[persona,minimum size=.75cm] (a) at (-1.3,-1.3) {A};
+\node[persona,minimum size=.75cm] (b) at (0,-1.3) {B};
+\node[persona,minimum size=.75cm] (c) at (1.3,-1.3) {C};
+\node[cajav] (p) at (0,-2.55) {Se paga \textbf{una, completa} (1161)};
+\foreach \x in {a,b,c} \draw[flecha] (\x) -- (p);
+\end{tikzpicture}
+\end{block}
+\footnotesize
+\begin{itemize}
+\item Elige el \textbf{deudor}, salvo que se atribuya al acreedor o a un tercero (1162).
+\item Se elige ejecutando o con declaración comunicada (1163); la doctrina la tiene por irrevocable (1145).
+\item Si todas menos una caen sin culpa: queda \textbf{simple} (1167).
+\end{itemize}
+\column{.49\textwidth}
+\begin{block}{Facultativa (1168-1171)}
+\centering
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[caja,minimum width=4.6cm] (o) at (0,0) {\textbf{Se debe:} solo A};
+\node[etq,fill=none] at (0,-.45) {B está \emph{in facultate solutionis}};
+\node[persona,minimum size=.75cm] (a) at (-.9,-1.3) {A};
+\node[persona,minimum size=.75cm,fill=warnorange!50,dashed] (b) at (.9,-1.3) {B};
+\node[cajav] (p) at (0,-2.55) {El deudor \emph{puede} pagar con B};
+\draw[flecha] (a) -- (p); \draw[flecha,dashed,warnorange] (b) -- (p);
+\end{tikzpicture}
+\end{block}
+\footnotesize
+\begin{itemize}
+\item El acreedor \textbf{solo exige A} (1168).
+\item Cae A $\Rightarrow$ se \textbf{extingue} (1169). Cae B $\Rightarrow$ queda simple (1170).
+\item \textbf{En la duda: facultativa} (1171), favorece al deudor.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Imposibilidad en la alternativa}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.039in,minimum height=0.465in,text width=0.969in] (A) at (0.535,2.042) {Prestaciones\\alternativas se\\vuelven imposibles};
+\node[fdia,minimum width=0.967in,minimum height=0.295in,text width=0.897in] (B) at (1.806,2.042) {\textbf{¿Quién elige?}};
+\node[fdia,minimum width=1.168in,minimum height=0.295in,text width=1.098in] (C) at (4.097,3.000) {\textbf{¿Todas o algunas?}};
+\node[fend,minimum width=1.039in,minimum height=0.840in,text width=0.969in] (C1) at (6.625,4.028) {Se resuelve;\\devuelve\\contraprestación\\e indemniza por la\\ÚLTIMA imposible\\(1165.1)};
+\node[fend,minimum width=0.888in,minimum height=0.465in,text width=0.818in] (C2) at (6.625,3.236) {Elige entre las\\subsistentes\\(1165.2)};
+\node[fend,minimum width=1.140in,minimum height=0.215in,text width=1.070in] (C3) at (6.625,2.764) {Se extingue (1165.3)};
+\node[fdia,minimum width=1.168in,minimum height=0.295in,text width=1.098in] (D) at (4.097,1.319) {\textbf{¿Todas o algunas?}};
+\node[fend,minimum width=1.140in,minimum height=0.715in,text width=1.070in] (D1) at (6.625,2.167) {Resolución +\\indemnización por la\\que\\el ACREEDOR señale\\(1166.1)};
+\node[fend,minimum width=1.089in,minimum height=0.715in,text width=1.019in] (D2) at (6.625,1.319) {Elegir entre\\subsistentes, pedir\\que elija\\tercero/juez o\\resolver (1166.2)};
+\node[fend,minimum width=1.039in,minimum height=0.465in,text width=0.969in] (D3) at (6.625,0.597) {Se elige entre las\\subsistentes\\(1166.3)};
+\node[fend,minimum width=1.140in,minimum height=0.215in,text width=1.070in] (D4) at (6.625,0.125) {Se extingue (1166.4)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.072,2.042) .. controls (1.102,2.042) and (1.133,2.042) .. (1.163,2.042);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.198,2.202) .. controls (2.575,2.362) and (3.157,2.608) .. (3.574,2.784);
+\node[elab] at (2.903,2.736) {Deudor};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.311,1.885) .. controls (2.644,1.779) and (3.088,1.637) .. (3.448,1.522);
+\node[elab] at (2.903,1.958) {Acreedor, tercero o\\ juez};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.502,3.161) .. controls (4.891,3.320) and (5.494,3.569) .. (5.956,3.759);
+\node[elab] at (5.368,3.833) {Todas, por culpa del\\ deudor};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.697,3.055) .. controls (5.097,3.093) and (5.624,3.143) .. (6.024,3.181);
+\node[elab] at (5.368,3.208) {Algunas};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.697,2.945) .. controls (5.057,2.911) and (5.520,2.867) .. (5.900,2.831);
+\node[elab] at (5.368,2.972) {Todas, sin culpa};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.582,1.480) .. controls (4.657,1.505) and (4.733,1.531) .. (4.806,1.556) .. controls (5.168,1.678) and (5.571,1.815) .. (5.904,1.928);
+\node[elab] at (5.368,2.042) {Todas, por culpa del\\ deudor};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.697,1.319) .. controls (5.062,1.319) and (5.533,1.319) .. (5.916,1.319);
+\node[elab] at (5.368,1.431) {Algunas, por culpa del\\ deudor};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.666,1.159) .. controls (5.045,1.050) and (5.551,0.904) .. (5.951,0.788);
+\node[elab] at (5.368,1.153) {Algunas, sin culpa};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.250,1.156) .. controls (4.380,1.012) and (4.587,0.806) .. (4.806,0.681) .. controls (5.143,0.487) and (5.556,0.353) .. (5.901,0.266);
+\node[elab] at (5.368,0.736) {Todas, sin culpa};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.100\linewidth}>{\raggedright\arraybackslash}p{0.446\linewidth}>{\raggedright\arraybackslash}p{0.388\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1161} & Se cumple por completo \textbf{una} & Pluralidad \emph{in obligatione}, unidad de pago \\
+\textbf{Art. 1162} & Elige el deudor si no se atribuyó a otro; no se elige parte de una y parte de otra & Remite al 1144 (plazo), no al 1143 \\
+\rowcolor{unschpale}\textbf{Art. 1163} & Elección por ejecución o declaración comunicada & Por ejecución solo si elige el deudor; irrevocable por doctrina (1145), el 1163 no lo dice \\
+\textbf{Art. 1164} & Periódicas: la elección de un período obliga para los siguientes & Salvo ley, título o circunstancias \\
+\rowcolor{unschpale}\textbf{Art. 1165} & Imposibilidad cuando elige el deudor & Indemniza la \textbf{última} imposible \\
+\textbf{Art. 1166} & Imposibilidad cuando elige acreedor, tercero o juez & El acreedor resuelve solo si hubo culpa del deudor \\
+\rowcolor{unschpale}\textbf{Art. 1167} & Si todas menos una son nulas o imposibles sin culpa $\rightarrow$ simple & Concentración ``anormal'' \\
+\textbf{Art. 1168} & La facultativa se determina por la principal & El acreedor solo exige la principal \\
+\rowcolor{unschpale}\textbf{Art. 1169} & Principal nula o imposible $\rightarrow$ se extingue & Aunque la accesoria sea posible \\
+\textbf{Art. 1170} & Accesoria nula o imposible $\rightarrow$ simple &  \\
+\rowcolor{unschpale}\textbf{Art. 1171} & En la duda, \textbf{facultativa} & Tras agotar la interpretación (168-170); favorece al deudor \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro: Alternativa, facultativa, dación en pago y cláusula penal}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.222\linewidth}>{\raggedright\arraybackslash}p{0.192\linewidth}>{\raggedright\arraybackslash}p{0.117\linewidth}>{\raggedright\arraybackslash}p{0.171\linewidth}>{\raggedright\arraybackslash}p{0.207\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Criterio}} & \textcolor{unsch}{\textbf{Alternativa}} & \textcolor{unsch}{\textbf{Facultativa}} & \textcolor{unsch}{\textbf{Dación en pago}} & \textcolor{unsch}{\textbf{Cláusula penal}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Arts.} & 1161-1167 & 1168-1171 & 1265-1266 & 1341-1350 \\
+\textbf{¿Cuántas prestaciones debidas?} & Varias \emph{in obligatione} & Una (la principal) & Una; se acepta otra al pagar & Una; la pena es accesoria \\
+\rowcolor{unschpale}\textbf{¿Cuándo nace la opción?} & Desde el origen & Desde el origen & Acuerdo posterior & Solo ante el incumplimiento \\
+\textbf{¿Quién decide?} & Deudor por defecto (1162) & Solo el deudor & Acuerdo de ambos & La ley, por el incumplimiento \\
+\rowcolor{unschpale}\textbf{¿Qué exige el acreedor?} & Lo elegido & Solo la principal & Lo pactado & La pena \\
+\textbf{Si la principal es imposible sin culpa} & Se concentra en las demás (1167) & Se extingue (1169) & --- & No se debe la pena: exige incumplimiento imputable (1343) \\
+\rowcolor{unschpale}\textbf{En la duda} & Se presume \textbf{facultativa} (1171) &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} Camioneta o tractor (Ica)}Debe una camioneta o un tractor, a su elección; antes de elegir, un huaico destruye la camioneta.\end{block}
+\begin{exampleblock}{Solución}Se concentra en el tractor; la obligación se vuelve simple (1165.2 y 1167).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} La renta en dólares (Miraflores)}Renta de US\$ 1,000; el inquilino paga en soles al tipo de cambio de venta del vencimiento.\end{block}
+\begin{exampleblock}{Solución}No puede negarse, salvo pacto: es una \textbf{facultativa legal} (1168 y 1237).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Caso 3 \textperiodcentered{} Dinero o televisor}Renta de S/ 2,000 o un televisor, a elección del inquilino. Paga el 1.er mes con TV y luego quiere pagar en dinero.\end{block}
+\begin{exampleblock}{Solución}No puede cambiar, salvo acuerdo o lo que resulte del título o circunstancias (1164).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\footnotesize\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Puede pagar mitad de una y mitad de otra''} & una sola, completa (1161-1162). \\
+\emph{``En la facultativa el acreedor puede exigir la accesoria''} & solo la principal. \\
+\rowcolor{badbg}\emph{``Si la principal se pierde por culpa del deudor, debe la accesoria''} & se extingue (1169) y responde por daños. \\
+\emph{``Se indemniza la más valiosa''} & la \textbf{última} imposible (1165.1) o la que señale el acreedor (1166.1). \\
+\rowcolor{badbg}\emph{``En la duda, alternativa''} & \textbf{facultativa} (1171). \\
+\emph{``La cláusula penal vuelve alternativa la obligación''} & la pena es accesoria y solo se debe ante el incumplimiento. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿A quién corresponde la elección en la obligación alternativa si nada se pactó?\item Si todas las prestaciones alternativas se vuelven imposibles por culpa del deudor que elegía, ¿por cuál indemniza?\item En la duda entre alternativa y facultativa, ¿qué se presume?\item ¿Qué pasa con la facultativa si la prestación principal es nula o imposible?\item ¿Qué pasa con la facultativa si la prestación accesoria es imposible?\item ¿Puede el acreedor elegir ejecutando una prestación?\item Da un ejemplo legal de obligación facultativa.\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿A quién corresponde la elección en la obligación alternativa si nada se pactó?} & Al deudor (art. 1162). \\
+\textbf{Si todas las prestaciones alternativas se vuelven imposibles por culpa del deudor que elegía, ¿por cuál indemniza?} & Por la última que se volvió imposible (1165.1). \\
+\rowcolor{unschpale}\textbf{En la duda entre alternativa y facultativa, ¿qué se presume?} & Facultativa (1171), tras agotar la interpretación. \\
+\textbf{¿Qué pasa con la facultativa si la prestación principal es nula o imposible?} & Se extingue, aunque la accesoria sea posible (1169). \\
+\rowcolor{unschpale}\textbf{¿Qué pasa con la facultativa si la prestación accesoria es imposible?} & Se convierte en simple (1170). \\
+\textbf{¿Puede el acreedor elegir ejecutando una prestación?} & No; la elección por ejecución solo sirve si elige el deudor (1163). \\
+\rowcolor{unschpale}\textbf{Da un ejemplo legal de obligación facultativa.} & Deuda en moneda extranjera que puede pagarse en moneda nacional al tipo de cambio de venta (1237). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1161-1171.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

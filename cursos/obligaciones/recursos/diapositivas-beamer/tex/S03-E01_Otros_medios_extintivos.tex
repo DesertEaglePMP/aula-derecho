@@ -1,0 +1,270 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Otros medios extintivos]{Otros medios extintivos}
+\subtitle{E01 $\cdot$ Arts. 1277-1313 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Otros medios extintivos: idea central}
+\begin{block}{Idea central en 30 segundos}\textbf{Novación} (1277): sustituir una obligación por otra, con voluntad de novar (\emph{animus novandi}) indubitable o incompatibilidad; \textbf{no novan} los cambios accesorios (1279); las \textbf{garantías no pasan} salvo pacto (1283). \textbf{Compensación} (1288): créditos recíprocos, líquidos, exigibles, fungibles y homogéneos; \textbf{se opone} (no opera de pleno derecho). \textbf{Condonación} (1295): \textbf{bilateral}. \textbf{Consolidación} (1300): se reúnen acreedor y deudor en una persona; revive si cesa (1301). \textbf{Transacción} (1302): asunto dudoso o litigioso, concesiones recíprocas, \textbf{escrito bajo nulidad} (1304), \textbf{cosa juzgada}. \textbf{Mutuo disenso} (1313): dejar sin efecto un acto por acuerdo, sin perjudicar a terceros.\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Medios extintivos}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Pago - 1220}}};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Dación en pago - 1265}}};
+\node[mbox=mmC,anchor=north east] (L2) at ([yshift=-2.2mm]L1.south east) {\textbf{\footnotesize\textcolor{mmC!70!black}{Novación - 1277 a 1287}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Objetiva - 1278\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No novan cambios accesorios - 1279\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Subjetiva: Cambio de acreedor - 1280; Delegación - 1281; Expromisión - 1282\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Garantías no pasan - 1283};
+\node[mbox=mmD,anchor=north east] (L3) at ([yshift=-2.2mm]L2.south east) {\textbf{\footnotesize\textcolor{mmD!70!black}{Compensación - 1288 a 1294}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Unilateral: se opone - 1288\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Convencional - 1289\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Prohibiciones - 1290};
+\node[mbox=mmE,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmE!70!black}{Condonación - 1295 a 1299}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Bilateral};
+\node[mbox=mmF,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{Consolidación - 1300 y 1301}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Revive si cesa};
+\node[mbox=mmA,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmA!70!black}{Transacción - 1302 a 1312}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Asunto dudoso o litigioso\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Concesiones recíprocas\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Escrito bajo nulidad\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Cosa juzgada};
+\node[mbox=mmB,anchor=north west] (R3) at ([yshift=-2.2mm]R2.south west) {\textbf{\footnotesize\textcolor{mmB!70!black}{Mutuo disenso - 1313}}};
+\path let \p1=(L0.north), \p2=(L3.south), \p3=(R3.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Medios extintivos};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L2.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L3.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R3.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Novación (arts. 1277-1287): clases y efectos}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.6cm] (N) at (0,1.9) {Novación\\1277};
+\node[caja,text width=4.2cm,align=left,anchor=east] at (-1.2,2.3) {\textbf{Qué es:} se \textbf{sustituye} una obligación por otra que la extingue. La voluntad de novar debe ser \textbf{indubitable}, o la nueva debe ser incompatible con la anterior.};
+\node[cajan,text width=4.2cm,align=left,anchor=west] at (1.2,2.3) {\textbf{No nova (1279):} emitir títulos valores, cambiar plazo, lugar u otra modalidad accesoria.};
+\node[caja,text width=3.1cm,align=left] (ob) at (-3.9,-0.1) {\textbf{Objetiva (1278)}\\Cambia la prestación o el título.\\\emph{Departamento} $\rightarrow$ \emph{auditorio}.};
+\node[caja,text width=3.1cm,align=left] (ac) at (0,-0.1) {\textbf{Subjetiva por cambio de acreedor (1280)}\\Acuerdo entre acreedor saliente y entrante, con asentimiento del deudor.};
+\node[caja,text width=3.1cm,align=left] (de) at (3.9,-0.1) {\textbf{Subjetiva por cambio de deudor}\\\textbf{Delegación} (1281): la propone el deudor y la acepta el acreedor. \textbf{Expromisión} (1282): un tercero la asume, aun contra la voluntad del deudor.};
+\draw[flecha] (N) -- (ob.north); \draw[flecha] (N) -- (ac.north); \draw[flecha] (N) -- (de.north);
+\node[cajar,text width=10.8cm,align=left] at (0,-2.35) {\textbf{Efectos clave:} las \textbf{garantías no pasan} a la nueva obligación, salvo pacto (1283). Si la primitiva era \textbf{nula}, la novación no surte efecto (1286). Si la nueva se anula, \textbf{revive la primitiva}, pero sin las garantías de terceros (1287).};
+\node[caja,fill=white,text width=10.8cm,align=left] at (0,-3.35) {\textbf{No confundir:} reconocimiento (1205) no nova; dación en pago (1265) es pago para el Código; cesión (1206) cambia el acreedor \textbf{sin} extinguir la obligación.};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Compensación con números (arts. 1288-1294)}
+\begin{columns}[T]
+\column{.52\textwidth}
+\centering
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.3cm] (J) at (-1.9,0) {Juan};
+\node[persona,minimum size=1.3cm,fill=okgreen!70] (P) at (1.9,0) {Pedro};
+\draw[flecha,line width=1.2pt] (J) to[bend left=30] node[etq,above]{Juan debe S/ 10,000} (P);
+\draw[flecha,okgreen,line width=1.2pt] (P) to[bend left=30] node[etq,below]{Pedro debe S/ 6,000} (J);
+\node[cajav,minimum width=5cm] at (0,-2.0) {Juan \textbf{opone} la compensación};
+\node[caja,minimum width=5cm,font=\small\sffamily] at (0,-2.75) {Saldo: Juan debe \textbf{S/ 4,000}};
+\end{tikzpicture}
+\column{.46\textwidth}
+\begin{block}{Requisitos (1288)}
+\footnotesize Créditos \textbf{recíprocos}, \textbf{líquidos}, \textbf{exigibles}, de prestaciones \textbf{fungibles y homogéneas}. Extingue desde que se \textbf{opone}: no opera de pleno derecho.
+\end{block}
+\begin{alertblock}{Prohibida (1290)}
+\scriptsize Restitución de bienes despojados, depositados o dados en comodato; créditos inembargables; entre particulares y el Estado, salvo ley.
+\end{alertblock}
+\end{columns}
+\vspace{2mm}
+\begin{block}{Los otros cuatro en una línea}
+\footnotesize \textbf{Condonación} (1295): bilateral, requiere aceptación. \textbf{Consolidación} (1300): acreedor y deudor se confunden. \textbf{Transacción} (1302): concesiones recíprocas sobre asunto dudoso o litigioso, por escrito bajo nulidad o por petición al juez (1304). \textbf{Mutuo disenso} (1313): acuerdo para dejar sin efecto el acto.
+\end{block}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: ¿qué figura es?}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=0.888in,minimum height=0.465in,text width=0.818in] (A) at (0.458,1.646) {Se extingue una\\obligación sin\\el pago normal};
+\node[fdia,minimum width=0.916in,minimum height=0.420in,text width=0.846in] (B) at (1.625,1.646) {\textbf{¿El acreedor\\recibe algo?}};
+\node[fend,minimum width=0.837in,minimum height=0.340in,text width=0.767in] (DP) at (3.972,2.549) {Dación en pago\\(1265)};
+\node[fend,minimum width=0.888in,minimum height=0.215in,text width=0.818in] (NOV) at (3.972,2.062) {Novación (1277)};
+\node[fend,minimum width=0.736in,minimum height=0.340in,text width=0.666in] (COMP) at (3.972,1.646) {Compensación\\(1288)};
+\node[fend,minimum width=0.685in,minimum height=0.340in,text width=0.616in] (TR) at (3.972,1.174) {Transacción\\(1302)};
+\node[fdia,minimum width=0.865in,minimum height=0.420in,text width=0.795in] (C) at (3.972,0.660) {\textbf{¿Por qué se\\extingue?}};
+\node[fend,minimum width=0.685in,minimum height=0.340in,text width=0.616in] (CON) at (6.201,1.132) {Condonación\\(1295)};
+\node[fend,minimum width=0.787in,minimum height=0.340in,text width=0.717in] (CS) at (6.201,0.660) {Consolidación\\(1300)};
+\node[fend,minimum width=0.787in,minimum height=0.340in,text width=0.717in] (MD) at (6.201,0.188) {Mutuo disenso\\(1313)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.922,1.646) .. controls (0.950,1.646) and (0.979,1.646) .. (1.007,1.646);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.748,1.870) .. controls (1.843,2.042) and (2.000,2.267) .. (2.208,2.382) .. controls (2.569,2.581) and (3.035,2.616) .. (3.396,2.605);
+\node[elab] at (2.806,2.715) {Sí, una prestación\\ distinta};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.101,1.850) .. controls (2.137,1.862) and (2.173,1.873) .. (2.208,1.882) .. controls (2.589,1.978) and (3.029,2.023) .. (3.373,2.045);
+\node[elab] at (2.806,2.201) {Sí, una NUEVA\\ obligación\\ con animus novandi};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.103,1.646) .. controls (2.491,1.646) and (3.045,1.646) .. (3.447,1.646);
+\node[elab] at (2.806,1.757) {Se cancelan créditos\\ recíprocos};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.102,1.442) .. controls (2.137,1.430) and (2.173,1.419) .. (2.208,1.410) .. controls (2.627,1.297) and (3.118,1.236) .. (3.473,1.205);
+\node[elab] at (2.806,1.521) {Concesiones recíprocas\\ sobre asunto dudoso};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.811,1.421) .. controls (1.914,1.302) and (2.055,1.162) .. (2.208,1.076) .. controls (2.570,0.874) and (3.027,0.770) .. (3.383,0.716);
+\node[elab] at (2.806,1.132) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.419,0.856) .. controls (4.460,0.871) and (4.501,0.885) .. (4.542,0.896) .. controls (4.922,1.002) and (5.366,1.062) .. (5.696,1.095);
+\node[elab] at (5.111,1.201) {El acreedor perdona y\\ el deudor acepta};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.421,0.660) .. controls (4.773,0.660) and (5.270,0.660) .. (5.647,0.660);
+\node[elab] at (5.111,0.771) {Acreedor y deudor son\\ la misma persona};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.419,0.463) .. controls (4.460,0.448) and (4.501,0.435) .. (4.542,0.424) .. controls (4.903,0.323) and (5.322,0.263) .. (5.647,0.229);
+\node[elab] at (5.111,0.535) {Las partes dejan sin\\ efecto el acto};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro: Medios extintivos de las obligaciones}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.206\linewidth}>{\raggedright\arraybackslash}p{0.206\linewidth}>{\raggedright\arraybackslash}p{0.228\linewidth}>{\raggedright\arraybackslash}p{0.117\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Figura}} & \textcolor{unsch}{\textbf{¿Satisface al acreedor?}} & \textcolor{unsch}{\textbf{¿Nace obligación nueva?}} & \textcolor{unsch}{\textbf{Voluntad}} & \textcolor{unsch}{\textbf{Art.}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Pago} & Sí, con lo debido & No & Del deudor & 1220 \\
+\textbf{Consignación} & Sí, por depósito & No & Del deudor (coactivo) & 1251 \\
+\rowcolor{unschpale}\textbf{Dación en pago} & Sí, con algo distinto & No (para el Código) & Acuerdo & 1265 \\
+\textbf{Novación} & Con otra obligación & \textbf{Sí} & Acuerdo con \emph{animus novandi} & 1277 \\
+\rowcolor{unschpale}\textbf{Compensación} & Sí, indirectamente & No & Oposición o acuerdo & 1288 \\
+\textbf{Condonación} & No & No & Acuerdo gratuito & 1295 \\
+\rowcolor{unschpale}\textbf{Consolidación} & No aplica & No & No se requiere & 1300 \\
+\textbf{Transacción} & En parte & Puede crear o modificar & Acuerdo con concesiones & 1302 \\
+\rowcolor{unschpale}\textbf{Mutuo disenso} & No & No & Acuerdo & 1313 \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Puntos clave por figura}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.156\linewidth}>{\raggedright\arraybackslash}p{0.145\linewidth}>{\raggedright\arraybackslash}p{0.633\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Figura}} & \textcolor{unsch}{\textbf{Arts.}} & \textcolor{unsch}{\textbf{Lo que más se pregunta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Novación} & 1277-1287 & Cambiar plazo, lugar, tasa o emitir títulos valores \textbf{no} nova (1279). Garantías no pasan salvo pacto (1283). Si la nueva se anula, revive la primitiva sin garantías de terceros (1287). Cambio de acreedor requiere asentimiento del deudor (1280); expromisión aun contra la voluntad del deudor (1282) \\
+\textbf{Compensación} & 1288-1294 & Recíprocas, líquidas, exigibles, fungibles y homogéneas; desde que se \textbf{oponen}. Prohibida: restitución de bienes despojados, depositados o en comodato; créditos inembargables; frente al Estado salvo ley (1290) \\
+\rowcolor{unschpale}\textbf{Condonación} & 1295-1299 & Bilateral: requiere aceptación del deudor; sin perjuicio de terceros \\
+\textbf{Consolidación} & 1300-1301 & Total o parcial; si cesa, revive la obligación \\
+\rowcolor{unschpale}\textbf{Transacción} & 1302-1312 & Asunto dudoso o litigioso; concesiones recíprocas; renuncia a acciones (1303); escrito bajo nulidad o petición al juez (1304); solo derechos patrimoniales (1305); valor de cosa juzgada \\
+\textbf{Mutuo disenso} & 1313 & Por acuerdo; si perjudica a terceros se tiene por no efectuado \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} Departamento por auditorio}El constructor que debía levantar un departamento acuerda construir un auditorio.\end{block}
+\begin{exampleblock}{Solución}Novación objetiva (1278). Si solo amplían el plazo, no hay novación (1279).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Juan y Pedro}Juan debe a Pedro S/ 10,000 y Pedro debe a Juan S/ 6,000, ambos vencidos.\end{block}
+\begin{exampleblock}{Solución}Juan opone la compensación y solo debe S/ 4,000 (1288).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Ampliar el plazo de pago produce novación?\item ¿Pasan las garantías a la nueva obligación en la novación?\item ¿La compensación opera de pleno derecho en el Perú?\item ¿Cuáles son los requisitos de la compensación unilateral?\item ¿La condonación es unilateral o bilateral?\item ¿Qué forma exige la transacción?\item ¿Qué pasa si cesa la causa de la consolidación?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.437\linewidth}>{\raggedright\arraybackslash}p{0.509\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Ampliar el plazo de pago produce novación?} & No. Modificar plazo o lugar, emitir o renovar títulos valores o cualquier cambio accesorio no nova (1279). \\
+\textbf{¿Pasan las garantías a la nueva obligación en la novación?} & No, salvo pacto en contrario (1283). \\
+\rowcolor{unschpale}\textbf{¿La compensación opera de pleno derecho en el Perú?} & No; extingue las obligaciones desde que han sido opuestas la una a la otra (1288). \\
+\textbf{¿Cuáles son los requisitos de la compensación unilateral?} & Obligaciones recíprocas, líquidas, exigibles y de prestaciones fungibles y homogéneas (1288). \\
+\rowcolor{unschpale}\textbf{¿La condonación es unilateral o bilateral?} & Bilateral: se produce de común acuerdo entre acreedor y deudor (1295). \\
+\textbf{¿Qué forma exige la transacción?} & Por escrito, bajo sanción de nulidad, o por petición al juez que conoce el litigio (1304). \\
+\rowcolor{unschpale}\textbf{¿Qué pasa si cesa la causa de la consolidación?} & La obligación revive (1301). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1277-1313.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

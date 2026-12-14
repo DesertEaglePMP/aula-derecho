@@ -1,0 +1,201 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[La mora]{La mora}
+\subtitle{E03 $\cdot$ Arts. 1333-1340 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{La mora: idea central}
+\begin{block}{Idea central en 30 segundos}Regla: \textbf{el solo vencimiento no constituye en mora}; hace falta \textbf{intimación} judicial o extrajudicial (1333). \textbf{Mora automática} en 4 casos: ley o pacto; tiempo como motivo determinante; negativa escrita del deudor; intimación imposible por causa del deudor. La mora traslada el \textbf{riesgo} al deudor (1336). En las \textbf{recíprocas}, nadie está en mora mientras el otro no cumpla o garantice (1335). \textbf{Mora del acreedor}: rechazo injustificado o falta de colaboración (1338); asume el riesgo (1340).\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: La mora}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Mora del deudor}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Intimación - 1333\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Mora automática: Ley o pacto; Tiempo motivo determinante; Negativa escrita; Intimación imposible\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Monto judicial - desde la citación - 1334\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Recíprocas - 1335\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Efectos: Daños y riesgo - 1336; Inutilidad - 1337; Intereses - 1324};
+\node[mbox=mmB,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmB!70!black}{Mora del acreedor}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Rechazo o falta de colaboración - 1338\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Indemniza al deudor - 1339\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Asume el riesgo - 1340};
+\path let \p1=(L0.north), \p2=(L0.south), \p3=(R0.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {La mora};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{La mora en una línea de tiempo: caso de los panetones}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\draw[unsch,line width=2pt,-{Stealth[length=7pt]}] (-5.6,0) -- (5.8,0);
+\foreach \x/\d/\t/\b/\s in {-4.6/1 dic/Vence el plazo/{solo retraso: \textbf{aún no hay mora} (1333)}/caja,-1.6/3 dic/Intimación/{carta notarial: \textbf{mora desde hoy}}/cajan,1.4/20 dic/Incendio fortuito/{el deudor en mora \textbf{responde} (1336), salvo que pruebe que igual se perdía}/cajar,4.4/30 dic/Entrega tardía/{ya inútil: la tienda puede \textbf{rechazar} y pedir daños (1337)}/cajar}{
+  \node[persona,minimum size=.9cm,font=\tiny\sffamily\bfseries] at (\x,0) {\d};
+  \node[\s,text width=2.45cm,anchor=south] at (\x,0.62) {\textbf{\t}};
+  \node[text width=2.45cm,align=center,anchor=north,font=\tiny\sffamily] at (\x,-0.55) {\b};
+}
+\node[cajav,text width=10.8cm,align=left] at (0,-2.0) {\textbf{Mora automática, sin intimación (1333):} 1) la ley o el pacto lo dicen; 2) el tiempo fue motivo determinante para el acreedor (los panetones \emph{para Navidad}); 3) el deudor declara \textbf{por escrito} que no pagará; 4) la intimación no es posible por causa del deudor.};
+\node[caja,fill=white,text width=5.2cm,align=left,anchor=north west] at (-5.45,-2.85) {\textbf{Recíprocas (1335):} nadie está en mora mientras el otro no cumpla o no garantice su prestación.};
+\node[caja,fill=white,text width=5.2cm,align=left,anchor=north east] at (5.45,-2.85) {\textbf{Mora del acreedor (1338-1340):} no recibe o no coopera; asume el riesgo e indemniza al deudor.};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: ¿está en mora el deudor?}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.393in,minimum height=0.215in,text width=1.323in] (A) at (1.153,3.694) {Venció el plazo y no pagó};
+\node[fdia,minimum width=2.280in,minimum height=0.545in,text width=2.210in] (B) at (1.153,3.049) {\textbf{¿Hay mora automática?\\ley o pacto / tiempo determinante /\\negativa escrita / intimación imposible}};
+\node[fbox,minimum width=1.544in,minimum height=0.215in,text width=1.474in] (M) at (1.014,1.875) {En mora desde el vencimiento};
+\node[fdia,minimum width=1.471in,minimum height=0.295in,text width=1.401in] (C) at (1.931,2.271) {\textbf{¿El acreedor lo intimó?}};
+\node[fend,minimum width=1.089in,minimum height=0.215in,text width=1.019in] (NM) at (1.903,0.736) {NO hay mora todavía};
+\node[fdia,minimum width=2.229in,minimum height=0.420in,text width=2.159in] (D) at (3.306,1.417) {\textbf{¿Es obligación recíproca y el acreedor\\no cumplió ni garantizó? (1335)}};
+\node[fbox,minimum width=1.494in,minimum height=0.215in,text width=1.423in] (M2) at (3.333,0.736) {En mora desde la intimación};
+\node[fend,minimum width=2.201in,minimum height=0.340in,text width=2.131in] (E) at (1.167,0.188) {Responde por daños y por la imposibilidad\\fortuita posterior (1336)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.153,3.567) .. controls (1.153,3.540) and (1.153,3.508) .. (1.153,3.475);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.120,2.763) .. controls (1.097,2.577) and (1.067,2.331) .. (1.045,2.148);
+\node[elab] at (1.160,2.597) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.438,2.760) .. controls (1.515,2.686) and (1.598,2.606) .. (1.673,2.533);
+\node[elab] at (1.736,2.597) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.024,1.747) .. controls (1.047,1.497) and (1.103,0.895) .. (1.137,0.520);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.928,2.107) .. controls (1.923,1.848) and (1.913,1.316) .. (1.907,1.001);
+\node[elab] at (2.000,1.417) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.176,2.109) .. controls (2.360,1.999) and (2.617,1.844) .. (2.839,1.711);
+\node[elab] at (2.785,1.875) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.858,1.194) .. controls (2.669,1.106) and (2.451,1.005) .. (2.272,0.922);
+\node[elab] at (2.646,1.028) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.314,1.193) .. controls (3.317,1.133) and (3.320,1.068) .. (3.322,1.006);
+\node[elab] at (3.389,1.028) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.869,0.610) .. controls (2.624,0.552) and (2.316,0.478) .. (2.029,0.409);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro comparativo}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.169\linewidth}>{\raggedright\arraybackslash}p{0.351\linewidth}>{\raggedright\arraybackslash}p{0.415\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Criterio}} & \textcolor{unsch}{\textbf{Mora del deudor}} & \textcolor{unsch}{\textbf{Mora del acreedor}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Conducta} & No cumple a tiempo & No recibe o no coopera \\
+\textbf{Constitución} & Intimación o automática (1333) & Rechazo o falta de cooperación (1338) \\
+\rowcolor{unschpale}\textbf{Riesgo} & Lo asume el deudor (1336) & Lo asume el acreedor (1340) \\
+\textbf{Indemnización} & El deudor paga daños moratorios & El acreedor indemniza al deudor (1339) \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Panetones del 1 de diciembre}Sin pacto de mora automática, la tienda intima el 3 de diciembre: mora desde ese día. Si el 20 un incendio fortuito destruye las cajas, el proveedor responde (1336). Si entrega el 30, la tienda puede rechazarlas por inútiles y pedir daños (1337).\end{block}
+\vspace{1mm}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿El solo vencimiento del plazo constituye en mora al deudor?\item ¿Cuáles son los cuatro supuestos de mora automática (1333)?\item ¿Desde cuándo hay mora en deudas cuyo monto debe fijarse judicialmente?\item ¿Qué efecto tiene la mora sobre el riesgo?\item ¿Cómo incurre en mora el acreedor?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿El solo vencimiento del plazo constituye en mora al deudor?} & No, como regla se requiere intimación judicial o extrajudicial (1333). \\
+\textbf{¿Cuáles son los cuatro supuestos de mora automática (1333)?} & 1) Ley o pacto expreso; 2) el tiempo fue motivo determinante; 3) el deudor manifiesta por escrito su negativa a cumplir; 4) la intimación no es posible por causa imputable al deudor. \\
+\rowcolor{unschpale}\textbf{¿Desde cuándo hay mora en deudas cuyo monto debe fijarse judicialmente?} & Desde la citación con la demanda (1334). \\
+\textbf{¿Qué efecto tiene la mora sobre el riesgo?} & El deudor moroso responde aun por la imposibilidad fortuita posterior, salvo que pruebe que el daño se habría producido igual (1336). \\
+\rowcolor{unschpale}\textbf{¿Cómo incurre en mora el acreedor?} & Si sin motivo legítimo rehúsa la prestación ofrecida o no practica los actos necesarios para el cumplimiento (1338). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1333-1340.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

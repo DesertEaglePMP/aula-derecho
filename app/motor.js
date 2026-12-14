@@ -115,7 +115,7 @@ let tab='mapa',flowPath=[],showTree=false;
 function modView(id){
   const m=byId[id];if(!m)return home();
   setC(m.b);
-  $('#app').innerHTML=`${topBar(m.t,'Arts. '+m.a+' CC')}
+  $('#app').innerHTML=`${topBar(m.t,'Arts. '+m.a+' '+(META.codigo??'CC'))}
 <main class="wrap">
 <div class="tabs" role="tablist">${TABS.map(t=>`<button role="tab" aria-selected="${tab===t[0]}" data-tab="${t[0]}">${t[1]}</button>`).join('')}</div>
 <div id="pane"></div></main>`;
@@ -206,7 +206,7 @@ function mapasView(){
   setC(null);
   $('#app').innerHTML=`${topBar('Esquemas del curso','Mapas mentales, cuadros y diagramas de flujo')}
 <main class="wrap"><div class="chips" style="margin:14px 0">${M.map(m=>`<button class="chip" data-jump="${m.id}">${esc(m.t)}</button>`).join('')}</div>
-${M.map(m=>`<div class="gal" id="g-${m.id}" style="--bc:${BC[m.b%3]};--bf:${BF[m.b%3]}"><h2>${esc(m.t)}</h2><div class="tag" style="margin-bottom:10px">Arts. ${esc(m.a)} CC</div>
+${M.map(m=>`<div class="gal" id="g-${m.id}" style="--bc:${BC[m.b%3]};--bf:${BF[m.b%3]}"><h2>${esc(m.t)}</h2><div class="tag" style="margin-bottom:10px">Arts. ${esc(m.a)} ${esc(META.codigo??'CC')}</div>
 ${mindmap(m)}${table(m)}
 <details class="fx"><summary>Diagrama de flujo: ${esc(m.fl.t)}</summary><div class="tree">${tree(m.fl,m.fl.s,new Set())}</div></details>
 ${m.ej?`<details class="fx"><summary>Ejemplo práctico</summary><p>${esc(m.ej)}</p></details>`:''}
@@ -246,6 +246,9 @@ function openIdb(){return new Promise((res,rej)=>{if(idb)return res(idb);try{con
 async function idbAll(tema){const d=await openIdb();return new Promise((res,rej)=>{const out=[];const c=d.transaction('f').objectStore('f').openCursor();c.onsuccess=()=>{const k=c.result;if(k){if(k.value.tema===tema)out.push(k.value);k.continue()}else res(out)};c.onerror=()=>rej(c.error)})}
 async function idbPut(v){const d=await openIdb();return new Promise((res,rej)=>{const t=d.transaction('f','readwrite');t.objectStore('f').add(v);t.oncomplete=res;t.onerror=()=>rej(t.error)})}
 async function idbDel(id){const d=await openIdb();return new Promise((res,rej)=>{const t=d.transaction('f','readwrite');t.objectStore('f').delete(id);t.oncomplete=res;t.onerror=()=>rej(t.error)})}
+function recHtml(m){const R=META.recursos;if(!R)return'';const rs=(R[m.id]||[]),cs=(R._curso||[]);if(!rs.length&&!cs.length)return'';
+  const a=r=>`<a href="${esc(encodeURI(r[0]))}" target="_blank" rel="noopener">${esc(r[1])}<small>${esc(r[2]||'')}</small></a>`;
+  return `<h2 style="font-size:22px;margin:22px 0 4px">Más material</h2>${rs.length?`<div class="mat">${rs.map(a).join('')}</div>`:''}${cs.length?`<details class="fx"><summary>Material de todo el curso (${cs.length})</summary><div class="mat">${cs.map(a).join('')}</div></details>`:''}`}
 function renderMat(m){
   const p=$('#pane');const n=String(M.indexOf(m)+1).padStart(2,'0');const base=n+'-'+m.id;
   const items=[[base+'-diapositivas.pdf','Diapositivas Beamer (PDF)','Mapa mental, esquema, flujo, cuadro y ejemplo'],[base+'-resumen.pdf','Resumen para imprimir (PDF)','Con fichas y el cuestionario con solucionario'],[base+'-diapositivas.tex','Código LaTeX de las diapositivas','Para editarlas en Overleaf']];
@@ -254,6 +257,7 @@ function renderMat(m){
   const any=items.some(i=>matUrl(i[0]));
   p.innerHTML=`<h2 style="font-size:22px;margin:16px 0 4px">Descargar</h2>
 ${any?`<div class="mat">${items.map(i=>link(...i)).join('')}${all.map(i=>link(i[0],i[1],'Los 17 temas')).join('')}</div>`:'<p class="empty">Los archivos de este tema aún no están publicados.</p>'}
+${recHtml(m)}
 <h2 style="font-size:22px;margin:22px 0 4px">Mis PDFs de este tema</h2>
 <p class="tag" style="font-size:14px">Se guardan solo en este dispositivo y puedes abrirlos sin conexión.</p>
 <div class="mat"><label>Subir un PDF<small>Toca para elegir</small><input type="file" id="pdfin" accept="application/pdf" multiple hidden></label></div>

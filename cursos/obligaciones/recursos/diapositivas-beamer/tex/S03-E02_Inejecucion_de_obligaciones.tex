@@ -1,0 +1,206 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Inejecución de obligaciones]{Inejecución de obligaciones}
+\subtitle{E02 $\cdot$ Arts. 1314-1332 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Inejecución de obligaciones: idea central}
+\begin{block}{Idea central en 30 segundos}Sistema \textbf{subjetivo}: quien actúa con \textbf{diligencia ordinaria} no responde (1314). \textbf{Caso fortuito / fuerza mayor}: evento \textbf{extraordinario, imprevisible e irresistible} (1315). Factores: \textbf{dolo} (1318), \textbf{culpa inexcusable} (1319), \textbf{culpa leve} (1320). Con dolo o culpa inexcusable: todo daño \textbf{inmediato y directo}; con culpa leve: solo el \textbf{previsible} al contraer (1321). La culpa leve \textbf{se presume} (1329); el dolo y la culpa inexcusable los \textbf{prueba el acreedor} (1330).\end{block}
+\vspace{2mm}\begin{alertblock}{Ojo con el art. 1323}\small El texto oficial dice: ``el incumplimiento de \textbf{tres cuotas}, sucesivas o no, concede al acreedor el derecho de exigir al deudor el inmediato pago del saldo, dándose por vencidas las cuotas que estuviesen pendientes, salvo pacto en contrario''. Cita ``tres cuotas'' (no ``más de tres'').\end{alertblock}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Inejecución}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Causas no imputables}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Diligencia ordinaria - 1314\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Caso fortuito o fuerza mayor - 1315: Extraordinario; Imprevisible; Irresistible\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Temporal o definitiva - 1316\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No se indemniza - 1317};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Causas imputables}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Dolo - 1318\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Culpa inexcusable - 1319\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Culpa leve - 1320};
+\node[mbox=mmC,anchor=north east] (L2) at ([yshift=-2.2mm]L1.south east) {\textbf{\footnotesize\textcolor{mmC!70!black}{Resarcimiento - 1321}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Daño emergente\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Lucro cesante\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Inmediato y directo\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Culpa leve: solo previsible\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Daño moral - 1322};
+\node[mbox=mmD,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmD!70!black}{Supuestos especiales}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Cuotas - 1323\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Dinero - 1324\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Auxiliares - 1325};
+\node[mbox=mmE,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{Reducción}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Hecho del acreedor - 1326\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Daños evitables - 1327\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pactos de exoneración nulos - 1328};
+\node[mbox=mmF,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{Prueba}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Culpa leve presumida - 1329\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Dolo y culpa inexcusable - acreedor - 1330\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Daño - acreedor - 1331\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Valoración equitativa - 1332};
+\path let \p1=(L0.north), \p2=(L2.south), \p3=(R2.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Inejecución};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L2.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Responsabilidad por inejecución: escala de imputación}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\shade[left color=okbg,right color=badbg,rounded corners=3pt] (-5.5,1.35) rectangle (5.5,1.85);
+\node[font=\scriptsize\bfseries\sffamily] at (-4.3,1.6) {menos grave};
+\node[font=\scriptsize\bfseries\sffamily] at (4.3,1.6) {más grave};
+\node[cajav,text width=2.2cm,minimum height=2.5cm,anchor=north] at (-4.15,1.1) {\textbf{Caso fortuito o fuerza mayor}\\(1315)\\[2pt]extraordinario, imprevisible, irresistible\\[2pt]\textbf{No responde} (1317), salvo ley o pacto};
+\node[caja,text width=2.2cm,minimum height=2.5cm,anchor=north] at (-1.38,1.1) {\textbf{Diligencia ordinaria}\\(1314)\\[2pt]actuó como debía\\[2pt]\textbf{No responde}};
+\node[cajan,text width=2.2cm,minimum height=2.5cm,anchor=north] at (1.38,1.1) {\textbf{Culpa leve}\\(1320)\\[2pt]omite la diligencia ordinaria\\[2pt]Responde solo por el daño \textbf{previsible} (1321)\\\emph{se presume} (1329)};
+\node[cajar,text width=2.2cm,minimum height=2.5cm,anchor=north] at (4.15,1.1) {\textbf{Dolo / culpa inexcusable}\\(1318 / 1319)\\[2pt]deliberado o negligencia grave\\[2pt]Responde por \textbf{todo daño inmediato y directo}\\\emph{lo prueba el acreedor} (1330)};
+\node[caja,fill=white,text width=10.8cm,align=left] at (0,-3.25) {\textbf{Qué se indemniza:} daño emergente y lucro cesante (1321) y daño moral (1322). Si no se puede probar el monto exacto, el juez lo fija con \textbf{valoración equitativa} (1332).\\[2pt]\textbf{Reductores:} culpa concurrente del acreedor (1326); daños que el acreedor pudo evitar con diligencia ordinaria (1327).\\[2pt]\textbf{Nulo:} el pacto que excluye o limita la responsabilidad por dolo o culpa inexcusable (1328).};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Esquema de decisión}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.089in,minimum height=0.215in,text width=1.019in] (A) at (1.118,2.500) {El deudor no cumple};
+\node[fdia,minimum width=2.128in,minimum height=0.420in,text width=2.058in] (B) at (1.118,1.917) {\textbf{¿Actuó con diligencia ordinaria\\o hubo caso fortuito / fuerza mayor?}};
+\node[fend,minimum width=1.291in,minimum height=0.215in,text width=1.221in] (NR) at (0.660,1.201) {No responde (1314-1317)};
+\node[fdia,minimum width=1.623in,minimum height=0.295in,text width=1.553in] (C) at (2.243,1.201) {\textbf{¿Qué factor de atribución?}};
+\node[fend,minimum width=1.645in,minimum height=0.340in,text width=1.575in] (D) at (1.285,0.188) {Todo daño inmediato y directo,\\incluido el moral (1321, 1322)};
+\node[fend,minimum width=1.897in,minimum height=0.340in,text width=1.827in] (E) at (3.188,0.188) {Solo el daño previsible al contraer\\(1321, 3.er párrafo)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.118,2.374) .. controls (1.118,2.345) and (1.118,2.313) .. (1.118,2.280);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.978,1.693) .. controls (0.927,1.616) and (0.868,1.528) .. (0.816,1.450);
+\node[elab] at (0.958,1.528) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.462,1.693) .. controls (1.594,1.612) and (1.745,1.520) .. (1.879,1.438);
+\node[elab] at (1.882,1.528) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.831,1.041) .. controls (1.774,1.010) and (1.720,0.974) .. (1.674,0.931) .. controls (1.550,0.815) and (1.457,0.650) .. (1.394,0.507);
+\node[elab] at (2.076,0.708) {Dolo o culpa\\ inexcusable\\ (lo prueba el\\ acreedor, 1330)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.386,1.038) .. controls (2.527,0.891) and (2.744,0.665) .. (2.916,0.485);
+\node[elab] at (3.389,0.708) {Culpa leve\\ (se presume, 1329)};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro de factores de atribución}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.225\linewidth}>{\raggedright\arraybackslash}p{0.264\linewidth}>{\raggedright\arraybackslash}p{0.264\linewidth}>{\raggedright\arraybackslash}p{0.168\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Factor}} & \textcolor{unsch}{\textbf{Definición}} & \textcolor{unsch}{\textbf{Resarcimiento}} & \textcolor{unsch}{\textbf{Prueba}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Dolo (1318)} & No ejecuta deliberadamente & Todo daño inmediato y directo & Acreedor (1330) \\
+\textbf{Culpa inexcusable (1319)} & Negligencia grave & Igual que el dolo & Acreedor (1330) \\
+\rowcolor{unschpale}\textbf{Culpa leve (1320)} & Omite la diligencia ordinaria & Solo daño previsible & Se presume (1329) \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} Equipaje a otra ciudad}Culpa leve: responde por el daño previsible (valor del equipaje y gastos razonables).\end{block}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Minera sin respiradores}Culpa inexcusable: todo daño directo, incluido el moral.\end{block}
+\vspace{1mm}
+\end{frame}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Caso 3 \textperiodcentered{} Huaico extraordinario}Caso fortuito: la entrega se suspende o la obligación se extingue sin indemnización (1316-1317).\end{block}
+\vspace{1mm}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Qué requisitos debe reunir el caso fortuito o fuerza mayor (1315)?\item ¿Qué daño se indemniza si el incumplimiento es por culpa leve?\item ¿Qué factor de atribución se presume en la inejecución?\item ¿Quién prueba el dolo o la culpa inexcusable?\item ¿Son válidos los pactos que excluyen la responsabilidad por dolo o culpa inexcusable?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Qué requisitos debe reunir el caso fortuito o fuerza mayor (1315)?} & Evento extraordinario, imprevisible e irresistible. \\
+\textbf{¿Qué daño se indemniza si el incumplimiento es por culpa leve?} & Solo el daño que podía preverse al tiempo en que se contrajo la obligación (1321). \\
+\rowcolor{unschpale}\textbf{¿Qué factor de atribución se presume en la inejecución?} & La culpa leve (1329). \\
+\textbf{¿Quién prueba el dolo o la culpa inexcusable?} & El perjudicado por la inejecución, es decir, el acreedor (1330). \\
+\rowcolor{unschpale}\textbf{¿Son válidos los pactos que excluyen la responsabilidad por dolo o culpa inexcusable?} & No, son nulos (1328). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1314-1332.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

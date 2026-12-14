@@ -1,0 +1,267 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Obligaciones de hacer]{Obligaciones de hacer}
+\subtitle{T02 $\cdot$ Arts. 1148-1157 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Obligaciones de hacer: idea central}
+\begin{block}{Idea central en 30 segundos}El deudor debe \textbf{ejecutar un hecho, obra o servicio}. Puede cumplirlo un tercero salvo \emph{intuitu personae}. Si incumple por culpa: ejecución forzada (nunca con violencia sobre la persona), ejecución por tercero a su costa o dejar sin efecto, \textbf{más indemnización}. Sin culpa, el acreedor solo tiene los remedios de reequilibrio (1151 incs. 2-4) y \textbf{no} hay indemnización. Riesgo: \emph{res perit debitori} (1156).\end{block}
+\vspace{2mm}\begin{block}{Clave para el examen}\small \textbf{Escultor que no esculpe} $\rightarrow$ no se le fuerza (violencia sobre la persona). \textbf{Escultor que terminó y no entrega} $\rightarrow$ sí se fuerza: la ejecución recae sobre un bien.\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Obligación de hacer}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Concepto}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Ejecutar hecho, obra o servicio\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Hacer que concluye en un dar\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Hacer que se agota en el hacer};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Cumplimiento}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Plazo y modo pactados - 1148\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Ejecución por tercero - 1149: Salvo que del pacto o de las circunstancias resulte que fue elegido por sus cualidades personales};
+\node[mbox=mmC,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmC!70!black}{Incumplimiento culposo}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Total - 1150: Ejecución forzada sin violencia; Por tercero a costa del deudor; Dejar sin efecto\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Parcial, tardío o defectuoso - 1151\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Indemnización acumulable - 1152};
+\node[mbox=mmD,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmD!70!black}{Deficiente sin culpa - 1153}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Solo 1151 incs. 2, 3 y 4\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Sin indemnización};
+\node[mbox=mmE,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{Imposibilidad}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Culpa del deudor - 1154\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Culpa del acreedor - 1155\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Sin culpa - 1156};
+\node[mbox=mmF,anchor=north west] (R3) at ([yshift=-2.2mm]R2.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{Commodum de representación - 1157}}};
+\path let \p1=(L0.north), \p2=(L1.south), \p3=(R3.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Obligación de hacer};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R3.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{¿Quién soporta el riesgo? Imposibilidad de la prestación de hacer}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[caja,minimum width=10.8cm,font=\small\sffamily\bfseries] (top) at (0,2.35) {La prestación de hacer se vuelve imposible: la obligación \emph{se resuelve}. ¿Qué pasa con la contraprestación?};
+\node[cajar,text width=3.3cm,minimum height=3.3cm,anchor=north] (a) at (-3.75,1.6) {\textbf{\normalsize Culpa del deudor}\\[1pt]\art{1154}\\[3pt]El acreedor queda \textbf{liberado} de su contraprestación (no paga) y cobra \textbf{daños}.\\[3pt]Igual si la imposibilidad ocurre \textbf{durante la mora} del deudor (2.\textsuperscript{o} párr.).};
+\node[cajan,text width=3.3cm,minimum height=3.3cm,anchor=north] (b) at (0,1.6) {\textbf{\normalsize Culpa del acreedor}\\[1pt]\art{1155}\\[3pt]El deudor \textbf{conserva} el derecho a la contraprestación, menos lo que ahorre o gane por la liberación.\\[3pt]Igual si depende de una prestación previa del acreedor moroso.};
+\node[cajav,text width=3.3cm,minimum height=3.3cm,anchor=north] (c) at (3.75,1.6) {\textbf{\normalsize Sin culpa de nadie}\\[1pt]\art{1156}\\[3pt]El deudor pierde la contraprestación y \textbf{devuelve} lo recibido.\\[3pt]\emph{Res perit debitori}: el riesgo es del deudor.};
+\foreach \x in {a,b,c}{\draw[flecha] (top.south -| \x.north) -- (\x.north);}
+\node[caja,fill=white,text width=10.6cm,align=left,anchor=north] at (0,-1.95) {\textbf{Art. 1157 (commodum de representación):} si a raíz de la inejecución el deudor obtiene una indemnización o un derecho contra un tercero, el acreedor puede exigir que se le entregue o sustituirse en ese derecho. \textbf{No} es la acción oblicua (1219.4): aquí el pago va directo al acreedor.};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: ¿qué remedio tiene el acreedor?}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.190in,minimum height=0.340in,text width=1.120in] (A) at (3.028,4.035) {El deudor de hacer no\\cumple bien};
+\node[fdia,minimum width=1.421in,minimum height=0.295in,text width=1.351in] (B) at (3.028,3.451) {\textbf{¿Hay culpa del deudor?}};
+\node[fdia,minimum width=1.421in,minimum height=0.295in,text width=1.351in] (C) at (2.208,2.736) {\textbf{¿Incumplimiento total?}};
+\node[fbox,minimum width=1.443in,minimum height=0.715in,text width=1.373in] (D) at (0.736,1.569) {Art. 1150: 1) ejecución\\forzada sin violencia\\2) ejecución por tercero a\\su costa\\3) dejar sin efecto};
+\node[fbox,minimum width=1.393in,minimum height=0.965in,text width=1.323in] (E) at (2.278,1.569) {Art. 1151: 1) remedios\\1150.1-2\\2) tener por no ejecutada\\si es inútil\\3) destruir lo hecho si\\perjudica\\4) aceptar con rebaja};
+\node[fend,minimum width=1.241in,minimum height=0.215in,text width=1.171in] (F) at (1.833,0.312) {+ Indemnización (1152)};
+\node[fdia,minimum width=1.623in,minimum height=0.420in,text width=1.553in] (G) at (3.861,2.736) {\textbf{¿Cumplió parcial, tardía o\\defectuosamente?}};
+\node[fend,minimum width=1.443in,minimum height=0.465in,text width=1.373in] (H) at (3.833,1.569) {Art. 1153: solo 1151 incs.\\2, 3 y 4\\SIN indemnización};
+\node[fdia,minimum width=1.068in,minimum height=0.420in,text width=0.998in] (I) at (5.208,1.569) {\textbf{¿Quién causó la\\imposibilidad?}};
+\node[fend,minimum width=1.342in,minimum height=0.465in,text width=1.272in] (J) at (3.681,0.312) {1154: se resuelve, el\\acreedor no paga y cobra\\daños};
+\node[fend,minimum width=1.443in,minimum height=0.590in,text width=1.373in] (K) at (5.208,0.312) {1155: se resuelve, el\\deudor COBRA la\\contraprestación (menos lo\\que ahorre)};
+\node[fend,minimum width=1.190in,minimum height=0.465in,text width=1.120in] (L) at (6.653,0.312) {1156: se resuelve, el\\deudor DEVUELVE lo\\recibido};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.028,3.845) .. controls (3.028,3.816) and (3.028,3.785) .. (3.028,3.753);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.850,3.288) .. controls (2.746,3.201) and (2.612,3.088) .. (2.493,2.989);
+\node[elab] at (2.771,3.125) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.209,3.288) .. controls (3.292,3.219) and (3.396,3.134) .. (3.495,3.052);
+\node[elab] at (3.542,3.125) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.016,2.573) .. controls (1.839,2.436) and (1.567,2.226) .. (1.319,2.034);
+\node[elab] at (1.826,2.292) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.217,2.573) .. controls (2.223,2.478) and (2.231,2.348) .. (2.239,2.214);
+\node[elab] at (2.757,2.292) {No: parcial, tardío o\\ defectuoso};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.059,1.193) .. controls (1.246,0.984) and (1.475,0.728) .. (1.635,0.548);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.101,1.066) .. controls (2.040,0.897) and (1.974,0.715) .. (1.923,0.573);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.856,2.513) .. controls (3.852,2.359) and (3.847,2.146) .. (3.843,1.962);
+\node[elab] at (3.910,2.292) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.108,2.513) .. controls (4.316,2.338) and (4.615,2.085) .. (4.849,1.887);
+\node[elab] at (4.833,2.292) {No: se volvió\\ imposible};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.998,1.345) .. controls (4.890,1.248) and (4.752,1.140) .. (4.611,1.069) .. controls (4.423,0.976) and (4.328,1.074) .. (4.153,0.958) .. controls (4.046,0.888) and (3.954,0.785) .. (3.881,0.682);
+\node[elab] at (4.674,0.847) {Deudor o durante su\\ mora};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (5.208,1.347) .. controls (5.208,1.190) and (5.208,0.969) .. (5.208,0.772);
+\node[elab] at (5.778,0.847) {Acreedor o su mora en\\ prestación previa};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (5.762,1.359) .. controls (5.970,1.263) and (6.196,1.131) .. (6.361,0.958) .. controls (6.432,0.884) and (6.488,0.790) .. (6.531,0.697);
+\node[elab] at (6.653,0.847) {Nadie};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.099\linewidth}>{\raggedright\arraybackslash}p{0.436\linewidth}>{\raggedright\arraybackslash}p{0.399\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla esencial}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1148} & Plazo y modo pactados; si no, los de la naturaleza o circunstancias & Se aplica también a dar y no hacer. Sin plazo: art. 1240 / 182 \\
+\textbf{Art. 1149} & Puede ejecutar un tercero & Salvo que del pacto o de las circunstancias resulte que el deudor fue elegido por sus cualidades personales (\emph{intuitu personae}) \\
+\rowcolor{unschpale}\textbf{Art. 1150} & Incumplimiento culposo total: forzada / tercero / dejar sin efecto & Incs. 1 y 2 requieren juez \\
+\textbf{Art. 1151} & Parcial, tardío o defectuoso culposo: cuatro opciones & El excesivo o anticipado se encuadra en defectuoso \\
+\rowcolor{unschpale}\textbf{Art. 1152} & Indemnización acumulable a 1150 y 1151 & El deudor no puede ``pagar daños'' para liberarse \\
+\textbf{Art. 1153} & Deficiente \textbf{sin culpa}: solo 1151 incs. 2, 3, 4 & Ni forzada ni tercero ni daños \\
+\rowcolor{unschpale}\textbf{Art. 1154} & Imposibilidad por culpa del deudor o durante su mora & 2.\textsuperscript{o} párrafo concuerda con 1336 \\
+\textbf{Art. 1155} & Imposibilidad por culpa del acreedor & El deudor conserva la contraprestación \\
+\rowcolor{unschpale}\textbf{Art. 1156} & Imposibilidad sin culpa & \emph{Res perit debitori}: devuelve lo recibido \\
+\textbf{Art. 1157} & El acreedor toma la indemnización o derecho del deudor contra tercero & No es la acción oblicua (1219.4) \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro comparativo de remedios}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.264\linewidth}>{\raggedright\arraybackslash}p{0.182\linewidth}>{\raggedright\arraybackslash}p{0.326\linewidth}>{\raggedright\arraybackslash}p{0.150\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Remedio}} & \textcolor{unsch}{\textbf{Culposo total (1150)}} & \textcolor{unsch}{\textbf{Culposo parcial/tardío/defectuoso (1151)}} & \textcolor{unsch}{\textbf{Sin culpa (1153)}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Ejecución forzada} & \textcolor{okgreen}{\ding{51}} sin violencia & \textcolor{okgreen}{\ding{51}} & \textcolor{badred}{\ding{55}} \\
+\textbf{Ejecución por tercero} & \textcolor{okgreen}{\ding{51}} & \textcolor{okgreen}{\ding{51}} & \textcolor{badred}{\ding{55}} \\
+\rowcolor{unschpale}\textbf{Dejar sin efecto / no ejecutada} & \textcolor{okgreen}{\ding{51}} & \textcolor{okgreen}{\ding{51}} si inútil & \textcolor{okgreen}{\ding{51}} \\
+\textbf{Destruir lo hecho} & --- & \textcolor{okgreen}{\ding{51}} si perjudica & \textcolor{okgreen}{\ding{51}} \\
+\rowcolor{unschpale}\textbf{Rebaja de contraprestación} & --- & \textcolor{okgreen}{\ding{51}} & \textcolor{okgreen}{\ding{51}} \\
+\textbf{Indemnización} & \textcolor{okgreen}{\ding{51}} (1152) & \textcolor{okgreen}{\ding{51}} (1152) & \textcolor{badred}{\ding{55}} \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} El escultor que no entrega (Ayacucho)}Una municipalidad encarga un busto; el escultor lo termina y se niega a entregarlo.\end{block}
+\begin{exampleblock}{Solución}El hacer ya se cumplió; falta el dar. Ejecución forzada sobre el bien con orden judicial + daños (arts. 1150 y 1152). Si no hubiera empezado: encargar a otro a su costa o dejar sin efecto, más daños.\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} La pared de triplay (Huancayo)}El maestro de obra debía levantar una pared de ladrillo para soportar un 2.\textsuperscript{o} piso y la hace de triplay.\end{block}
+\begin{exampleblock}{Solución}Defectuoso culposo. Tenerla por no ejecutada, exigir que la destruya o destruirla a su costa, o exigir que se haga bien (por él o por tercero) + daños (1151.1-3 y 1152).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Caso 3 \textperiodcentered{} El retrato sin modelo (Arequipa)}El empresario no va a posar pese a estar en mora; luego el pintor se lesiona sin culpa.\end{block}
+\begin{exampleblock}{Solución}La prestación dependía de una previa del acreedor moroso: el pintor queda liberado y \textbf{cobra} el precio, menos lo que ahorre (1155, 2.\textsuperscript{o} y 3.er párrafos).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``El deudor puede liberarse pagando la indemnización''} & la indemnización es del acreedor, no una facultad del deudor. \\
+\emph{``Siempre cabe ejecución forzada''} & nunca con violencia sobre la persona; sí sobre el bien ya hecho. \\
+\rowcolor{badbg}\emph{``Sin culpa, el acreedor puede pedir ejecución por tercero''} & el 1153 solo remite a 1151 incs. 2, 3 y 4. \\
+\emph{``Imposible sin culpa: el deudor se queda con lo cobrado''} & lo devuelve (1156). \\
+\rowcolor{badbg}\emph{``El 1157 es la acción subrogatoria''} & en el 1157 el tercero paga directo al acreedor. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Qué tres opciones da el art. 1150 ante el incumplimiento culposo total de hacer?\item ¿Qué remedios tiene el acreedor si el cumplimiento defectuoso fue sin culpa del deudor?\item ¿Quién soporta el riesgo si la prestación de hacer se vuelve imposible sin culpa de nadie?\item Si la imposibilidad se debe a culpa del acreedor, ¿el deudor cobra?\item ¿Cuándo no procede la ejecución por tercero (1149)?\item ¿En qué se diferencia el art. 1157 de la acción oblicua del 1219.4?\item ¿Puede forzarse al escultor que terminó la obra a entregarla?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Qué tres opciones da el art. 1150 ante el incumplimiento culposo total de hacer?} & 1) Ejecución forzada sin violencia sobre la persona; 2) ejecución por tercero a costa del deudor; 3) dejar sin efecto la obligación. Más indemnización (1152). \\
+\textbf{¿Qué remedios tiene el acreedor si el cumplimiento defectuoso fue sin culpa del deudor?} & Solo los incisos 2, 3 y 4 del art. 1151 (tener por no ejecutada, destruir lo hecho, aceptar con rebaja). Sin indemnización (1153). \\
+\rowcolor{unschpale}\textbf{¿Quién soporta el riesgo si la prestación de hacer se vuelve imposible sin culpa de nadie?} & El deudor: la obligación se resuelve y devuelve lo recibido (1156, res perit debitori). \\
+\textbf{Si la imposibilidad se debe a culpa del acreedor, ¿el deudor cobra?} & Sí, conserva el derecho a la contraprestación, reducida en el beneficio que obtenga (1155). \\
+\rowcolor{unschpale}\textbf{¿Cuándo no procede la ejecución por tercero (1149)?} & Si del pacto o las circunstancias resulta que el deudor fue elegido por sus cualidades personales. \\
+\textbf{¿En qué se diferencia el art. 1157 de la acción oblicua del 1219.4?} & En el 1157 el tercero paga directamente al acreedor; en la oblicua lo cobrado entra al patrimonio del deudor y concurre con otros acreedores. \\
+\rowcolor{unschpale}\textbf{¿Puede forzarse al escultor que terminó la obra a entregarla?} & Sí: la ejecución recae sobre un bien, no sobre su persona (1150.1). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1148-1157.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

@@ -1,0 +1,255 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Transmisión de las obligaciones:\ldots{}]{Transmisión de las obligaciones: cesión de derechos}
+\subtitle{T08 $\cdot$ Arts. 1206-1217 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Transmisión de las obligaciones: cesión de derechos: idea central}
+\begin{block}{Idea central en 30 segundos}El \textbf{cedente} transmite al \textbf{cesionario} el derecho a exigir la prestación al \textbf{deudor cedido}. Cambia el acreedor, \textbf{no} la obligación. \textbf{No requiere asentimiento del deudor} (1206), pero sí \textbf{forma escrita bajo nulidad} (1207). Pasan garantías y accesorios (1211). El cedente garantiza \textbf{existencia y exigibilidad}, \textbf{no solvencia} salvo pacto (1212-1213). Surte efecto contra el deudor desde que \textbf{la acepta o se le comunica fehacientemente} (1215). El \textbf{1217 está derogado}.\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Cesión de derechos}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Sujetos}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Cedente\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Cesionario\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Deudor cedido - tercero};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Requisitos}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Sin asentimiento del deudor - 1206\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Por escrito bajo nulidad - 1207};
+\node[mbox=mmC,anchor=north east] (L2) at ([yshift=-2.2mm]L1.south east) {\textbf{\footnotesize\textcolor{mmC!70!black}{Qué se cede}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Derechos litigiosos - 1208\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Herencia ya causada - 1209\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Nunca herencia futura};
+\node[mbox=mmD,anchor=north east] (L3) at ([yshift=-2.2mm]L2.south east) {\textbf{\footnotesize\textcolor{mmD!70!black}{Límites - 1210}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Ley\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Naturaleza\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pacto de incesibilidad};
+\node[mbox=mmE,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmE!70!black}{Efectos}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pasan garantías y accesorios - 1211\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Garantiza existencia y exigibilidad - 1212\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No solvencia salvo pacto - 1213\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Cesión legal no garantiza nada - 1214\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Frente al deudor desde aceptación o comunicación - 1215\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pago al cedente de buena fe libera - 1216};
+\node[mbox=mmF,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{1217 derogado}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Hoy prelación por inscripción en el SIGM};
+\path let \p1=(L0.north), \p2=(L3.south), \p3=(R1.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Cesión de derechos};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L2.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L3.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{La cesión en un triángulo}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.45cm] (C) at (-4,1.4) {Cedente\\(acreedor\\original)};
+\node[persona,minimum size=1.45cm,fill=okgreen!70] (N) at (4,1.4) {Cesionario\\(nuevo\\acreedor)};
+\node[persona,minimum size=1.45cm,fill=warnorange!70] (D) at (0,-1.3) {Deudor\\cedido};
+\draw[flecha,line width=1.2pt] (C) -- node[etq,above=1pt]{contrato de cesión \textbf{por escrito, bajo nulidad} (1207)\\no requiere asentimiento del deudor (1206)} (N);
+\draw[flecha,dashed,warnorange] (C) -- node[etq,sloped,above]{comunicación o aceptación (1215)} (D);
+\draw[flecha,okgreen,line width=1.2pt] (D) -- node[etq,sloped,above]{paga desde la comunicación} (N);
+\node[cajav,text width=3.4cm,align=left,anchor=north west] at (1.6,-0.6) {\textbf{Pasan} (1211): privilegios, garantías reales y personales, accesorios. Salvo pacto.};
+\node[caja,text width=3.4cm,align=left,anchor=north east] at (-1.6,-0.6) {\textbf{El cedente garantiza} existencia y exigibilidad (1212); \textbf{no} la solvencia, salvo pacto (1213).};
+\node[cajar,text width=10.8cm,align=left] at (0,-3.0) {\textbf{Pago al cedente antes de la comunicación:} libera, salvo que el cesionario pruebe que el deudor conocía la cesión (1216). \textbf{Art. 1217 derogado} (Ley 28677): la prelación entre cesionarios va por inscripción en el SIGM (D. Leg. 1400).};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: ¿a quién paga el deudor cedido?}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=1.746in,minimum height=0.215in,text width=1.676in] (A) at (0.986,2.417) {Se celebra la cesión por escrito};
+\node[fdia,minimum width=1.724in,minimum height=0.420in,text width=1.654in] (B) at (0.986,1.833) {\textbf{¿Se comunicó fehacientemente\\al deudor o este la aceptó?}};
+\node[fend,minimum width=1.696in,minimum height=0.215in,text width=1.625in] (C) at (0.861,0.993) {Debe pagar al CESIONARIO (1215)};
+\node[fdia,minimum width=1.976in,minimum height=0.545in,text width=1.906in] (D) at (2.819,0.993) {\textbf{El deudor paga al cedente.\\¿El cesionario prueba que conocía\\la cesión?}};
+\node[fend,minimum width=1.645in,minimum height=0.340in,text width=1.575in] (E) at (1.903,0.188) {No se libera: paga otra vez al\\cesionario (1216)};
+\node[fend,minimum width=1.746in,minimum height=0.340in,text width=1.676in] (F) at (3.736,0.188) {Se libera; el cesionario reclama\\al cedente};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.986,2.290) .. controls (0.986,2.262) and (0.986,2.230) .. (0.986,2.197);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (0.954,1.610) .. controls (0.937,1.503) and (0.917,1.371) .. (0.900,1.258);
+\node[elab] at (0.993,1.444) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.458,1.610) .. controls (1.646,1.527) and (1.867,1.429) .. (2.076,1.337);
+\node[elab] at (1.972,1.444) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.499,0.707) .. controls (2.409,0.631) and (2.311,0.548) .. (2.221,0.471);
+\node[elab] at (2.410,0.542) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.140,0.707) .. controls (3.230,0.631) and (3.328,0.548) .. (3.418,0.471);
+\node[elab] at (3.458,0.542) {No};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.099\linewidth}>{\raggedright\arraybackslash}p{0.441\linewidth}>{\raggedright\arraybackslash}p{0.394\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1206} & Acto de disposición; sin asentimiento del deudor & Cambia solo el acreedor \\
+\textbf{Art. 1207} & Por escrito bajo sanción de nulidad & Forma \emph{ad solemnitatem} \\
+\rowcolor{unschpale}\textbf{Art. 1208} & Pueden cederse derechos litigiosos & El cesionario asume las resultas \\
+\textbf{Art. 1209} & Herencia ya causada; garantiza calidad de heredero & Herencia futura: nulo (678, 1405) \\
+\rowcolor{unschpale}\textbf{Art. 1210} & No procede contra ley, naturaleza o pacto & Pacto oponible si consta o se conocía \\
+\textbf{Art. 1211} & Comprende privilegios, garantías y accesorios & Salvo pacto \\
+\rowcolor{unschpale}\textbf{Art. 1212} & Garantiza existencia y exigibilidad & Salvo pacto \\
+\textbf{Art. 1213} & No garantiza solvencia; si lo hace, hasta lo recibido + intereses y gastos &  \\
+\rowcolor{unschpale}\textbf{Art. 1214} & Cesión legal: no garantiza nada &  \\
+\textbf{Art. 1215} & Efecto contra el deudor desde aceptación o comunicación fehaciente & No es requisito de validez \\
+\rowcolor{unschpale}\textbf{Art. 1216} & Pago al cedente antes de comunicación: no libera si el cesionario prueba que el deudor conocía &  \\
+\textbf{Art. 1217} & \textbf{Derogado} (Ley 28677, 2006) & Hoy: D. Leg. 1400 (2018), inscripción en el SIGM da prelación \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro: Cesión de derechos, subrogación y pago por tercero}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.176\linewidth}>{\raggedright\arraybackslash}p{0.234\linewidth}>{\raggedright\arraybackslash}p{0.289\linewidth}>{\raggedright\arraybackslash}p{0.223\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Criterio}} & \textcolor{unsch}{\textbf{Cesión de derechos}} & \textcolor{unsch}{\textbf{Pago con subrogación}} & \textcolor{unsch}{\textbf{Pago por tercero sin asentimiento}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Arts.} & 1206-1217 & 1260-1264 & 1222 \\
+\textbf{¿Requiere pago previo?} & No & Sí & Sí \\
+\rowcolor{unschpale}\textbf{¿Fin?} & Transmitir (puede ser especulativo) & Recuperar lo pagado & Recuperar lo útil \\
+\textbf{¿Hasta cuánto cobra?} & Todo el crédito, aunque pagó menos & Hasta lo pagado (1262) & Lo que fue útil al deudor \\
+\rowcolor{unschpale}\textbf{¿Pasan las garantías?} & Sí, salvo pacto (1211) & Sí (1262) & No: nace una acción nueva \\
+\textbf{¿Asentimiento del deudor?} & No (1206) & Según el caso (1260 legal; 1261 convencional) & No \\
+\rowcolor{unschpale}\textbf{Forma} & Escrito bajo nulidad (1207) & Mutuo con fecha cierta en 1261.3 & Libre \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} Factoring de la constructora (Lima)}Crédito de S/ 200,000 contra una municipalidad cedido a una empresa de factoring por S/ 180,000, con carta notarial.\end{block}
+\begin{exampleblock}{Solución}No necesitaba asentimiento; comunicada, la municipalidad paga al factoring. La constructora garantiza existencia y exigibilidad, no solvencia (1206, 1207, 1212, 1213, 1215).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Pago al acreedor antiguo}No se comunicó la cesión y la municipalidad pagó a la constructora sin saberlo.\end{block}
+\begin{exampleblock}{Solución}Queda liberada; el factoring reclama a la constructora (1216).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Caso 3 \textperiodcentered{} La herencia del abuelo (Cajamarca)}La nieta cede su participación en la herencia ya abierta.\end{block}
+\begin{exampleblock}{Solución}Válida; garantiza su calidad de heredera, no el valor de los bienes. Con el abuelo vivo sería nula (1209, 678, 1405).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Requiere consentimiento del deudor''} & no lo requiere (1206); la comunicación o aceptación solo da eficacia frente a él (1215). \\
+\emph{``Puede ser verbal''} & escrito bajo nulidad (1207). \\
+\rowcolor{badbg}\emph{``El cedente responde por la solvencia''} & solo si lo pactó (1213). \\
+\emph{``Prevalece la primera cesión comunicada (1217)''} & derogado; hoy prelación por inscripción en el SIGM. \\
+\rowcolor{badbg}\emph{``La cesión extingue las garantías''} & las transmite (1211). \\
+\emph{``La cesión interrumpe la prescripción''} & el cambio de acreedor es irrelevante. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿La cesión de derechos requiere el asentimiento del deudor cedido?\item ¿Qué forma exige la cesión de derechos?\item ¿Qué garantiza el cedente salvo pacto?\item ¿Qué pasa si el deudor paga al cedente antes de que le comuniquen la cesión?\item ¿Sigue vigente el art. 1217 (concurrencia de cesionarios)?\item ¿Puede cederse la herencia de una persona viva?\item ¿Qué se transmite con el derecho cedido?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿La cesión de derechos requiere el asentimiento del deudor cedido?} & No (1206); basta que se le comunique fehacientemente o que la acepte para que surta efecto contra él (1215). \\
+\textbf{¿Qué forma exige la cesión de derechos?} & Por escrito, bajo sanción de nulidad (1207). \\
+\rowcolor{unschpale}\textbf{¿Qué garantiza el cedente salvo pacto?} & La existencia y exigibilidad del derecho (1212), no la solvencia del deudor (1213). \\
+\textbf{¿Qué pasa si el deudor paga al cedente antes de que le comuniquen la cesión?} & Se libera, salvo que el cesionario pruebe que el deudor conocía la cesión (1216). \\
+\rowcolor{unschpale}\textbf{¿Sigue vigente el art. 1217 (concurrencia de cesionarios)?} & No. Fue derogado por la Ley 28677 (2006); hoy la cesión inscrita en el SIGM tiene prelación (D. Leg. 1400). \\
+\textbf{¿Puede cederse la herencia de una persona viva?} & No; solo la herencia ya causada (1209). Lo contrario es nulo (678 y 1405). \\
+\rowcolor{unschpale}\textbf{¿Qué se transmite con el derecho cedido?} & Los privilegios, las garantías reales y personales y los accesorios, salvo pacto (1211). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1206-1217.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

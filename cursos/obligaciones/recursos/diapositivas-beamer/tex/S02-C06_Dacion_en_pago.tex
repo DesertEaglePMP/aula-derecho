@@ -1,0 +1,246 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Dación en pago]{Dación en pago}
+\subtitle{C06 $\cdot$ Arts. 1265-1266 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Dación en pago: idea central}
+\begin{block}{Idea central en 30 segundos}El acreedor \textbf{acepta} como cancelación total o parcial una \textbf{prestación distinta} de la debida (\emph{aliud pro alio}). Es una excepción \textbf{consentida} a la identidad (1132). Para el \textbf{Código es pago} (1265); para Osterling y Castillo Freyre es \textbf{novación objetiva} (tesis doctrinal). Si se fija el valor del bien $\rightarrow$ \textbf{reglas de la compraventa} (saneamiento) (1266). La dación \textbf{libera al fiador} aunque luego haya evicción (1900).\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Dación en pago}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Concepto - 1265}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Prestación distinta aceptada\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Total o parcial\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Excepción a la identidad - 1132};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Naturaleza}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Pago - Código\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Compraventa si hay precio - 1266\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Novación objetiva - Osterling};
+\node[mbox=mmC,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmC!70!black}{Requisitos}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Obligación válida\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Prestación distinta\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Consentimiento del acreedor\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Ejecución: el acreedor recibe};
+\node[mbox=mmD,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmD!70!black}{Normas conexas}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Libera al fiador - 1900\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Retracto - 1593\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Bienes litigiosos - 1369\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No es dación: títulos valores - 1279};
+\path let \p1=(L0.north), \p2=(L1.south), \p3=(R1.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Dación en pago};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Dación en pago: \emph{aliud pro alio}}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[caja,text width=2.8cm] (d) at (-4.2,1.3) {\textbf{Prestación debida}\\S/ 50,000};
+\node[cajan,text width=2.8cm] (o) at (0,1.3) {\textbf{Prestación distinta}\\una camioneta};
+\node[persona,minimum size=1.5cm,fill=okgreen!70] (ac) at (4.2,1.3) {Acreedor\\\textbf{acepta}};
+\draw[flecha,dashed,gray] (d) -- node[etq]{se sustituye} (o);
+\draw[flecha,okgreen,line width=1.2pt] (o) -- node[etq]{1265} (ac);
+\node[cajav,text width=3.2cm,align=left,anchor=north] at (-3.7,-.1) {\textbf{Total:} la camioneta cancela toda la deuda. La obligación se extingue.};
+\node[caja,text width=3.2cm,align=left,anchor=north] at (0,-.1) {\textbf{Parcial:} se valoriza en S/ 35,000 y quedan S/ 15,000 pendientes.};
+\node[cajan,text width=3.2cm,align=left,anchor=north] at (3.7,-.1) {\textbf{Valor fijado:} se rige por la \textbf{compraventa}: saneamiento por evicción y vicios (1266).};
+\node[cajar,text width=10.8cm,align=left] at (0,-2.45) {\textbf{Sin aceptación no hay dación:} el acreedor no puede ser obligado a recibir otra prestación (1132). \textbf{Fianza:} la dación libera al fiador aunque el acreedor pierda luego el bien por evicción (1900).\\[2pt] \textbf{Debate:} para el Código es \textbf{pago}; Osterling y Castillo Freyre la ven como novación objetiva. En el examen: cita el Código y menciona la tesis.};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Esquema de decisión}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=2.302in,minimum height=0.215in,text width=2.232in] (A) at (1.215,3.236) {El deudor ofrece algo distinto de lo debido};
+\node[fdia,minimum width=1.774in,minimum height=0.295in,text width=1.704in] (B) at (1.215,2.715) {\textbf{¿El acreedor acepta y recibe?}};
+\node[fend,minimum width=2.100in,minimum height=0.215in,text width=2.030in] (X) at (1.062,2.062) {No hay dación: rige la identidad (1132)};
+\node[fdia,minimum width=1.370in,minimum height=0.295in,text width=1.300in] (C) at (2.924,2.062) {\textbf{¿Cubre toda la deuda?}};
+\node[fbox,minimum width=1.393in,minimum height=0.215in,text width=1.323in] (D) at (1.882,1.444) {Dación total: se extingue};
+\node[fbox,minimum width=1.796in,minimum height=0.215in,text width=1.726in] (E) at (3.604,1.444) {Dación parcial: subsiste el saldo};
+\node[fdia,minimum width=1.673in,minimum height=0.295in,text width=1.603in] (F) at (3.604,0.896) {\textbf{¿Se fijó el valor del bien?}};
+\node[fend,minimum width=1.847in,minimum height=0.340in,text width=1.777in] (G) at (2.757,0.188) {Reglas de compraventa: saneamiento\\por evicción y vicios (1266)};
+\node[fend,minimum width=1.241in,minimum height=0.215in,text width=1.171in] (H) at (4.438,0.188) {Reglas del pago (1265)};
+\node[fend,minimum width=2.251in,minimum height=0.340in,text width=2.181in] (I) at (1.507,0.896) {El fiador queda liberado, aun con evicción\\(1900)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.215,3.108) .. controls (1.215,3.080) and (1.215,3.049) .. (1.215,3.017);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.178,2.550) .. controls (1.162,2.482) and (1.142,2.401) .. (1.123,2.324);
+\node[elab] at (1.229,2.389) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.616,2.555) .. controls (1.845,2.471) and (2.137,2.364) .. (2.386,2.273);
+\node[elab] at (2.208,2.389) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.666,1.903) .. controls (2.526,1.823) and (2.352,1.725) .. (2.204,1.641);
+\node[elab] at (2.500,1.736) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.092,1.903) .. controls (3.175,1.831) and (3.276,1.743) .. (3.367,1.664);
+\node[elab] at (3.410,1.736) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.251,1.319) .. controls (2.463,1.255) and (2.734,1.173) .. (2.978,1.099);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.799,1.315) .. controls (1.774,1.280) and (1.745,1.241) .. (1.716,1.200);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.604,1.315) .. controls (3.604,1.281) and (3.604,1.242) .. (3.604,1.202);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.420,0.734) .. controls (3.322,0.656) and (3.199,0.557) .. (3.086,0.465);
+\node[elab] at (3.278,0.542) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.785,0.734) .. controls (3.904,0.637) and (4.061,0.509) .. (4.191,0.403);
+\node[elab] at (4.132,0.542) {No};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro: Alternativa, facultativa, dación en pago y cláusula penal}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.222\linewidth}>{\raggedright\arraybackslash}p{0.192\linewidth}>{\raggedright\arraybackslash}p{0.117\linewidth}>{\raggedright\arraybackslash}p{0.171\linewidth}>{\raggedright\arraybackslash}p{0.207\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Criterio}} & \textcolor{unsch}{\textbf{Alternativa}} & \textcolor{unsch}{\textbf{Facultativa}} & \textcolor{unsch}{\textbf{Dación en pago}} & \textcolor{unsch}{\textbf{Cláusula penal}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Arts.} & 1161-1167 & 1168-1171 & 1265-1266 & 1341-1350 \\
+\textbf{¿Cuántas prestaciones debidas?} & Varias \emph{in obligatione} & Una (la principal) & Una; se acepta otra al pagar & Una; la pena es accesoria \\
+\rowcolor{unschpale}\textbf{¿Cuándo nace la opción?} & Desde el origen & Desde el origen & Acuerdo posterior & Solo ante el incumplimiento \\
+\textbf{¿Quién decide?} & Deudor por defecto (1162) & Solo el deudor & Acuerdo de ambos & La ley, por el incumplimiento \\
+\rowcolor{unschpale}\textbf{¿Qué exige el acreedor?} & Lo elegido & Solo la principal & Lo pactado & La pena \\
+\textbf{Si la principal es imposible sin culpa} & Se concentra en las demás (1167) & Se extingue (1169) & --- & No se debe la pena: exige incumplimiento imputable (1343) \\
+\rowcolor{unschpale}\textbf{En la duda} & Se presume \textbf{facultativa} (1171) &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Cuadro: Medios extintivos de las obligaciones}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.206\linewidth}>{\raggedright\arraybackslash}p{0.206\linewidth}>{\raggedright\arraybackslash}p{0.228\linewidth}>{\raggedright\arraybackslash}p{0.117\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Figura}} & \textcolor{unsch}{\textbf{¿Satisface al acreedor?}} & \textcolor{unsch}{\textbf{¿Nace obligación nueva?}} & \textcolor{unsch}{\textbf{Voluntad}} & \textcolor{unsch}{\textbf{Art.}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Pago} & Sí, con lo debido & No & Del deudor & 1220 \\
+\textbf{Consignación} & Sí, por depósito & No & Del deudor (coactivo) & 1251 \\
+\rowcolor{unschpale}\textbf{Dación en pago} & Sí, con algo distinto & No (para el Código) & Acuerdo & 1265 \\
+\textbf{Novación} & Con otra obligación & \textbf{Sí} & Acuerdo con \emph{animus novandi} & 1277 \\
+\rowcolor{unschpale}\textbf{Compensación} & Sí, indirectamente & No & Oposición o acuerdo & 1288 \\
+\textbf{Condonación} & No & No & Acuerdo gratuito & 1295 \\
+\rowcolor{unschpale}\textbf{Consolidación} & No aplica & No & No se requiere & 1300 \\
+\textbf{Transacción} & En parte & Puede crear o modificar & Acuerdo con concesiones & 1302 \\
+\rowcolor{unschpale}\textbf{Mutuo disenso} & No & No & Acuerdo & 1313 \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} Camioneta por US\$ 25,000 (Chincha)}Se entrega una camioneta valorizada en US\$ 25,000 como pago total; luego un tercero la reivindica.\end{block}
+\begin{exampleblock}{Solución}Se fijó el valor $\rightarrow$ compraventa: saneamiento por evicción. El fiador quedó liberado (1265, 1266, 1491, 1900). Si revive la obligación original es discutido.\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} Instalación eléctrica en lugar de renta (Arequipa)}Debe S/ 3,000 de renta; rehace la instalación eléctrica en pago de S/ 2,000.\end{block}
+\begin{exampleblock}{Solución}Dación parcial con prestación de hacer: subsisten S/ 1,000 (1265).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Puede liberarse con un bien de mayor valor sin aceptación''} & no hay dación sin consentimiento (1132, 1265). \\
+\emph{``Dación = facultativa''} & en la facultativa la opción existe desde el origen; en la dación hay acuerdo nuevo. \\
+\rowcolor{badbg}\emph{``Entregar una letra es dación''} & es cambio accesorio (1279, 1233). \\
+\emph{``Para el Código es novación''} & es pago (1265); la novación es tesis doctrinal. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Qué es la dación en pago?\item ¿Qué reglas se aplican a la dación si se fijó el valor del bien?\item ¿Queda liberado el fiador si el acreedor acepta una dación y luego pierde el bien por evicción?\item ¿Para el Código Civil la dación en pago es una novación?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Qué es la dación en pago?} & El acuerdo por el cual el acreedor recibe como cancelación total o parcial una prestación diferente a la debida (1265). \\
+\textbf{¿Qué reglas se aplican a la dación si se fijó el valor del bien?} & Las de la compraventa, en especial el saneamiento (1266). \\
+\rowcolor{unschpale}\textbf{¿Queda liberado el fiador si el acreedor acepta una dación y luego pierde el bien por evicción?} & Sí, queda liberado (1900). \\
+\textbf{¿Para el Código Civil la dación en pago es una novación?} & No; la regula como pago (1265). La novación objetiva es la tesis de Osterling y Castillo Freyre. \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1265-1266.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

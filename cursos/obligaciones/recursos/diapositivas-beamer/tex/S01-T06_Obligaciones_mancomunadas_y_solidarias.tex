@@ -1,0 +1,282 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Obligaciones mancomunadas y soli\ldots{}]{Obligaciones mancomunadas y solidarias}
+\subtitle{T06 $\cdot$ Arts. 1182-1204 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Obligaciones mancomunadas y solidarias: idea central}
+\begin{block}{Idea central en 30 segundos}La \textbf{mancomunidad es la regla} (se rige por las divisibles, 1182). La \textbf{solidaridad no se presume}: solo la ley o el título \textbf{expreso} (1183). En la solidaria cualquier acreedor cobra todo a cualquier deudor. Efectos \textbf{personales}: mora (1194), sentencia (1193), suspensión (1197), renuncia a prescripción (1198), reconocimiento (1199). Se \textbf{propaga}: la \textbf{interrupción} de la prescripción (1196). Internamente se divide en partes iguales (1203), sin solidaridad.\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Pluralidad de sujetos}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Mancomunidad - regla}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Reglas de divisibles - 1182\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Partes iguales - 1173};
+\node[mbox=mmB,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmB!70!black}{Solidaridad}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,No se presume - 1183: Fuentes: ley o título expreso; La sentencia no crea solidaridad\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Clases: Activa - 1185; Pasiva - 1186; Mixta\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Efectos extintivos: Sobre el todo libera a todos - 1188; Sobre una parte - 1189; Consolidación solo su parte - 1191\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Efectos personales: Excepciones personales - 1192; Sentencia - 1193; Mora - 1194; Suspensión prescripción - 1197; Renuncia prescripción - 1198; Reconocimiento - 1199\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Efecto que se propaga: Interrupción de prescripción - 1196\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Incumplimiento - 1195\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Herencia - se divide - 1187\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Renuncia a la solidaridad - 1200 a 1202\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Relaciones internas - 1203 y 1204};
+\path let \p1=(L0.north), \p2=(L0.south), \p3=(R0.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Pluralidad de sujetos};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Solidaridad pasiva: relación externa e interna}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.4cm] (A) at (0,2.1) {Banco\\acreedor};
+\node[persona,fill=unschlight,text=unschdark] (d1) at (-3.6,-0.4) {Ana};
+\node[persona,fill=unschlight,text=unschdark] (d2) at (0,-0.4) {Beto};
+\node[persona,fill=unschlight,text=unschdark] (d3) at (3.6,-0.4) {Carla};
+\draw[flecha,line width=1.4pt] (A) -- node[etq]{cobra los\\S/ 90,000\\a cualquiera\\(1186)} (d2);
+\draw[flecha,dashed] (A) -- (d1); \draw[flecha,dashed] (A) -- (d3);
+\node[cajav,anchor=west] at (1.45,1.75) {\textbf{Relación externa}: cada uno debe \textbf{todo}};
+\draw[flecha,okgreen,line width=1pt] (d2) to[bend left=18] node[etq,text=okgreen]{repite\\S/ 30,000} (d1);
+\draw[flecha,okgreen,line width=1pt] (d2) to[bend right=18] node[etq,text=okgreen]{repite\\S/ 30,000} (d3);
+\node[cajav,text width=10.8cm,align=left] at (0,-1.85) {\textbf{Relación interna} (1203-1204, 1263): quien pagó solo cobra \textbf{la cuota} de cada uno, presumida igual; la solidaridad \textbf{no} sigue entre codeudores. Si uno es insolvente, su parte se reparte entre los demás (1204).};
+\node[cajan,text width=5.2cm,align=left,anchor=north west] at (-5.45,-2.55) {\textbf{Se propaga a todos:} pago; novación, compensación, condonación o transacción \textbf{sobre el total} (1188); interrupción de la prescripción (1196).};
+\node[cajar,text width=5.2cm,align=left,anchor=north east] at (5.45,-2.55) {\textbf{Es personal:} mora (1194), sentencia (1193), suspensión de la prescripción (1197), renuncia a ella (1198), reconocimiento (1199).};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: ¿es solidaria?}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=0.905in,minimum height=0.340in,text width=0.835in] (A) at (2.611,3.826) {Varios deudores\\o acreedores};
+\node[fdia,minimum width=1.128in,minimum height=0.670in,text width=1.058in] (B) at (2.611,3.056) {\textbf{¿La ley o el\\título dicen\\EXPRESAMENTE\\solidaria?}};
+\node[fend,minimum width=0.930in,minimum height=0.715in,text width=0.860in] (M) at (2.458,2.000) {MANCOMUNADA:\\cada uno su\\parte\\(1182 $\rightarrow$\\1172-1173)};
+\node[fbox,minimum width=0.744in,minimum height=0.215in,text width=0.674in] (S) at (3.431,2.000) {SOLIDARIA};
+\node[fdia,minimum width=1.136in,minimum height=0.420in,text width=1.066in] (C) at (3.431,1.167) {\textbf{¿Qué pasó con un\\codeudor?}};
+\node[fend,minimum width=0.855in,minimum height=0.215in,text width=0.785in] (C1) at (0.444,0.250) {Solo él (1194)};
+\node[fend,minimum width=0.943in,minimum height=0.340in,text width=0.873in] (C2) at (1.653,0.250) {Afecta a TODOS\\(1196)};
+\node[fend,minimum width=0.855in,minimum height=0.215in,text width=0.785in] (C3) at (2.875,0.250) {Solo él (1199)};
+\node[fend,minimum width=0.956in,minimum height=0.340in,text width=0.886in] (C4) at (3.958,0.250) {Herederos: deuda\\dividida (1187)};
+\node[fend,minimum width=0.855in,minimum height=0.340in,text width=0.785in] (C5) at (5.000,0.250) {Libera a todos\\(1188)};
+\node[fend,minimum width=0.804in,minimum height=0.465in,text width=0.734in] (C6) at (6.125,0.250) {Repite a cada\\uno su parte\\(1203, 1263)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.611,3.636) .. controls (2.611,3.608) and (2.611,3.579) .. (2.611,3.547);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.561,2.705) .. controls (2.552,2.644) and (2.542,2.579) .. (2.533,2.515);
+\node[elab] at (2.625,2.542) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.879,2.705) .. controls (3.001,2.553) and (3.141,2.377) .. (3.250,2.240);
+\node[elab] at (3.104,2.542) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.431,1.874) .. controls (3.431,1.785) and (3.431,1.654) .. (3.431,1.530);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.845,1.162) .. controls (2.115,1.161) and (0.924,1.114) .. (0.597,0.833) .. controls (0.507,0.755) and (0.467,0.630) .. (0.450,0.517);
+\node[elab] at (1.118,0.722) {Constituido en mora};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.846,1.112) .. controls (2.424,1.070) and (1.901,0.988) .. (1.750,0.833) .. controls (1.685,0.767) and (1.654,0.673) .. (1.641,0.581);
+\node[elab] at (2.278,0.722) {Acreedor interrumpe\\ prescripción};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.964,0.941) .. controls (2.929,0.910) and (2.898,0.874) .. (2.875,0.833) .. controls (2.821,0.739) and (2.813,0.620) .. (2.822,0.516);
+\node[elab] at (3.354,0.722) {Reconoce la deuda};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (3.755,0.944) .. controls (3.790,0.911) and (3.822,0.874) .. (3.847,0.833) .. controls (3.894,0.758) and (3.922,0.666) .. (3.938,0.579);
+\node[elab] at (4.104,0.722) {Muere};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.016,0.959) .. controls (4.106,0.922) and (4.196,0.880) .. (4.278,0.833) .. controls (4.427,0.749) and (4.578,0.636) .. (4.703,0.532);
+\node[elab] at (5.160,0.722) {Nova o transige sobre\\ el todo};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (4.017,1.125) .. controls (4.603,1.088) and (5.457,1.006) .. (5.736,0.833) .. controls (5.819,0.782) and (5.889,0.705) .. (5.946,0.624);
+\node[elab] at (6.201,0.722) {Paga todo};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Base normativa}
+
+\begin{frame}{Base normativa (lo más preguntado) (1/2)}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.106\linewidth}>{\raggedright\arraybackslash}p{0.414\linewidth}>{\raggedright\arraybackslash}p{0.414\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1182} & Mancomunadas = reglas de divisibles & Única norma propia \\
+\textbf{Art. 1183} & La solidaridad no se presume; ley o título expreso & ``Conjuntamente'' no basta \\
+\rowcolor{unschpale}\textbf{Art. 1184} & Modalidades distintas no excluyen la solidaridad &  \\
+\textbf{Art. 1185} & Activa: se paga a cualquier acreedor, aunque demandó otro & Se eliminó la prevención \\
+\rowcolor{unschpale}\textbf{Art. 1186} & Pasiva: se demanda a cualquiera o a todos &  \\
+\textbf{Art. 1187} & Muerte de un solidario: se divide entre herederos & Salvo indivisibilidad (1177) \\
+\rowcolor{unschpale}\textbf{Art. 1188} & Novación, compensación, condonación, transacción sobre el todo liberan a todos & Interno: en novación y transacción, cada codeudor elige su parte en la original o en la nueva \\
+\textbf{Art. 1189} & Si se limitan a la parte de uno, solo esa parte &  \\
+\rowcolor{unschpale}\textbf{Art. 1190} & Activa: extingue frente a los demás acreedores & Quien cobró responde por sus partes \\
+\textbf{Art. 1191} & Consolidación: solo la parte de ese sujeto &  \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Base normativa (lo más preguntado) (2/2)}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.106\linewidth}>{\raggedright\arraybackslash}p{0.414\linewidth}>{\raggedright\arraybackslash}p{0.414\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Art.}} & \textcolor{unsch}{\textbf{Regla}} & \textcolor{unsch}{\textbf{Ojo}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Art. 1192} & Excepciones personales y comunes &  \\
+\textbf{Art. 1193} & Sentencia no surte efecto contra los demás &  \\
+\rowcolor{unschpale}\textbf{Art. 1194} & Mora: efecto personal &  \\
+\textbf{Art. 1195} & Incumplimiento de uno: todos deben el valor; daños solo los culpables &  \\
+\rowcolor{unschpale}\textbf{Art. 1196} & Interrupción de prescripción: se propaga & Rige el texto original \\
+\textbf{Art. 1197} & Suspensión: personal &  \\
+\rowcolor{unschpale}\textbf{Art. 1198} & Renuncia a prescripción: personal &  \\
+\textbf{Art. 1199} & Reconocimiento: personal (pasiva); favorece en la activa &  \\
+\rowcolor{unschpale}\textbf{Art. 1200-1202} & Renuncia a la solidaridad; insolvencia; cobro de frutos sin reserva &  \\
+\textbf{Art. 1203} & Internamente se divide, presunción de partes iguales &  \\
+\rowcolor{unschpale}\textbf{Art. 1204} & Insolvente: su parte se reparte entre los demás &  \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Combinaciones (de más benigna a más severa para los deudores)}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.398\linewidth}>{\raggedright\arraybackslash}p{0.548\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Combinación}} & \textcolor{unsch}{\textbf{Régimen}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Divisible y mancomunada} & Normas de divisibles (la más benigna) \\
+\textbf{Divisible y solidaria} & Se impone la solidaridad \\
+\rowcolor{unschpale}\textbf{Indivisible y mancomunada} & Indivisibilidad + remisiones del 1181 \\
+\textbf{Indivisible y solidaria} & Solidaridad + 1177 (la más severa) \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\small \begin{block}{Caso 1 \textperiodcentered{} ``Se obligan conjuntamente'' (Lima)}Tres socios firman un mutuo por S/ 90,000: ``los deudores se obligan conjuntamente''.\end{block}
+\begin{exampleblock}{Solución}No hay solidaridad expresa $\rightarrow$ mancomunada: S/ 30,000 cada uno (1182, 1183, 1173).\end{exampleblock}
+\vspace{1mm}\begin{block}{Caso 2 \textperiodcentered{} La novación con un codeudor}Tres solidarios deben S/ 60,000; uno nova entregando un auto de S/ 75,000.\end{block}
+\begin{exampleblock}{Solución}Libera a todos ante el acreedor. Internamente cada uno elige su parte en la original (S/ 20,000) o en la nueva (S/ 25,000): elegirán S/ 20,000 (1188.1).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Caso 3 \textperiodcentered{} Carta notarial a uno solo (Piura)}El banco envía carta notarial de requerimiento a uno de dos solidarios.\end{block}
+\begin{exampleblock}{Solución}La interrupción de la prescripción afecta a ambos (1996.2 y 1196); la mora, solo al requerido (1194).\end{exampleblock}
+\vspace{1mm}
+\end{frame}
+
+\section{Trampas de examen}
+
+\begin{frame}{Trampas de examen}
+\small\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule \textcolor{badred}{\textbf{\ding{55}\ Lo que suele afirmarse}} & \textcolor{okgreen}{\textbf{\ding{51}\ Lo correcto}} \\ \midrule
+\rowcolor{badbg}\emph{``Se presume la solidaridad''} & se presume la mancomunidad (1183). \\
+\emph{``El juez puede crear la solidaridad''} & solo la declara. \\
+\rowcolor{badbg}\emph{``Los herederos del solidario responden por el total''} & se divide (1187), salvo indivisible (1177). \\
+\emph{``La mora de uno perjudica a todos''} & es personal (1194); lo que se propaga es la interrupción (1196). \\
+\rowcolor{badbg}\emph{``El codeudor que pagó cobra todo a otro''} & solo cuotas, sin solidaridad (1203, 1204, 1263). \\
+\emph{``'Mancomunada y solidariamente' = mancomunada''} & prevalece la solidaridad expresa. \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Se presume la solidaridad?\item ¿La constitución en mora de un deudor solidario afecta a los demás?\item ¿La interrupción de la prescripción contra un deudor solidario afecta a los demás?\item ¿El reconocimiento de la deuda por un deudor solidario afecta a los demás?\item ¿Qué pasa con la solidaridad si muere un deudor solidario?\item Si un codeudor solidario hace imposible la prestación por su culpa, ¿quién paga?\item ¿Cómo se divide internamente la obligación solidaria?\item ¿Qué pierde el acreedor que recibe sin reserva de un deudor su parte en los intereses?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Se presume la solidaridad?} & No. Solo la establecen la ley o el título de la obligación en forma expresa (1183). Se presume la mancomunidad. \\
+\textbf{¿La constitución en mora de un deudor solidario afecta a los demás?} & No, tiene efecto personal (1194). \\
+\rowcolor{unschpale}\textbf{¿La interrupción de la prescripción contra un deudor solidario afecta a los demás?} & Sí, surte efecto respecto de todos (1196). \\
+\textbf{¿El reconocimiento de la deuda por un deudor solidario afecta a los demás?} & No (1199). Si el deudor reconoce ante un acreedor solidario, favorece a los otros acreedores. \\
+\rowcolor{unschpale}\textbf{¿Qué pasa con la solidaridad si muere un deudor solidario?} & La deuda se divide entre sus herederos según sus participaciones (1187), salvo indivisibilidad (1177). \\
+\textbf{Si un codeudor solidario hace imposible la prestación por su culpa, ¿quién paga?} & Todos deben solidariamente el valor de la prestación; los daños adicionales solo el o los culpables (1195). \\
+\rowcolor{unschpale}\textbf{¿Cómo se divide internamente la obligación solidaria?} & En partes que se presumen iguales, salvo que se haya contraído en interés exclusivo de alguno (1203). \\
+\textbf{¿Qué pierde el acreedor que recibe sin reserva de un deudor su parte en los intereses?} & La acción solidaria contra él por el saldo de esos intereses, pero no por los futuros (1202). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1182-1204.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}

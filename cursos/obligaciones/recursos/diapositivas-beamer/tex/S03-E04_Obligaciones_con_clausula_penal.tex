@@ -1,0 +1,202 @@
+% =====================================================================
+%  Derecho de Obligaciones 2026 · UNSCH
+%  Diapositivas Beamer con el estilo de la plantilla del curso
+%  (tema Madrid, color estructural RGB 0,103,137). Compilar con pdflatex.
+% =====================================================================
+\documentclass[10pt]{beamer}
+\usetheme{Madrid}
+\definecolor{unsch}{RGB}{0,103,137}
+\usecolortheme[named=unsch]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{booktabs,array,colortbl,pifont,tabularx,adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc,mindmap,fit,backgrounds,decorations.pathreplacing,shadows}
+
+% Paleta tomada de la plantilla
+\definecolor{unschdark}{RGB}{0,72,96}
+\definecolor{unschlight}{HTML}{CCE1E7}
+\definecolor{unschmid}{HTML}{8CBBCA}
+\definecolor{unschpale}{HTML}{E8F1F2}
+\definecolor{tealbg}{HTML}{CCE6E6}
+\definecolor{okgreen}{HTML}{1B6F1B}
+\definecolor{okbg}{HTML}{E9F3E9}
+\definecolor{greenbg}{HTML}{DEEEDE}
+\definecolor{badred}{HTML}{DC3535}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{warnorange}{HTML}{B45A00}
+\definecolor{warnbg}{HTML}{F6EBE0}
+\colorlet{mmA}{unsch}\colorlet{mmB}{okgreen}\colorlet{mmC}{warnorange}
+\definecolor{mmD}{HTML}{5B4A9B}\colorlet{mmE}{badred}\definecolor{mmF}{HTML}{2E7D7D}
+
+% Bloques: como en la plantilla (redondeados y con sombra)
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamercolor{block title}{fg=white,bg=unsch}
+\setbeamercolor{block body}{fg=black,bg=unschpale}
+\setbeamercolor{block title example}{fg=okgreen,bg=okbg}
+\setbeamercolor{block body example}{fg=black,bg=white}
+\setbeamercolor{block title alerted}{fg=white,bg=badred}
+\setbeamercolor{block body alerted}{fg=black,bg=badbg}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{section in toc}[circle]
+\setbeamerfont{section in toc}{size=\small}
+
+
+\newcommand{\art}[1]{\textcolor{unsch}{\textbf{art.~#1}}}
+\newcommand{\ok}{\textcolor{okgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+\tikzset{
+  caja/.style={draw=unsch,fill=unschlight,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajav/.style={draw=okgreen,fill=okbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajar/.style={draw=badred,fill=badbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  cajan/.style={draw=warnorange,fill=warnbg,rounded corners=3pt,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  persona/.style={circle,draw=unsch,fill=unschmid,text=white,font=\scriptsize\sffamily\bfseries,minimum size=1.15cm,align=center,inner sep=1pt},
+  flecha/.style={-{Stealth[length=4pt]},unsch,line width=.8pt},
+  mbox/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,text width=4.35cm,inner sep=2.5pt,align=left,line width=.5pt,font=\scriptsize\sffamily},
+  mroot/.style={circle,draw=unsch,fill=unschmid,text=white,font=\footnotesize\sffamily\bfseries,align=center,text width=1.75cm,inner sep=1pt,line width=.8pt},
+  etq/.style={font=\tiny\sffamily,text=unschdark,align=center,fill=white,inner sep=1pt},
+}
+
+\title[Obligaciones con cláusula penal]{Obligaciones con cláusula penal}
+\subtitle{E04 $\cdot$ Arts. 1341-1350 del Código Civil peruano}
+\author[Joseph Jaime]{Jaime Joseph Mañuico Mendoza \quad COD 13222602}
+\institute[Derecho - UNSCH]{\scriptsize Universidad Nacional San Cristóbal de Huamanga\\Facultad de Derecho y Ciencias Políticas\\Escuela Profesional de Derecho\\[4pt]\normalsize Derecho de Obligaciones \textbar{} Preparación del examen sustitutorio}
+\date[2026]{2026}
+
+\begin{document}
+\begin{frame}[plain=false]\titlepage\end{frame}
+\begin{frame}{Contenido}\tableofcontents\end{frame}
+
+\section{Idea central}
+
+\begin{frame}{Obligaciones con cláusula penal: idea central}
+\begin{block}{Idea central en 30 segundos}Pacto \textbf{accesorio} que fija de antemano la prestación por incumplimiento. \textbf{Compensatoria} (1341): sustituye la indemnización; el daño ulterior solo si se pacta. \textbf{Moratoria} (1342): se suma al cumplimiento. \textbf{No hay que probar daños} (1343), pero sí hace falta incumplimiento \textbf{imputable}, salvo pacto. El juez puede \textbf{reducirla} si es manifiestamente excesiva o hubo cumplimiento parcial (1346). La nulidad de la pena no afecta la principal; la de la principal arrastra la pena (accesoriedad; el 1345 regula solo lo primero).\end{block}
+
+\end{frame}
+
+\section{Mapa mental}
+
+\begin{frame}{Mapa mental: Cláusula penal}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[font=\tiny\sffamily]
+\node[mbox=mmA,anchor=north east] (L0) at (-1.25,0) {\textbf{\footnotesize\textcolor{mmA!70!black}{Funciones}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Resarcitoria\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Compulsiva\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Probatoria};
+\node[mbox=mmB,anchor=north east] (L1) at ([yshift=-2.2mm]L0.south east) {\textbf{\footnotesize\textcolor{mmB!70!black}{Clases}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Compensatoria - 1341\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Moratoria o de seguridad - 1342};
+\node[mbox=mmC,anchor=north east] (L2) at ([yshift=-2.2mm]L1.south east) {\textbf{\footnotesize\textcolor{mmC!70!black}{Exigibilidad}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Sin probar daños - 1343\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Incumplimiento imputable salvo pacto\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Puede pactarse después - 1344};
+\node[mbox=mmD,anchor=north west] (R0) at (1.25,0) {\textbf{\footnotesize\textcolor{mmD!70!black}{Accesoriedad - 1345}}};
+\node[mbox=mmE,anchor=north west] (R1) at ([yshift=-2.2mm]R0.south west) {\textbf{\footnotesize\textcolor{mmE!70!black}{Reducción judicial - 1346}}};
+\node[mbox=mmF,anchor=north west] (R2) at ([yshift=-2.2mm]R1.south west) {\textbf{\footnotesize\textcolor{mmF!70!black}{Pluralidad de deudores}}\par\vspace{1pt}\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Divisible - 1347\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Indivisible - 1348\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Solidaria - 1349\par\hangindent=5pt\hangafter=1\textcolor{unsch}{\textbullet}\,Regreso contra el culpable - 1350};
+\path let \p1=(L0.north), \p2=(L2.south), \p3=(R2.south) in coordinate (mid) at (0,{(\y1+min(\y2,\y3))/2});
+\node[mroot] (root) at (mid) {Cláusula penal};
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L0.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L1.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=180,in=0] (L2.east);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R0.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R1.west);
+\draw[unsch,line width=.7pt,-{Circle[length=2.5pt]}] (root) to[out=0,in=180] (R2.west);
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\begin{frame}{Cláusula penal: ¿sustituye o se suma?}
+\centering
+\begin{adjustbox}{width=\textwidth,totalheight=.87\textheight,keepaspectratio}
+\begin{tikzpicture}[font=\scriptsize\sffamily]
+\node[persona,minimum size=1.5cm] (C) at (0,2.0) {Incumple\\el deudor};
+\node[cajar,text width=4.5cm,align=left,anchor=north] (a) at (-2.9,0.9) {\textbf{Compensatoria (1341)} --- inejecución total\\[2pt]El acreedor cobra \textbf{la pena en lugar de} la indemnización. Daño ulterior: solo si se pactó.\\[2pt]\emph{Ej.: no entregó la obra: cobra S/ 40,000 pactados.}};
+\node[cajan,text width=4.5cm,align=left,anchor=north] (b) at (2.9,0.9) {\textbf{Moratoria (1342)} --- retraso o pacto específico\\[2pt]El acreedor cobra \textbf{la pena más} el cumplimiento.\\[2pt]\emph{Ej.: 20 días $\times$ S/ 500 = S/ 10,000 + la obra.}};
+\draw[flecha] (C) -- (a.north); \draw[flecha] (C) -- (b.north);
+\node[cajav,text width=3.3cm,align=left,anchor=north] at (-3.75,-1.85) {\textbf{Sin probar daños (1343)}, pero el incumplimiento debe ser \textbf{imputable}, salvo pacto.};
+\node[caja,text width=3.3cm,align=left,anchor=north] at (0,-1.85) {\textbf{Reducción judicial (1346):} si es manifiestamente excesiva o hubo cumplimiento parcial o irregular. La pide el deudor.};
+\node[caja,fill=white,text width=3.3cm,align=left,anchor=north] at (3.75,-1.85) {\textbf{Accesoria:} se pacta con la obligación o después (1344); su nulidad no anula la obligación principal (1345).};
+\end{tikzpicture}
+\end{adjustbox}
+\end{frame}
+
+
+\section{Diagrama de flujo}
+
+\begin{frame}{Flujo: Esquema de decisión}
+\centering\begin{adjustbox}{width=\textwidth,totalheight=0.86\textheight,keepaspectratio}\begin{tikzpicture}[x=1in,y=1in,font=\scriptsize\sffamily,
+  fbox/.style={draw=unsch,rounded corners=2pt,fill=unschlight,align=center,inner sep=1pt,line width=0.5pt},
+  fdia/.style={draw=unsch,fill=unschmid,align=center,inner sep=1pt,line width=0.6pt,rounded corners=6pt},
+  fend/.style={draw=okgreen,rounded corners=2pt,fill=okbg,align=center,inner sep=1pt,line width=0.5pt},
+  elab/.style={font=\tiny\sffamily\itshape,text=unschdark,fill=white,inner sep=0.6pt,align=center,fill opacity=.9,text opacity=1}]
+\node[fbox,minimum width=2.100in,minimum height=0.215in,text width=2.030in] (A) at (1.139,3.667) {Hay cláusula penal y el deudor incumple};
+\node[fdia,minimum width=1.926in,minimum height=0.420in,text width=1.856in] (B) at (1.139,3.083) {\textbf{¿El incumplimiento es imputable?\\(salvo pacto)}};
+\node[fend,minimum width=1.393in,minimum height=0.215in,text width=1.323in] (X) at (0.708,2.368) {No se debe la pena (1343)};
+\node[fdia,minimum width=1.269in,minimum height=0.295in,text width=1.199in] (C) at (2.167,2.368) {\textbf{¿Qué clase de pena?}};
+\node[fbox,minimum width=1.999in,minimum height=0.340in,text width=1.929in] (D) at (1.250,1.576) {Pena EN LUGAR de la indemnización;\\daño ulterior solo si se pactó (1341)};
+\node[fbox,minimum width=1.443in,minimum height=0.215in,text width=1.373in] (E) at (3.097,1.576) {Pena + cumplimiento (1342)};
+\node[fdia,minimum width=1.724in,minimum height=0.420in,text width=1.654in] (F) at (2.167,0.931) {\textbf{¿Es manifiestamente excesiva\\o hubo cumplimiento parcial?}};
+\node[fend,minimum width=1.443in,minimum height=0.340in,text width=1.373in] (G) at (2.167,0.188) {El juez puede reducirla\\a pedido del deudor (1346)};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.139,3.540) .. controls (1.139,3.512) and (1.139,3.480) .. (1.139,3.447);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.007,2.859) .. controls (0.959,2.783) and (0.904,2.695) .. (0.855,2.616);
+\node[elab] at (1.014,2.694) {No};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.453,2.859) .. controls (1.570,2.781) and (1.704,2.691) .. (1.824,2.611);
+\node[elab] at (1.812,2.694) {Sí};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.990,2.207) .. controls (1.872,2.108) and (1.713,1.976) .. (1.572,1.859);
+\node[elab] at (2.222,1.986) {Compensatoria};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.461,2.207) .. controls (2.518,2.174) and (2.575,2.137) .. (2.625,2.097) .. controls (2.730,2.015) and (2.833,1.908) .. (2.916,1.814);
+\node[elab] at (3.222,1.986) {Moratoria o de\\ seguridad};
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (1.510,1.387) .. controls (1.581,1.339) and (1.660,1.286) .. (1.737,1.234);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.926,1.449) .. controls (2.835,1.388) and (2.717,1.310) .. (2.601,1.233);
+\draw[-{Stealth[length=3pt]},unsch,line width=0.5pt] (2.167,0.706) .. controls (2.167,0.648) and (2.167,0.583) .. (2.167,0.520);
+\node[elab] at (2.215,0.542) {Sí};
+\end{tikzpicture}\end{adjustbox}
+\end{frame}
+
+\section{Cuadros}
+
+\begin{frame}{Cuadro}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.202\linewidth}>{\raggedright\arraybackslash}p{0.285\linewidth}>{\raggedright\arraybackslash}p{0.324\linewidth}>{\raggedright\arraybackslash}p{0.111\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Clase}} & \textcolor{unsch}{\textbf{Supuesto}} & \textcolor{unsch}{\textbf{Qué exige el acreedor}} & \textcolor{unsch}{\textbf{Art.}} \\
+\midrule
+\rowcolor{unschpale}\textbf{Compensatoria} & Inejecución total & Solo la pena (y daño ulterior si se pactó) & 1341 \\
+\textbf{Moratoria o de seguridad} & Retraso o incumplimiento de un pacto & Pena + cumplimiento & 1342 \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\section{Casos prácticos}
+
+\begin{frame}[t]{Casos prácticos}
+\begin{block}{Obra con S/ 500 diarios de penalidad}Obra de S/ 200,000 entregada con 20 días de retraso: obra + S/ 10,000 sin probar daños (1342-1343). Si fueran S/ 5,000 diarios: el contratista pide reducción (1346). Si el retraso fue por evento imprevisible e irresistible: no se debe la pena (1343).\end{block}
+\vspace{1mm}
+\end{frame}
+
+\section{Autoevaluación}
+
+\begin{frame}{Autoevaluación: responde antes de pasar}
+\begin{block}{Preguntas de control}\begin{enumerate}\setlength{\itemsep}{1pt}\small\item ¿Qué diferencia hay entre la cláusula penal compensatoria y la moratoria?\item ¿Debe el acreedor probar los daños para cobrar la pena?\item ¿Puede el juez reducir la cláusula penal?\item ¿Qué pasa con la obligación principal si la cláusula penal es nula?\end{enumerate}\end{block}
+\end{frame}
+
+\begin{frame}{Autoevaluación: respuestas}
+\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.473\linewidth}>{\raggedright\arraybackslash}p{0.473\linewidth}}
+\toprule
+\textcolor{unsch}{\textbf{Pregunta}} & \textcolor{unsch}{\textbf{Respuesta}} \\
+\midrule
+\rowcolor{unschpale}\textbf{¿Qué diferencia hay entre la cláusula penal compensatoria y la moratoria?} & La compensatoria sustituye la indemnización por inejecución (1341); la moratoria se exige junto con el cumplimiento (1342). \\
+\textbf{¿Debe el acreedor probar los daños para cobrar la pena?} & No (1343), aunque se requiere incumplimiento imputable, salvo pacto. \\
+\rowcolor{unschpale}\textbf{¿Puede el juez reducir la cláusula penal?} & Sí, a pedido del deudor, si es manifiestamente excesiva o si la obligación se cumplió parcial o irregularmente (1346). \\
+\textbf{¿Qué pasa con la obligación principal si la cláusula penal es nula?} & Nada: la nulidad de la pena no afecta la principal; la nulidad de la principal sí arrastra la pena (principio de accesoriedad; el 1345 solo regula lo primero). \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Fuentes}
+\begin{itemize}\small
+\item \textbf{Código Civil peruano (1984)}, Libro VI, Las Obligaciones, arts. 1341-1350.
+\item Material del curso: resúmenes S01 y S02, síntesis para el examen final (Derecho de Obligaciones, UNSCH 2026).
+\item Bóveda de estudio \emph{Obligaciones 2026}: notas por tema, cuadros comparativos y correcciones normativas.
+\end{itemize}
+\vspace{2mm}
+\begin{alertblock}{Antes del examen}
+Verifica cada artículo en tu Código: las diapositivas resumen, no reemplazan el texto legal.
+\end{alertblock}
+\end{frame}
+\end{document}
