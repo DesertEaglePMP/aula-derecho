@@ -5,6 +5,9 @@ const slug = process.argv[2] || 'obligaciones';
 const root = path.join(__dirname, '..');
 const css = fs.readFileSync(path.join(root, 'app/estilos.css'), 'utf8');
 const curso = fs.readFileSync(path.join(root, 'cursos', slug, 'curso.js'), 'utf8');
+const matFile = path.join(__dirname, 'artifact-mat.json');
+const mat = fs.existsSync(matFile) ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(matFile, 'utf8'))).map(([k, v]) => [k, '/_blob/' + v])) : {};
+const matJs = `window.CURSO.META.matBase=null;window.CURSO.META.mat=${JSON.stringify(mat).replace(/</g, '\\u003c')};`;
 const motor = fs.readFileSync(path.join(root, 'app/motor.js'), 'utf8');
 global.window = {}; eval(curso); const META = window.CURSO.META;
 const html = `<!DOCTYPE html>
@@ -21,6 +24,7 @@ const html = `<!DOCTYPE html>
 <body>
 <div id="app"><div class="wrap" style="padding:30px 16px"><h1>${META.titulo}</h1><p>Cargando temas…</p></div></div>
 <script>${curso}</script>
+<script>${matJs}</script>
 <script>${motor}</script>
 </body>
 </html>
