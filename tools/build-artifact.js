@@ -15,7 +15,7 @@ const html = `<!DOCTYPE html>
 <title>Obligaciones: estudio visual</title>
 <meta name="claude:search" content="App de estudio de Derecho de Obligaciones del Código Civil peruano, pensada para el celular. Por cada tema muestra un mapa mental, un cuadro comparativo, un ejemplo práctico y un diagrama de flujo interactivo que lleva al artículo aplicable, además de fichas de recuerdo activo, test y casos con corrección inmediata. Guarda el progreso, junta los fallos, ofrece un simulacro mixto, una galería de todos los esquemas y un plan por días. Parecido a una app de flashcards o a un curso MOOC.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Spectral:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Raleway:wght@500;600;700&display=swap" rel="stylesheet">
 <style>${css}</style>
 </head>
 <body>

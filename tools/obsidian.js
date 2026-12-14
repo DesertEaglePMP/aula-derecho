@@ -16,36 +16,15 @@ const pad = n => String(n).padStart(2, '0');
 const noteName = (m, i) => `${pad(i + 1)} ${m.t.replace(/:/g, ' -')}`;
 const names = Object.fromEntries(M.map((m, i) => [m.id, noteName(m, i)]));
 const L = s => `[[${s}]]`;
-// Mermaid: textos seguros
-const mmText = s => s.replace(/^(\d+)\.\s/, '$1 - ').replace(/\s*\(([^)]*)\)/g, ' · $1').replace(/[()\[\]{}"]/g, '').replace(/\s+/g, ' ').trim();
-const fq = s => s.replace(/"/g, '#quot;');
-const wrap = (s, n = 38) => { const w = s.split(' '); const out = []; let line = ''; for (const x of w) { if ((line + ' ' + x).trim().length > n) { out.push(line.trim()); line = x; } else line += ' ' + x; } if (line.trim()) out.push(line.trim()); return out.join('<br>'); };
-
-function mindmap(m) {
-  let s = '```mermaid\nmindmap\n  root((' + mmText(m.t) + '))\n';
-  m.map.forEach(([br, items]) => {
-    s += '    ' + mmText(br) + '\n';
-    items.forEach(it => { s += '      ' + mmText(it) + '\n'; });
-  });
-  return s + '```';
-}
-function flowchart(m) {
-  const f = m.fl; let s = '```mermaid\nflowchart TD\n';
-  for (const [id, n] of Object.entries(f.n)) {
-    if (n.r) s += `  ${id}(["${fq(wrap(n.r))}<br><b>Art. ${fq(n.a)}</b>"])\n`;
-    else s += `  ${id}{"${fq(wrap(n.q, 30))}"}\n`;
-  }
-  for (const [id, n] of Object.entries(f.n)) if (n.o) n.o.forEach(o => { s += `  ${id} -->|"${fq(wrap(o[0], 26))}"| ${o[1]}\n`; });
-  const res = Object.keys(f.n).filter(k => f.n[k].r);
-  s += `  classDef res fill:#e3f3f4,stroke:#0d7680,color:#14110f\n  class ${res.join(',')} res\n`;
-  return s + '```';
-}
+const { mmText, fq, wrap, mindmap, flowchart } = require('./mermaid-lib');
 function outline(m) { return m.map.map(([br, items]) => `- **${br}**\n` + items.map(i => `  - ${i}`).join('\n')).join('\n'); }
 function mdTable(tb) { if (!tb) return ''; const r = a => '| ' + a.map(c => String(c).replace(/\|/g, '/')).join(' | ') + ' |'; return [r(tb.h), r(tb.h.map(() => '---')), ...tb.r.map(r)].join('\n'); }
 const letter = i => String.fromCharCode(97 + i);
-function quiz(items, isCase) {
+function perm(n, seed) { const a = [...Array(n).keys()]; let x = seed * 9301 + 49297; for (let i = n - 1; i > 0; i--) { x = (x * 9301 + 49297) % 233280; const j = Math.floor(x / 233280 * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function quiz(items, isCase, seed = 0) {
   return items.map((q, k) => {
-    const [st, qq, o, a, e] = isCase ? q : [null, q[0], q[1], q[2], q[3]];
+    let [st, qq, o, a, e] = isCase ? q : [null, q[0], q[1], q[2], q[3]];
+    if (!isCase) { const pm = perm(o.length, seed * 100 + k); o = pm.map(j => q[1][j]); a = pm.indexOf(q[2]); }
     let s = `> [!question] ${isCase ? 'Caso' : 'Pregunta'} ${k + 1}\n`;
     if (st) s += `> ${st}\n>\n`;
     s += `> **${qq}**\n` + o.map((x, j) => `> ${letter(j)}) ${x}`).join('\n') + '\n>\n';
@@ -89,8 +68,8 @@ ${flowchart(m)}
 
 ${m.fc.map(c => `${c[0]}::${c[1]}`).join('\n\n')}
 
-## Test
-${quiz(m.qz, false)}
+## Cuestionario (${m.qz.length} preguntas)
+${quiz(m.qz, false, i)}
 ${m.cs && m.cs.length ? '\n## Casos prácticos\n' + quiz(m.cs, true) : ''}
 `;
   fs.writeFileSync(path.join(temasDir, names[m.id] + '.md'), md);

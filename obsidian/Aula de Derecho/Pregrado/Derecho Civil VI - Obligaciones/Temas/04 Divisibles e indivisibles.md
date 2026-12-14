@@ -112,46 +112,226 @@ Incumplimiento de una indivisible (1180)::Se resuelve en indemnizar; cada deudor
 
 Diferencia de fondo indivisible/solidaria::La indivisibilidad es objetiva (depende de la prestación); la solidaridad es subjetiva (depende del vínculo).
 
-## Test
+## Cuestionario (20 preguntas)
 > [!question] Pregunta 1
-> **Una deuda de dinero...**
-> a) Es siempre divisible
-> b) Es divisible por naturaleza pero puede pactarse indivisible
-> c) Es siempre indivisible
-> d) Es solidaria por defecto
+> **La divisibilidad de las obligaciones (arts. 1172 y ss.) supone:**
+> a) Una prestación de dinero
+> b) Un solo acreedor y un solo deudor
+> c) Una prestación de hacer
+> d) Pluralidad de acreedores o de deudores
+> e) Pluralidad de prestaciones
 >
 > > [!success]- Ver respuesta
-> > **b)** Es divisible por naturaleza pero puede pactarse indivisible. El 1175 admite la indivisibilidad por el modo en que se consideró la prestación.
+> > **d)** Pluralidad de acreedores o de deudores. Con un solo deudor rige la integridad (1220, 1221).
 
 > [!question] Pregunta 2
-> **Dos herederos de un deudor de una prestación indivisible. ¿Cuánto puede exigirse a cada uno?**
-> a) Su cuota hereditaria
-> b) El todo (1177)
-> c) Nada hasta la partición
-> d) La mitad
+> **Si hay varios deudores de una prestación divisible y la obligación no es solidaria:**
+> a) Cada deudor debe el todo, con beneficio de excusión
+> b) El acreedor elige a quién cobrar el todo
+> c) Solo el primer obligado debe pagar
+> d) Cada deudor solo debe pagar su parte
+> e) Cada deudor debe el todo
 >
 > > [!success]- Ver respuesta
-> > **b)** El todo (1177). La indivisibilidad opera respecto de los herederos.
+> > **d)** Cada deudor solo debe pagar su parte. Art. 1172.
 
 > [!question] Pregunta 3
-> **En la indivisible con varios acreedores, el deudor que paga a uno solo sin garantía...**
-> a) Queda liberado
-> b) No queda liberado frente a los demás
-> c) Se subroga
-> d) Comete pago indebido
+> **Según el art. 1173, el crédito o la deuda se presumen divididos:**
+> a) En partes iguales, pero con responsabilidad solidaria
+> b) En proporción al patrimonio de cada deudor
+> c) En proporción al beneficio de cada uno
+> d) Según lo que decida el acreedor
+> e) En tantas partes iguales como acreedores o deudores, como créditos o deudas distintos e independientes
 >
 > > [!success]- Ver respuesta
-> > **b)** No queda liberado frente a los demás. Debe pagar a todos o a uno que garantice el reembolso (1176).
+> > **e)** En tantas partes iguales como acreedores o deudores, como créditos o deudas distintos e independientes. Presunción iuris tantum.
 
 > [!question] Pregunta 4
-> **Si un codeudor de prestación indivisible incumple con culpa, el codeudor que estaba dispuesto a cumplir paga:**
-> a) El íntegro de la indemnización
-> b) Solo su porción del valor de la prestación
-> c) Nada
-> d) Los daños, no el valor
+> **¿Quién NO puede oponer el beneficio de división (art. 1174)?**
+> a) El heredero del deudor encargado de cumplir la obligación
+> b) Cualquier codeudor mancomunado
+> c) El codeudor que pagó su parte
+> d) El codeudor que no posee la cosa debida
+> e) El codeudor insolvente
 >
 > > [!success]- Ver respuesta
-> > **b)** Solo su porción del valor de la prestación. Art. 1180.
+> > **a)** El heredero del deudor encargado de cumplir la obligación. También el poseedor de la cosa debida y quien adquiere el bien que garantiza la obligación.
+
+> [!question] Pregunta 5
+> **Fuentes de la indivisibilidad según el art. 1175:**
+> a) El pacto expreso de solidaridad
+> b) La naturaleza de la prestación, exclusivamente
+> c) La ley, la naturaleza de la prestación o el modo en que fue considerada al constituirse
+> d) La ley, la sentencia o el contrato
+> e) La voluntad del acreedor
+>
+> > [!success]- Ver respuesta
+> > **c)** La ley, la naturaleza de la prestación o el modo en que fue considerada al constituirse. Tres fuentes: ley, naturaleza y pacto.
+
+> [!question] Pregunta 6
+> **Una deuda de dinero entre varios deudores:**
+> a) Es siempre indivisible
+> b) Es siempre divisible, sin excepción
+> c) Es indivisible si supera cierta cuantía
+> d) Es divisible por naturaleza, pero puede pactarse indivisible
+> e) Es solidaria por ley
+>
+> > [!success]- Ver respuesta
+> > **d)** Es divisible por naturaleza, pero puede pactarse indivisible. Art. 1175: el modo de considerarla.
+
+> [!question] Pregunta 7
+> **En la obligación indivisible con varios acreedores, el deudor se libera (art. 1176):**
+> a) Consignando siempre judicialmente
+> b) Pagando a todos conjuntamente, o a uno que garantice a los demás el reembolso de su parte
+> c) Pagando a cualquiera de ellos, aunque no dé garantía
+> d) Pagando al acreedor de mayor cuota
+> e) Pagando a quien lo demandó primero
+>
+> > [!success]- Ver respuesta
+> > **b)** Pagando a todos conjuntamente, o a uno que garantice a los demás el reembolso de su parte. A diferencia del 1185 (solidaridad).
+
+> [!question] Pregunta 8
+> **¿La indivisibilidad se transmite a los herederos del deudor?**
+> a) Solo respecto de los herederos del acreedor
+> b) Sí (art. 1177)
+> c) Solo si lo pactaron
+> d) Solo si es indivisible por ley
+> e) No, se divide entre ellos
+>
+> > [!success]- Ver respuesta
+> > **b)** Sí (art. 1177). La solidaridad, en cambio, no se hereda (1187).
+
+> [!question] Pregunta 9
+> **La consolidación entre el acreedor y uno de los deudores de una obligación indivisible (art. 1178):**
+> a) Extingue la obligación para todos
+> b) Libera a los demás sin necesidad de reembolso
+> c) Convierte la obligación en divisible
+> d) Extingue la obligación solo en la parte de los demás
+> e) No extingue la obligación respecto de los demás; el acreedor exige la prestación reembolsando o garantizando la parte que le correspondía como codeudor
+>
+> > [!success]- Ver respuesta
+> > **e)** No extingue la obligación respecto de los demás; el acreedor exige la prestación reembolsando o garantizando la parte que le correspondía como codeudor. Evita que el acreedor cobre dos veces.
+
+> [!question] Pregunta 10
+> **Un deudor nova con uno de los acreedores de una prestación indivisible (art. 1179). Los demás acreedores:**
+> a) Quedan obligados a la nueva prestación
+> b) Solo pueden cobrar su parte en dinero
+> c) Pueden exigir la prestación sin reembolso alguno
+> d) Pierden su crédito
+> e) Pueden exigir la prestación reembolsando o garantizando la parte del acreedor que novó
+>
+> > [!success]- Ver respuesta
+> > **e)** Pueden exigir la prestación reembolsando o garantizando la parte del acreedor que novó. Igual en compensación, condonación, consolidación y transacción.
+
+> [!question] Pregunta 11
+> **Incumplida culposamente una obligación indivisible, el codeudor que estaba dispuesto a cumplir:**
+> a) No responde de nada
+> b) Responde solidariamente por el valor
+> c) Responde por el íntegro de la indemnización
+> d) Solo contribuye con la porción del valor de la prestación que le corresponde
+> e) Responde por la mitad de la indemnización
+>
+> > [!success]- Ver respuesta
+> > **d)** Solo contribuye con la porción del valor de la prestación que le corresponde. Art. 1180.
+
+> [!question] Pregunta 12
+> **Incumplida culposamente una obligación indivisible, el codeudor culpable:**
+> a) Responde solo por el valor de la prestación, sin daños
+> b) Responde por el íntegro de la indemnización
+> c) Responde solo por su porción
+> d) Responde de forma mancomunada
+> e) No responde si otro también fue culpable
+>
+> > [!success]- Ver respuesta
+> > **b)** Responde por el íntegro de la indemnización. Art. 1180.
+
+> [!question] Pregunta 13
+> **El art. 1181 extiende a las obligaciones indivisibles:**
+> a) Todas las normas de la solidaridad sin excepción
+> b) Varias normas de la solidaridad (1184, 1188, 1192 a 1194, 1196 a 1199, 1203 y 1204)
+> c) Ninguna norma de la solidaridad
+> d) Las normas de las alternativas
+> e) Solo las normas de la mancomunidad
+>
+> > [!success]- Ver respuesta
+> > **b)** Varias normas de la solidaridad (1184, 1188, 1192 a 1194, 1196 a 1199, 1203 y 1204). Si la indivisible es además solidaria, rigen la solidaridad y el 1177.
+
+> [!question] Pregunta 14
+> **La diferencia de fundamento entre indivisibilidad y solidaridad es:**
+> a) Ambas dependen del pacto
+> b) La indivisibilidad solo nace de la ley
+> c) La indivisibilidad depende de la prestación (objetiva); la solidaridad, del vínculo (subjetiva)
+> d) Ambas dependen de la prestación
+> e) La solidaridad depende de la prestación; la indivisibilidad, del vínculo
+>
+> > [!success]- Ver respuesta
+> > **c)** La indivisibilidad depende de la prestación (objetiva); la solidaridad, del vínculo (subjetiva). Solo son figuras afines.
+
+> [!question] Pregunta 15
+> **Las obligaciones mancomunadas se rigen (art. 1182) por:**
+> a) Las reglas de la solidaridad
+> b) Las reglas de las alternativas
+> c) Ninguna regla especial
+> d) Las reglas de las indivisibles
+> e) Las reglas de las obligaciones divisibles
+>
+> > [!success]- Ver respuesta
+> > **e)** Las reglas de las obligaciones divisibles. Remite a los arts. 1172 a 1174.
+
+> [!question] Pregunta 16
+> **Un solo deudor debe a un solo acreedor una prestación divisible. ¿Puede pagar por partes?**
+> a) Sí, si el monto es dinerario
+> b) Sí, si avisa con 5 días
+> c) Sí, porque la prestación es divisible
+> d) Solo si consigna
+> e) No: sin pluralidad de sujetos rige la integridad del pago
+>
+> > [!success]- Ver respuesta
+> > **e)** No: sin pluralidad de sujetos rige la integridad del pago. Arts. 1220 y 1221.
+
+> [!question] Pregunta 17
+> **A, B y C deben a D un caballo de carrera, sin solidaridad. D demanda solo a B. B debe:**
+> a) Entregar el caballo íntegro
+> b) Entregar un tercio del valor del caballo
+> c) Nada, hasta que D demande a todos
+> d) Su parte, con beneficio de división
+> e) El valor íntegro en dinero
+>
+> > [!success]- Ver respuesta
+> > **a)** Entregar el caballo íntegro. Prestación indivisible por naturaleza (1175, 1176).
+
+> [!question] Pregunta 18
+> **En la relación interna, el codeudor de una indivisible que pagó todo:**
+> a) Repite contra los demás por su parte
+> b) Repite el todo contra cualquiera
+> c) Se convierte en acreedor solidario
+> d) No tiene derecho de repetición
+> e) Repite solo contra el más solvente
+>
+> > [!success]- Ver respuesta
+> > **a)** Repite contra los demás por su parte. Por remisión al 1203.
+
+> [!question] Pregunta 19
+> **¿Cuál es MÁS gravosa para los codeudores ante el incumplimiento culposo de uno?**
+> a) Son iguales
+> b) La indivisibilidad, porque todos deben el íntegro de la indemnización
+> c) La solidaridad, porque todos deben el valor solidariamente (1195)
+> d) Depende del valor de la prestación
+> e) La mancomunidad, porque cada uno responde por lo suyo
+>
+> > [!success]- Ver respuesta
+> > **c)** La solidaridad, porque todos deben el valor solidariamente (1195). En la indivisible los no culpables solo aportan su porción (1180).
+
+> [!question] Pregunta 20
+> **La sentencia o la mora frente a uno de los codeudores de una indivisible:**
+> a) Afecta solo al acreedor
+> b) Convierte la obligación en solidaria
+> c) Tiene efecto personal, como en la solidaridad (1181 con 1193 y 1194)
+> d) Extingue la indivisibilidad
+> e) Afecta siempre a todos
+>
+> > [!success]- Ver respuesta
+> > **c)** Tiene efecto personal, como en la solidaridad (1181 con 1193 y 1194). Remisión del 1181.
 
 
 ## Casos prácticos

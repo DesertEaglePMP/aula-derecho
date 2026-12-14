@@ -110,46 +110,226 @@ Accesoriedad (1345)::La nulidad de la cláusula penal no origina la de la obliga
 
 Cláusula penal frente a arras::La pena se paga ante el incumplimiento; las arras se entregan al celebrar el contrato (1477-1483).
 
-## Test
+## Cuestionario (20 preguntas)
 > [!question] Pregunta 1
-> **Contrato de obra con penalidad de S/ 500 por día de retraso. La obra llega 20 días tarde. El comitente exige:**
-> a) Solo la obra
-> b) La obra y S/ 10,000 sin probar daños
-> c) Solo S/ 10,000
-> d) La resolución
+> **La cláusula penal compensatoria (art. 1341) tiene el efecto de:**
+> a) Exonerar al deudor del cumplimiento
+> b) Exigir el cumplimiento más la penalidad
+> c) Sustituir el cumplimiento y además la indemnización
+> d) Sumarse siempre a la indemnización probada
+> e) Limitar el resarcimiento a la penalidad y a la devolución de la contraprestación, salvo pacto de daño ulterior
 >
 > > [!success]- Ver respuesta
-> > **b)** La obra y S/ 10,000 sin probar daños. Pena moratoria: pena más cumplimiento (1342, 1343).
+> > **e)** Limitar el resarcimiento a la penalidad y a la devolución de la contraprestación, salvo pacto de daño ulterior. Sustituye la indemnización.
 
 > [!question] Pregunta 2
-> **La penalidad se pactó en S/ 5,000 diarios para una obra de S/ 200,000. El contratista puede:**
-> a) Nada
-> b) Pedir reducción por excesiva (1346)
-> c) Anular el contrato
-> d) Pagar en especie
+> **Si se pactó la indemnización del daño ulterior (art. 1341):**
+> a) La penalidad se reduce a la mitad
+> b) El deudor paga la penalidad más todos los daños sin descontarla
+> c) El deudor solo paga los daños probados
+> d) No se aplica la penalidad
+> e) El deudor paga la penalidad íntegra, y esta se computa como parte de los daños si estos fueran mayores
 >
 > > [!success]- Ver respuesta
-> > **b)** Pedir reducción por excesiva (1346). El juez puede reducirla equitativamente a pedido del deudor si es manifiestamente excesiva.
+> > **e)** El deudor paga la penalidad íntegra, y esta se computa como parte de los daños si estos fueran mayores. El exceso se prueba.
 
 > [!question] Pregunta 3
-> **Si el retraso se debió a un evento extraordinario, imprevisible e irresistible, sin pacto especial:**
-> a) Se debe la pena
-> b) No se debe la pena (1343)
-> c) Se debe la mitad
-> d) Se debe más daños
+> **La cláusula penal moratoria o en seguridad de un pacto (art. 1342) permite exigir:**
+> a) Solo el cumplimiento
+> b) Solo la penalidad
+> c) La penalidad además del cumplimiento
+> d) La penalidad o el cumplimiento, a elección del deudor
+> e) La penalidad y la resolución
 >
 > > [!success]- Ver respuesta
-> > **b)** No se debe la pena (1343). La pena solo se exige si el incumplimiento es imputable, salvo pacto en contrario.
+> > **c)** La penalidad además del cumplimiento. Pena más cumplimiento.
 
 > [!question] Pregunta 4
-> **La cláusula penal es nula. La obligación principal:**
-> a) También es nula
-> b) Subsiste (1345)
-> c) Se vuelve natural
-> d) Se resuelve
+> **Para exigir la pena (art. 1343):**
+> a) No es necesario probar los daños; solo puede exigirse si el incumplimiento es imputable, salvo pacto
+> b) Hay que probar el dolo
+> c) Hay que probar los daños
+> d) Hay que probar la culpa inexcusable
+> e) No importa si el incumplimiento es imputable
 >
 > > [!success]- Ver respuesta
-> > **b)** Subsiste (1345). Lo accesorio sigue a lo principal, no al revés: la nulidad de la pena no afecta la obligación.
+> > **a)** No es necesario probar los daños; solo puede exigirse si el incumplimiento es imputable, salvo pacto. Función probatoria.
+
+> [!question] Pregunta 5
+> **La cláusula penal puede estipularse (art. 1344):**
+> a) Conjuntamente con la obligación o por acto posterior
+> b) Solo por escritura pública
+> c) Solo al celebrar el contrato
+> d) Solo en contratos de obra
+> e) Solo después del incumplimiento
+>
+> > [!success]- Ver respuesta
+> > **a)** Conjuntamente con la obligación o por acto posterior. Flexibilidad temporal.
+
+> [!question] Pregunta 6
+> **La nulidad de la cláusula penal (art. 1345):**
+> a) No origina la de la obligación principal
+> b) Reduce la obligación principal
+> c) Convierte la obligación en natural
+> d) Obliga a pactar otra
+> e) Origina la nulidad de la obligación principal
+>
+> > [!success]- Ver respuesta
+> > **a)** No origina la de la obligación principal. Accesoriedad.
+
+> [!question] Pregunta 7
+> **El juez puede reducir equitativamente la pena (art. 1346):**
+> a) De oficio, siempre que lo considere
+> b) A solicitud del acreedor
+> c) Solo si el deudor actuó sin culpa
+> d) Solo en contratos de consumo
+> e) A solicitud del deudor, cuando sea manifiestamente excesiva o la obligación se cumplió en parte o irregularmente
+>
+> > [!success]- Ver respuesta
+> > **e)** A solicitud del deudor, cuando sea manifiestamente excesiva o la obligación se cumplió en parte o irregularmente. No hay aumento simétrico.
+
+> [!question] Pregunta 8
+> **Si la cláusula penal es divisible (art. 1347), cada deudor o heredero:**
+> a) Debe la pena íntegra
+> b) Debe la pena íntegra si la obligación es indivisible
+> c) Debe la pena solidariamente
+> d) No debe nada si no fue culpable
+> e) Queda obligado a satisfacerla en proporción a su parte, aunque la obligación sea indivisible
+>
+> > [!success]- Ver respuesta
+> > **e)** Queda obligado a satisfacerla en proporción a su parte, aunque la obligación sea indivisible. Importa la naturaleza de la pena.
+
+> [!question] Pregunta 9
+> **Si la cláusula penal es indivisible (art. 1348):**
+> a) Solo el culpable la paga
+> b) Cada deudor y cada heredero queda obligado a satisfacerla íntegramente
+> c) Cada deudor la paga en proporción
+> d) Se divide entre los herederos
+> e) Se extingue con la muerte del deudor
+>
+> > [!success]- Ver respuesta
+> > **b)** Cada deudor y cada heredero queda obligado a satisfacerla íntegramente. Los no culpables repiten contra el culpable (1350).
+
+> [!question] Pregunta 10
+> **Si la cláusula penal es solidaria pero divisible (art. 1349):**
+> a) Cada deudor la paga en proporción a su parte
+> b) Cada deudor queda obligado a satisfacerla íntegramente; muerto uno, sus herederos solo en proporción a su participación
+> c) No es exigible
+> d) Solo la paga el culpable
+> e) Los herederos la pagan íntegra
+>
+> > [!success]- Ver respuesta
+> > **b)** Cada deudor queda obligado a satisfacerla íntegramente; muerto uno, sus herederos solo en proporción a su participación. Combina solidaridad y divisibilidad.
+
+> [!question] Pregunta 11
+> **Los deudores no culpables del incumplimiento que pagaron la pena (art. 1350):**
+> a) Reclaman en partes iguales a todos
+> b) Pueden reclamar contra quien dio lugar a su aplicación
+> c) Pierden su derecho
+> d) No pueden reclamar a nadie
+> e) Reclaman al acreedor
+>
+> > [!success]- Ver respuesta
+> > **b)** Pueden reclamar contra quien dio lugar a su aplicación. Acción de regreso.
+
+> [!question] Pregunta 12
+> **La cláusula penal cumple funciones:**
+> a) Novatoria y extintiva
+> b) Solo sancionatoria pública
+> c) Solo compulsiva
+> d) Resarcitoria, compulsiva y probatoria
+> e) Solo resarcitoria
+>
+> > [!success]- Ver respuesta
+> > **d)** Resarcitoria, compulsiva y probatoria. Liquida daños, presiona y exime de prueba.
+
+> [!question] Pregunta 13
+> **Contrato con penalidad compensatoria de S/ 50,000 sin daño ulterior; el acreedor prueba daños por S/ 120,000. Cobra:**
+> a) S/ 170,000
+> b) Nada sin probar dolo
+> c) S/ 120,000
+> d) S/ 70,000
+> e) S/ 50,000 y la devolución de la contraprestación
+>
+> > [!success]- Ver respuesta
+> > **e)** S/ 50,000 y la devolución de la contraprestación. Art. 1341.
+
+> [!question] Pregunta 14
+> **Penalidad de S/ 500 por día de retraso en una obra; entrega con 20 días de atraso. El comitente exige:**
+> a) La resolución y S/ 10,000
+> b) S/ 10,000 solo si prueba daños
+> c) Solo S/ 10,000
+> d) Solo la obra
+> e) La obra y S/ 10,000, sin probar daños
+>
+> > [!success]- Ver respuesta
+> > **e)** La obra y S/ 10,000, sin probar daños. Pena moratoria.
+
+> [!question] Pregunta 15
+> **Si el retraso se debió a un evento extraordinario, imprevisible e irresistible y no hay pacto especial:**
+> a) Se debe la pena íntegra
+> b) No se debe la pena (art. 1343)
+> c) Se debe la pena más intereses
+> d) Se debe la mitad de la pena
+> e) Se debe la pena si es moratoria
+>
+> > [!success]- Ver respuesta
+> > **b)** No se debe la pena (art. 1343). Exige imputabilidad.
+
+> [!question] Pregunta 16
+> **Diferencia entre cláusula penal y arras:**
+> a) Las arras son siempre moratorias
+> b) Las arras se pagan solo ante incumplimiento
+> c) La pena se debe ante el incumplimiento; las arras se entregan al celebrar el contrato (arts. 1477-1483)
+> d) Son lo mismo
+> e) La pena se entrega al celebrar el contrato
+>
+> > [!success]- Ver respuesta
+> > **c)** La pena se debe ante el incumplimiento; las arras se entregan al celebrar el contrato (arts. 1477-1483). No confundirlas.
+
+> [!question] Pregunta 17
+> **¿Puede el acreedor pedir que se aumente una pena insuficiente?**
+> a) Sí, si es moratoria
+> b) Sí, siempre
+> c) Sí, por equidad (1346)
+> d) No, salvo que se haya pactado el daño ulterior
+> e) Sí, si prueba dolo
+>
+> > [!success]- Ver respuesta
+> > **d)** No, salvo que se haya pactado el daño ulterior. No hay remedio simétrico a la reducción.
+
+> [!question] Pregunta 18
+> **La nulidad de la obligación principal:**
+> a) Arrastra la nulidad de la cláusula penal
+> b) Convierte la pena en obligación principal
+> c) Obliga al juez a fijar otra pena
+> d) Reduce la pena a la mitad
+> e) No afecta a la cláusula penal
+>
+> > [!success]- Ver respuesta
+> > **a)** Arrastra la nulidad de la cláusula penal. Lo accesorio sigue a lo principal.
+
+> [!question] Pregunta 19
+> **Una pena pactada de S/ 5,000 diarios para una obra de S/ 200,000 puede:**
+> a) Reducirse por el juez a pedido del deudor, por manifiestamente excesiva
+> b) Aumentarse por el acreedor
+> c) Convertirse en arras
+> d) Anularse por usura
+> e) Reducirse de oficio por el juez
+>
+> > [!success]- Ver respuesta
+> > **a)** Reducirse por el juez a pedido del deudor, por manifiestamente excesiva. Art. 1346.
+
+> [!question] Pregunta 20
+> **La cláusula penal que se pacta «aunque no haya culpa del deudor»:**
+> a) Solo vale si es divisible
+> b) Es nula por el 1328
+> c) Solo vale si es moratoria
+> d) Es nula por el 1346
+> e) Es válida: el 1343 permite pactar que la pena se deba sin imputabilidad
+>
+> > [!success]- Ver respuesta
+> > **e)** Es válida: el 1343 permite pactar que la pena se deba sin imputabilidad. «Salvo pacto en contrario».
 
 
 ## Casos prácticos

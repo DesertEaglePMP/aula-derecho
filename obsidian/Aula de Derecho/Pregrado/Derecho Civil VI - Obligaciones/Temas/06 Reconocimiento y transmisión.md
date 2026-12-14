@@ -122,56 +122,237 @@ Concurrencia de cesionarios::El 1217 fue derogado por la Ley 28677: prevalece la
 
 Pacto de no cesión (1210)::Oponible al cesionario de buena fe solo si consta en el título o se prueba que lo conocía.
 
-## Test
+## Cuestionario (21 preguntas)
 > [!question] Pregunta 1
-> **La cesión de derechos requiere:**
-> a) Consentimiento del deudor
-> b) Forma escrita bajo nulidad
-> c) Escritura pública
-> d) Inscripción registral para su validez
+> **El reconocimiento de una obligación (art. 1205):**
+> a) Nova la obligación anterior
+> b) Extingue la obligación primitiva
+> c) Es declarativo: admite una obligación preexistente sin modificarla
+> d) Crea una nueva obligación
+> e) Confirma un acto anulable
 >
 > > [!success]- Ver respuesta
-> > **b)** Forma escrita bajo nulidad. 1206 (sin asentimiento del deudor) y 1207 (escrito ad solemnitatem).
+> > **c)** Es declarativo: admite una obligación preexistente sin modificarla. No es novación (1277) ni confirmación (230).
 
 > [!question] Pregunta 2
-> **El reconocimiento de la deuda por un codeudor solidario:**
-> a) Interrumpe la prescripción contra todos
-> b) No produce efecto respecto de los demás (1199)
-> c) Nova la obligación
-> d) Libera a los otros
+> **Si para constituir la obligación se exigió una forma, el reconocimiento entre vivos:**
+> a) Debe hacerse por testamento
+> b) Debe inscribirse
+> c) Puede hacerse en cualquier forma
+> d) Debe hacerse en esa misma forma
+> e) Debe hacerse por escritura pública siempre
 >
 > > [!success]- Ver respuesta
-> > **b)** No produce efecto respecto de los demás (1199). Lo que se propaga son los actos del acreedor (1196), no el reconocimiento.
+> > **d)** Debe hacerse en esa misma forma. Art. 1205.
 
 > [!question] Pregunta 3
-> **¿Puede cederse la herencia de un padre vivo?**
-> a) Sí, por escrito
-> b) No: solo la herencia ya causada (1209; 678 y 1405)
-> c) Sí, con su consentimiento
-> d) Solo a otro heredero
+> **¿Quién realiza el reconocimiento del art. 1205?**
+> a) El deudor
+> b) El juez
+> c) Cualquiera de las partes
+> d) Un tercero interesado
+> e) El acreedor
 >
 > > [!success]- Ver respuesta
-> > **b)** No: solo la herencia ya causada (1209; 678 y 1405). El pacto sobre herencia futura es nulo.
+> > **a)** El deudor. Es acto del deudor.
 
 > [!question] Pregunta 4
-> **El cedente vendió un crédito que ya había sido pagado. Responde por:**
-> a) Nada
-> b) La existencia del crédito (1212)
-> c) La solvencia del deudor
-> d) Solo si pactó garantía
+> **Efecto práctico principal del reconocimiento, además de la prueba:**
+> a) Extingue las garantías
+> b) Suspende la prescripción
+> c) Convierte la deuda en solidaria
+> d) Constituye en mora al deudor
+> e) Interrumpe la prescripción (art. 1996 inc. 1)
 >
 > > [!success]- Ver respuesta
-> > **b)** La existencia del crédito (1212). Nomen verum: garantiza existencia y exigibilidad, salvo pacto distinto.
+> > **e)** Interrumpe la prescripción (art. 1996 inc. 1). Art. 1996 inc. 1.
 
 > [!question] Pregunta 5
-> **La cesión interrumpe la prescripción del crédito:**
-> a) Sí
-> b) No
-> c) Solo si se notifica
-> d) Solo si el deudor acepta
+> **La cesión de derechos requiere el asentimiento del deudor cedido:**
+> a) Sí, si el crédito supera cierta cuantía
+> b) Sí, si hay garantías
+> c) Solo si la cesión es gratuita
+> d) Sí, siempre
+> e) No (art. 1206), salvo pacto de no cesión u obligación intuitu personae respecto del acreedor
 >
 > > [!success]- Ver respuesta
-> > **b)** No. El cambio de acreedor es irrelevante para la prescripción; sí la interrumpe el reconocimiento del deudor.
+> > **e)** No (art. 1206), salvo pacto de no cesión u obligación intuitu personae respecto del acreedor. Basta comunicársela para que le sea oponible.
+
+> [!question] Pregunta 6
+> **La forma de la cesión de derechos (art. 1207) es:**
+> a) Escrita, solo como prueba
+> b) Libre
+> c) Escrita, bajo sanción de nulidad
+> d) Escritura pública, bajo sanción de nulidad
+> e) Inscripción registral obligatoria
+>
+> > [!success]- Ver respuesta
+> > **c)** Escrita, bajo sanción de nulidad. Forma ad solemnitatem.
+
+> [!question] Pregunta 7
+> **¿Pueden cederse derechos litigiosos?**
+> a) Solo después de la sentencia
+> b) Solo con autorización del juez
+> c) No, nunca
+> d) Sí (art. 1208)
+> e) Solo si el deudor consiente
+>
+> > [!success]- Ver respuesta
+> > **d)** Sí (art. 1208). El cesionario asume las resultas del proceso.
+
+> [!question] Pregunta 8
+> **¿Puede cederse el derecho a una herencia futura?**
+> a) No: solo la herencia ya causada (art. 1209; 678 y 1405)
+> b) Sí, por escrito
+> c) Sí, si se inscribe
+> d) Sí, entre herederos forzosos
+> e) Sí, con consentimiento del causante
+>
+> > [!success]- Ver respuesta
+> > **a)** No: solo la herencia ya causada (art. 1209; 678 y 1405). El pacto sobre herencia futura es nulo.
+
+> [!question] Pregunta 9
+> **El pacto que prohíbe la cesión es oponible al cesionario de buena fe (art. 1210):**
+> a) Si consta en el instrumento constitutivo de la obligación o se prueba que el cesionario lo conocía
+> b) Solo si el deudor lo comunicó por carta notarial
+> c) Solo si se inscribió
+> d) Nunca
+> e) Siempre
+>
+> > [!success]- Ver respuesta
+> > **a)** Si consta en el instrumento constitutivo de la obligación o se prueba que el cesionario lo conocía. Protege la circulación del crédito.
+
+> [!question] Pregunta 10
+> **La cesión comprende (art. 1211):**
+> a) Solo las garantías personales
+> b) El capital y los intereses, sin garantías
+> c) Las garantías solo si el garante consiente
+> d) Solo el capital
+> e) Los privilegios, las garantías reales y personales y los accesorios, salvo pacto
+>
+> > [!success]- Ver respuesta
+> > **e)** Los privilegios, las garantías reales y personales y los accesorios, salvo pacto. La prenda en poder del cedente se entrega al cesionario.
+
+> [!question] Pregunta 11
+> **Salvo pacto, el cedente garantiza (art. 1212):**
+> a) La existencia, pero no la exigibilidad
+> b) Nada
+> c) La solvencia futura del deudor
+> d) La solvencia del deudor
+> e) La existencia y exigibilidad del derecho cedido
+>
+> > [!success]- Ver respuesta
+> > **e)** La existencia y exigibilidad del derecho cedido. Nomen verum.
+
+> [!question] Pregunta 12
+> **Si el cedente garantiza la solvencia del deudor (art. 1213), responde:**
+> a) Por el doble de lo recibido
+> b) Solo por los intereses
+> c) Por el valor nominal del crédito
+> d) Hasta lo recibido, más intereses y gastos de la cesión y de la ejecución, salvo pacto
+> e) Ilimitadamente
+>
+> > [!success]- Ver respuesta
+> > **d)** Hasta lo recibido, más intereses y gastos de la cesión y de la ejecución, salvo pacto. Nomen bonum, solo si se pacta.
+
+> [!question] Pregunta 13
+> **En la cesión por ministerio de la ley (art. 1214), el cedente:**
+> a) Responde de la existencia del derecho
+> b) No responde de la realidad del derecho ni de la solvencia del deudor
+> c) Responde de la solvencia
+> d) Responde de todo
+> e) Responde solo si actuó de mala fe
+>
+> > [!success]- Ver respuesta
+> > **b)** No responde de la realidad del derecho ni de la solvencia del deudor. Cesión legal inter vivos.
+
+> [!question] Pregunta 14
+> **La cesión produce efecto contra el deudor cedido (art. 1215):**
+> a) Desde que se firma el contrato de cesión
+> b) Desde que el cesionario la publica
+> c) Desde que este la acepta o le es comunicada fehacientemente
+> d) Desde que el deudor paga
+> e) Desde que se inscribe
+>
+> > [!success]- Ver respuesta
+> > **c)** Desde que este la acepta o le es comunicada fehacientemente. La aceptación no es requisito de validez.
+
+> [!question] Pregunta 15
+> **El deudor que, antes de la comunicación, paga al cedente (art. 1216):**
+> a) Queda liberado solo si el pago fue parcial
+> b) Queda liberado siempre
+> c) Queda liberado, salvo que el cesionario pruebe que el deudor conocía la cesión
+> d) Debe pagar dos veces
+> e) Nunca queda liberado
+>
+> > [!success]- Ver respuesta
+> > **c)** Queda liberado, salvo que el cesionario pruebe que el deudor conocía la cesión. Regla implícita: el pago de buena fe al cedente libera.
+
+> [!question] Pregunta 16
+> **Si un crédito se cede dos veces, hoy prevalece:**
+> a) La primera celebrada
+> b) La de mayor precio
+> c) La que elija el deudor
+> d) La cesión inscrita en el registro de garantías mobiliarias (SIGM), pues el art. 1217 fue derogado
+> e) La primera comunicada al deudor (art. 1217)
+>
+> > [!success]- Ver respuesta
+> > **d)** La cesión inscrita en el registro de garantías mobiliarias (SIGM), pues el art. 1217 fue derogado. Ley 28677 y D. Leg. 1400.
+
+> [!question] Pregunta 17
+> **¿La cesión interrumpe la prescripción del crédito?**
+> a) Sí, siempre
+> b) Sí, si el deudor la acepta
+> c) Sí, desde la comunicación al deudor
+> d) Solo si es gratuita
+> e) No: el cambio de acreedor es irrelevante para la prescripción
+>
+> > [!success]- Ver respuesta
+> > **e)** No: el cambio de acreedor es irrelevante para la prescripción. Sí la interrumpe el reconocimiento del deudor.
+
+> [!question] Pregunta 18
+> **¿Qué figura cambia de acreedor como efecto de un pago y limita el cobro a lo pagado?**
+> a) La cesión de derechos
+> b) La subrogación
+> c) La novación subjetiva activa
+> d) La delegación
+> e) El reconocimiento
+>
+> > [!success]- Ver respuesta
+> > **b)** La subrogación. La cesión puede ser especulativa; la subrogación no.
+
+> [!question] Pregunta 19
+> **¿Qué figura cambia de acreedor, extingue la obligación y requiere asentimiento del deudor?**
+> a) La consolidación
+> b) La cesión de derechos
+> c) La novación por cambio de acreedor (art. 1280)
+> d) La subrogación legal
+> e) El reconocimiento
+>
+> > [!success]- Ver respuesta
+> > **c)** La novación por cambio de acreedor (art. 1280). En la cesión la obligación no se extingue.
+
+> [!question] Pregunta 20
+> **Según el art. 1218, la obligación se transmite a los herederos:**
+> a) Salvo que sea inherente a la persona, lo prohíba la ley o se haya pactado en contrario
+> b) Solo si consta por escrito
+> c) Solo si es de dar
+> d) Siempre, sin excepción
+> e) Nunca
+>
+> > [!success]- Ver respuesta
+> > **a)** Salvo que sea inherente a la persona, lo prohíba la ley o se haya pactado en contrario. Transmisibilidad mortis causa.
+
+> [!question] Pregunta 21
+> **La acción subrogatoria u oblicua del art. 1219 inc. 4 permite al acreedor:**
+> a) Anular los actos del deudor
+> b) Ceder el crédito sin comunicación
+> c) Constituir en mora al tercero
+> d) Ejercer los derechos del deudor que este omite, salvo los inherentes a su persona
+> e) Cobrar directamente al tercero para sí, sin concurrencia
+>
+> > [!success]- Ver respuesta
+> > **d)** Ejercer los derechos del deudor que este omite, salvo los inherentes a su persona. Lo cobrado entra al patrimonio del deudor.
 
 
 ## Casos prácticos

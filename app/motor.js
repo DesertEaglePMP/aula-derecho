@@ -5,8 +5,10 @@ const {META,M,B,PLAN,REGLAS}=window.CURSO;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const BC=['var(--c0)','var(--c1)','var(--c2)'];
-const HUES=['#1d2bd8','#0d7680','#990f3d','#a3530a','#5b3cc4','#3d5a80'];
-const TABS=[['mapa','Mapa y ejemplo'],['flu','Flujo'],['fic','Fichas'],['tes','Test'],['cas','Casos']];
+const BF=['var(--f0)','var(--f1)','var(--f2)'];
+const setC=i=>{const r=document.documentElement.style;if(i==null){r.removeProperty('--bc');r.removeProperty('--bf')}else{r.setProperty('--bc',BC[i%3]);r.setProperty('--bf',BF[i%3])}};
+const HUES=['var(--h1)','var(--h2)','var(--h3)','var(--h4)','var(--h5)','var(--h6)'];
+const TABS=[['mapa','Mapa y ejemplo'],['flu','Flujo'],['fic','Fichas'],['tes','Cuestionario'],['cas','Casos'],['mat','PDF y diapositivas']];
 const byId=Object.fromEntries(M.map(m=>[m.id,m]));
 const KEY=META.slug==='obligaciones'?'oblig-v1':'derecho:'+META.slug;
 let S={f:{},q:{},fl:{}};
@@ -59,7 +61,7 @@ function speakMod(m){if(speaking){stopSpeak();return}
   speakLines(L.map(sayable));
 }
 
-const fk=(m,i)=>m.id+':'+i, qk=(m,i)=>m.id+':q'+i, ck=(m,i)=>m.id+':c'+i;
+const fk=(m,i)=>m.id+':'+i, qk=(m,i)=>m.id+':x'+i, ck=(m,i)=>m.id+':c'+i;
 function modStats(m){let fk1=0,qk1=0;
   m.fc.forEach((_,i)=>{const r=S.f[fk(m,i)];if(r&&r.k)fk1++});
   m.qz.forEach((_,i)=>{const r=S.q[qk(m,i)];if(r&&r.ok)qk1++});
@@ -70,19 +72,19 @@ function allItems(){const out=[];M.forEach(m=>{m.qz.forEach((q,i)=>out.push({m,k
 const failedQ=()=>allItems().filter(x=>{const r=S.q[x.k];return r&&!r.ok});
 function failedF(){const out=[];M.forEach(m=>m.fc.forEach((c,i)=>{const r=S.f[fk(m,i)];if(r&&!r.k)out.push({m,i,k:fk(m,i),c})}));return out}
 function daysLeft(){if(!META.examen)return null;const [y,mo,d]=META.examen.split('-').map(Number);const t=new Date(y,mo-1,d);const n=new Date();const a=new Date(n.getFullYear(),n.getMonth(),n.getDate());return Math.round((t-a)/864e5)}
-const topBar=(title,sub)=>`<div class="top"><div class="wrap"><button data-go="inicio" aria-label="Volver al inicio">←</button><h1>${esc(title)}<small>${esc(sub)}</small></h1></div></div>`;
+const topBar=(title,sub)=>`<div class="top"><div class="wrap"><button data-go="inicio" aria-label="Volver al inicio">←</button><h1>${esc(title)}<small>${esc(sub)}</small></h1>${themeBtn()}</div></div>`;
 function mindmap(m){return `<div class="mm"><div class="mmc">${esc(m.t)}</div><div class="mmg">${m.map.map((br,i)=>`<div class="mmb" style="--h:${HUES[i%HUES.length]}"><h4>${esc(br[0])}</h4><ul>${br[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div></div>`}
 function table(m){return m.tb?`<table class="stack"><thead><tr>${m.tb.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${m.tb.r.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}
 
 function home(){
-  document.documentElement.style.removeProperty('--bc');
+  setC(null);
   const st=M.map(modStats);const tot=Math.round(st.reduce((a,b)=>a+b.p,0)/M.length);
   const dl=daysLeft();const fq=failedQ().length+failedF().length;
   const next=M.find((m,i)=>st[i].p<80)||M[0];
   const dlTxt=dl==null?'':dl>1?`: faltan ${dl} días`:dl===1?': es mañana':dl===0?': es hoy':'';
   const di=PLAN.findIndex(d=>d.f&&d.f>=new Date().toISOString().slice(0,10));
   $('#app').innerHTML=`
-<header class="hero"><div class="wrap">
+<header class="hero"><div class="wrap">${themeBtn()}
 ${META.catalogo?`<a class="back" href="${esc(META.catalogo)}">← Todos los cursos</a>`:''}
 <h1>${esc(META.titulo)}</h1>
 <p>${esc(META.examenTxt||'')}${dlTxt}. ${esc(META.norma)}.</p>
@@ -95,7 +97,7 @@ ${META.catalogo?`<a class="back" href="${esc(META.catalogo)}">← Todos los curs
 </div></div></header>
 <main class="wrap">
 <section><h2>Temas</h2>
-${B.map((b,bi)=>`<div class="blk" style="--bc:${BC[bi%3]}"><h3>${esc(b.t)}<small>${esc(b.s)}</small></h3>
+${B.map((b,bi)=>`<div class="blk" style="--bc:${BC[bi%3]};--bf:${BF[bi%3]}"><h3>${esc(b.t)}<small>${esc(b.s)}</small></h3>
 ${M.map((m,i)=>m.b!==bi?'':`<div class="mod"><button class="modb" data-go="m-${m.id}"><span>${esc(m.t)}</span><b class="pc">${st[i].p}%</b><em>Arts. ${esc(m.a)} · ${st[i].fk}/${m.fc.length} fichas · ${st[i].qk}/${st[i].nq} preguntas</em><div class="pb"><i style="width:${st[i].p}%"></i></div></button>
 <div class="mt">${TABS.map(t=>`<button data-go="m-${m.id}-${t[0]}">${t[0]==='mapa'?'Mapa mental':t[1]}</button>`).join('')}</div></div>`).join('')}</div>`).join('')}
 </section>
@@ -112,7 +114,7 @@ ${PLAN.map((d,i)=>`<div class="day ${i===di?'now':''}"><b>${esc(d.d)}</b>${d.m.l
 let tab='mapa',flowPath=[],showTree=false;
 function modView(id){
   const m=byId[id];if(!m)return home();
-  document.documentElement.style.setProperty('--bc',BC[m.b%3]);
+  setC(m.b);
   $('#app').innerHTML=`${topBar(m.t,'Arts. '+m.a+' CC')}
 <main class="wrap">
 <div class="tabs" role="tablist">${TABS.map(t=>`<button role="tab" aria-selected="${tab===t[0]}" data-tab="${t[0]}">${t[1]}</button>`).join('')}</div>
@@ -132,6 +134,7 @@ ${m.ej?`<div class="ej"><h4>Ejemplo práctico</h4>${esc(m.ej)}</div>`:''}
   }else if(tab==='flu')renderFlow(m);
   else if(tab==='fic')startCards(m.fc.map((c,i)=>({m,i,k:fk(m,i),c})),p,()=>{tab='tes';renderPane(m);syncTabs()});
   else if(tab==='tes')startQuiz(m.qz.map((q,i)=>({m,k:qk(m,i),st:null,q:q[0],o:q[1],a:q[2],e:q[3]})),p,'Test');
+  else if(tab==='mat')renderMat(m);
   else if(tab==='cas')startQuiz((m.cs||[]).map((c,i)=>({m,k:ck(m,i),st:c[0],q:c[1],o:c[2],a:c[3],e:c[4]})),p,'Casos');
 }
 function syncTabs(){document.querySelectorAll('[role=tab][data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===tab))}
@@ -186,7 +189,7 @@ function startQuiz(items,p,label,shuffle){
     const x=list[i];
     if(!x.pm||(ans===null&&x.pmUsed)){x.pm=x.o.map((_,j)=>j).sort(()=>Math.random()-.5);x.pmUsed=false}
     const multi=list.some(d=>d.m!==x.m);
-    p.innerHTML=`<div class="q" style="--bc:${BC[x.m.b%3]}">
+    p.innerHTML=`<div class="q" style="--bc:${BC[x.m.b%3]};--bf:${BF[x.m.b%3]}">
 <div class="tag">${label} · ${i+1} de ${list.length}${multi?' · '+esc(x.m.t):''}</div>
 ${x.st?`<div class="st">${esc(x.st)}</div>`:''}
 <p class="qq">${esc(x.q)}</p>
@@ -200,10 +203,10 @@ ${ans!==null?`<div class="ex">${ans===x.a?'<b class="v">Correcto.</b>':`<b class
 }
 
 function mapasView(){
-  document.documentElement.style.removeProperty('--bc');
+  setC(null);
   $('#app').innerHTML=`${topBar('Esquemas del curso','Mapas mentales, cuadros y diagramas de flujo')}
 <main class="wrap"><div class="chips" style="margin:14px 0">${M.map(m=>`<button class="chip" data-jump="${m.id}">${esc(m.t)}</button>`).join('')}</div>
-${M.map(m=>`<div class="gal" id="g-${m.id}" style="--bc:${BC[m.b%3]}"><h2>${esc(m.t)}</h2><div class="tag" style="margin-bottom:10px">Arts. ${esc(m.a)} CC</div>
+${M.map(m=>`<div class="gal" id="g-${m.id}" style="--bc:${BC[m.b%3]};--bf:${BF[m.b%3]}"><h2>${esc(m.t)}</h2><div class="tag" style="margin-bottom:10px">Arts. ${esc(m.a)} CC</div>
 ${mindmap(m)}${table(m)}
 <details class="fx"><summary>Diagrama de flujo: ${esc(m.fl.t)}</summary><div class="tree">${tree(m.fl,m.fl.s,new Set())}</div></details>
 ${m.ej?`<details class="fx"><summary>Ejemplo práctico</summary><p>${esc(m.ej)}</p></details>`:''}
@@ -212,7 +215,7 @@ ${m.ej?`<details class="fx"><summary>Ejemplo práctico</summary><p>${esc(m.ej)}<
   document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>document.getElementById('g-'+b.dataset.jump).scrollIntoView({behavior:'smooth'}));
 }
 function fallosView(){
-  document.documentElement.style.setProperty('--bc','var(--c2)');
+  setC(2);
   const fq=failedQ(),ff=failedF();
   $('#app').innerHTML=`${topBar('Mis fallos',fq.length+' preguntas y '+ff.length+' fichas')}
 <main class="wrap"><div class="tabs" role="tablist"><button role="tab" data-ft="q" aria-selected="true">Preguntas (${fq.length})</button><button role="tab" data-ft="f" aria-selected="false">Fichas (${ff.length})</button></div><div id="pane"></div></main>`;
@@ -221,11 +224,47 @@ function fallosView(){
   document.querySelectorAll('[data-ft]').forEach(b=>b.onclick=()=>show(b.dataset.ft));show('q');
 }
 function simView(){
-  document.documentElement.style.setProperty('--bc','var(--c0)');
+  setC(0);
   const all=allItems().sort(()=>Math.random()-.5);
   const pick=[],per={};for(const x of all){if(pick.length>=20)break;if((per[x.m.id]||0)>=2)continue;per[x.m.id]=(per[x.m.id]||0)+1;pick.push(x)}
   $('#app').innerHTML=`${topBar('Simulacro mixto','20 preguntas de todos los temas')}<main class="wrap"><div id="pane"></div></main>`;
   startQuiz(pick,$('#pane'),'Simulacro',false);
+}
+
+
+/* Tema claro u oscuro, recordado en este dispositivo */
+const TK='derecho-tema';
+function curTheme(){const d=document.documentElement.dataset.theme;if(d==='dark'||d==='light')return d;return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+try{const t=localStorage.getItem(TK);if(t)document.documentElement.dataset.theme=t}catch(e){}
+const themeBtn=()=>`<button class="themeb" aria-label="Cambiar tema">${curTheme()==='dark'?'Modo claro':'Modo oscuro'}</button>`;
+function toggleTheme(){const t=curTheme()==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem(TK,t)}catch(e){}document.querySelectorAll('.themeb').forEach(b=>b.textContent=t==='dark'?'Modo claro':'Modo oscuro')}
+
+/* Materiales: PDFs y diapositivas de cada tema, y PDFs propios guardados en este dispositivo */
+function matUrl(f){const M2=META.mat||{};if(M2[f])return M2[f];return META.matBase?META.matBase+f:null}
+let idb=null;
+function openIdb(){return new Promise((res,rej)=>{if(idb)return res(idb);try{const r=indexedDB.open('derecho-pdfs',1);r.onupgradeneeded=()=>r.result.createObjectStore('f',{keyPath:'id',autoIncrement:true});r.onsuccess=()=>{idb=r.result;res(idb)};r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+async function idbAll(tema){const d=await openIdb();return new Promise((res,rej)=>{const out=[];const c=d.transaction('f').objectStore('f').openCursor();c.onsuccess=()=>{const k=c.result;if(k){if(k.value.tema===tema)out.push(k.value);k.continue()}else res(out)};c.onerror=()=>rej(c.error)})}
+async function idbPut(v){const d=await openIdb();return new Promise((res,rej)=>{const t=d.transaction('f','readwrite');t.objectStore('f').add(v);t.oncomplete=res;t.onerror=()=>rej(t.error)})}
+async function idbDel(id){const d=await openIdb();return new Promise((res,rej)=>{const t=d.transaction('f','readwrite');t.objectStore('f').delete(id);t.oncomplete=res;t.onerror=()=>rej(t.error)})}
+function renderMat(m){
+  const p=$('#pane');const n=String(M.indexOf(m)+1).padStart(2,'0');const base=n+'-'+m.id;
+  const items=[[base+'-diapositivas.pdf','Diapositivas Beamer (PDF)','Mapa mental, esquema, flujo, cuadro y ejemplo'],[base+'-resumen.pdf','Resumen para imprimir (PDF)','Con fichas y el cuestionario con solucionario'],[base+'-diapositivas.tex','Código LaTeX de las diapositivas','Para editarlas en Overleaf']];
+  const all=[['curso-completo-diapositivas.pdf','Todas las diapositivas del curso (PDF)'],['curso-completo-resumen.pdf','Resumen completo del curso (PDF)']];
+  const link=(f,t,s)=>{const u=matUrl(f);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<small>${esc(s||'')}</small></a>`:''};
+  const any=items.some(i=>matUrl(i[0]));
+  p.innerHTML=`<h2 style="font-size:22px;margin:16px 0 4px">Descargar</h2>
+${any?`<div class="mat">${items.map(i=>link(...i)).join('')}${all.map(i=>link(i[0],i[1],'Los 17 temas')).join('')}</div>`:'<p class="empty">Los archivos de este tema aún no están publicados.</p>'}
+<h2 style="font-size:22px;margin:22px 0 4px">Mis PDFs de este tema</h2>
+<p class="tag" style="font-size:14px">Se guardan solo en este dispositivo y puedes abrirlos sin conexión.</p>
+<div class="mat"><label>Subir un PDF<small>Toca para elegir</small><input type="file" id="pdfin" accept="application/pdf" multiple hidden></label></div>
+<ul class="mine" id="mine"><li class="tag">Cargando…</li></ul>`;
+  const list=async()=>{const ul=$('#mine');if(!ul)return;try{const fs=await idbAll(m.id);
+    ul.innerHTML=fs.length?fs.map(f=>`<li><span>${esc(f.name)} <small class="tag">${Math.round(f.blob.size/1024)} KB</small></span><span><button data-open="${f.id}">Abrir</button> <button data-del="${f.id}">Borrar</button></span></li>`).join(''):'<li class="tag">Aún no subiste PDFs a este tema.</li>';
+    ul.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{const f=fs.find(x=>x.id===+b.dataset.open);const u=URL.createObjectURL(f.blob);const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)});
+    ul.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{await idbDel(+b.dataset.del);list()});
+  }catch(e){ul.innerHTML='<li class="tag">Este navegador no permite guardar archivos aquí.</li>'}};
+  $('#pdfin').onchange=async e=>{for(const f of e.target.files){try{await idbPut({tema:m.id,name:f.name,blob:f,t:now()})}catch(err){}}list()};
+  list();
 }
 
 let cur=null;
@@ -239,6 +278,7 @@ function route(){
   window.scrollTo({top:0});
 }
 document.addEventListener('click',e=>{
+  if(e.target.closest('.themeb')){toggleTheme();return}
   const g=e.target.closest('[data-go]');if(g){const h=g.dataset.go;if(location.hash==='#'+h)route();else location.hash=h;return}
   const t=e.target.closest('[data-tab]');if(t){tab=t.dataset.tab;const m=byId[location.hash.slice(3).split('-')[0]];if(m){syncTabs();renderPane(m);window.scrollTo({top:0})}}
 });

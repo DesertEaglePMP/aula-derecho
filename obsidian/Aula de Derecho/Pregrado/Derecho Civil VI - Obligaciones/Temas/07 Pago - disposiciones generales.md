@@ -135,56 +135,248 @@ Lugar de pago (1238)::Domicilio del deudor, salvo pacto, ley, naturaleza o circu
 
 Gastos (1241)::Los del pago son del deudor. Los de celebración del contrato se dividen por mitades (1364).
 
-## Test
+## Cuestionario (22 preguntas)
 > [!question] Pregunta 1
-> **El principio de identidad del pago está en el artículo:**
-> a) 1220
-> b) 1132
-> c) 1221
-> d) 1234
+> **El art. 1220 consagra el principio de:**
+> a) Integridad del pago
+> b) Nominalismo
+> c) Oportunidad del pago
+> d) Buena fe en el pago
+> e) Identidad del pago
 >
 > > [!success]- Ver respuesta
-> > **b)** 1132. El 1220 recoge la integridad; la identidad está en el 1132.
+> > **a)** Integridad del pago. La identidad está en el art. 1132.
 
 > [!question] Pregunta 2
-> **Un tercero sin interés paga la deuda sin que el deudor lo sepa. ¿Qué puede cobrarle al deudor?**
-> a) Todo lo pagado con intereses
-> b) Aquello en que el pago le fue útil al deudor
-> c) Nada
-> d) Lo que diga el acreedor
+> **Salvo ley o pacto, el acreedor que recibe una oferta de pago parcial (art. 1221):**
+> a) Debe consignarla
+> b) Debe aceptarla y reclamar el saldo
+> c) Incurre en mora si la rechaza
+> d) Debe aceptarla si es más de la mitad
+> e) Puede rechazarla sin incurrir en mora
 >
 > > [!success]- Ver respuesta
-> > **b)** Aquello en que el pago le fue útil al deudor. Art. 1222.
+> > **e)** Puede rechazarla sin incurrir en mora. Si la deuda es en parte líquida y en parte ilíquida, puede exigir la líquida.
 
 > [!question] Pregunta 3
-> **El acreedor rechaza un pago parcial que el deudor le ofrece. ¿Incurre en mora?**
-> a) Sí, siempre
-> b) No: el rechazo es legítimo (1221)
-> c) Sí, si es más de la mitad
-> d) Solo si es dinero
+> **Si la deuda es en parte líquida y en parte ilíquida (art. 1221):**
+> a) El juez debe liquidar antes cualquier pago
+> b) Nada es exigible hasta liquidar todo
+> c) El acreedor puede exigir el pago de la parte líquida
+> d) El deudor puede imponer el pago de la parte líquida
+> e) La parte ilíquida se extingue
 >
 > > [!success]- Ver respuesta
-> > **b)** No: el rechazo es legítimo (1221). Salvo ley o pacto, nadie está obligado a recibir pagos parciales.
+> > **c)** El acreedor puede exigir el pago de la parte líquida. La excepción favorece al acreedor.
 
 > [!question] Pregunta 4
-> **El deudor entrega una letra de cambio por la deuda. La obligación original:**
-> a) Se extingue con la entrega
-> b) Se extingue cuando la letra se paga o se perjudica por culpa del acreedor (1233)
-> c) Queda novada
-> d) Se convierte en solidaria
+> **Un tercero sin interés paga sin asentimiento del deudor (art. 1222). Puede exigir al deudor:**
+> a) Todo lo pagado, subrogándose en las garantías
+> b) Aquello en que el pago le fue útil
+> c) La mitad de lo pagado
+> d) Todo lo pagado más intereses
+> e) Nada
 >
 > > [!success]- Ver respuesta
-> > **b)** Se extingue cuando la letra se paga o se perjudica por culpa del acreedor (1233). Regla pro solvendo; el pacto pro soluto es la excepción.
+> > **b)** Aquello en que el pago le fue útil. La utilidad se mide respecto del deudor.
 
 > [!question] Pregunta 5
-> **Sin plazo designado, el acreedor puede exigir el pago:**
-> a) A los 30 días siempre
-> b) Inmediatamente, como regla (1240)
-> c) Nunca sin juez
-> d) Al año
+> **Quien de buena fe recibió bienes consumibles o dinero de quien no podía pagar (art. 1223):**
+> a) Devuelve todo, sin intereses
+> b) Devuelve el doble
+> c) Devuelve todo con intereses
+> d) Solo devuelve lo que no hubiese consumido o gastado
+> e) No devuelve nada
 >
 > > [!success]- Ver respuesta
-> > **b)** Inmediatamente, como regla (1240). Excepciones: plazo judicial (182) y mutuo sin plazo (1656, 30 días).
+> > **d)** Solo devuelve lo que no hubiese consumido o gastado. Aptitud legal para pagar.
+
+> [!question] Pregunta 6
+> **El pago es válido (art. 1224) si se hace:**
+> a) A cualquier persona que exhiba el título
+> b) Al acreedor o al designado por el juez, la ley o el propio acreedor, salvo ratificación o aprovechamiento en otro caso
+> c) A quien designe el deudor
+> d) Al acreedor o a cualquier familiar suyo
+> e) Solo al acreedor en persona
+>
+> > [!success]- Ver respuesta
+> > **b)** Al acreedor o al designado por el juez, la ley o el propio acreedor, salvo ratificación o aprovechamiento en otro caso. Destinatario del pago.
+
+> [!question] Pregunta 7
+> **El pago al acreedor aparente (art. 1225) libera al deudor si:**
+> a) Se pagó ante notario
+> b) El verdadero acreedor lo ratifica después
+> c) Quien cobra estaba en posesión del derecho de cobrar y el deudor pagó de buena fe
+> d) Quien cobra exhibió un título falsificado
+> e) El deudor pagó, aunque supiera que no era el acreedor
+>
+> > [!success]- Ver respuesta
+> > **c)** Quien cobra estaba en posesión del derecho de cobrar y el deudor pagó de buena fe. Ejemplos: heredero aparente, cedente antes de la notificación.
+
+> [!question] Pregunta 8
+> **El portador de un recibo (art. 1226):**
+> a) Solo está autorizado si es familiar del acreedor
+> b) Está autorizado sin excepción
+> c) Solo puede cobrar intereses
+> d) Nunca está autorizado sin poder notarial
+> e) Se reputa autorizado para cobrar, salvo que las circunstancias se opongan
+>
+> > [!success]- Ver respuesta
+> > **e)** Se reputa autorizado para cobrar, salvo que las circunstancias se opongan. Presunción iuris tantum.
+
+> [!question] Pregunta 9
+> **El pago hecho a un incapaz sin asentimiento de su representante (art. 1227):**
+> a) Es nulo y no produce efecto alguno
+> b) Extingue la obligación si el incapaz es mayor de 16 años
+> c) Extingue la obligación siempre
+> d) No extingue la obligación, salvo en la parte que se pruebe útil al incapaz
+> e) Extingue la obligación si se pagó ante testigos
+>
+> > [!success]- Ver respuesta
+> > **d)** No extingue la obligación, salvo en la parte que se pruebe útil al incapaz. Leer con el D. Leg. 1384.
+
+> [!question] Pregunta 10
+> **El pago hecho después de la notificación judicial para no verificarlo (art. 1228):**
+> a) Extingue la obligación si se hizo de buena fe
+> b) Libera al deudor frente al embargante
+> c) Extingue la obligación si el acreedor lo recibe
+> d) No extingue la obligación
+> e) Es válido si es parcial
+>
+> > [!success]- Ver respuesta
+> > **d)** No extingue la obligación. Puede tener que pagar de nuevo.
+
+> [!question] Pregunta 11
+> **La prueba del pago corresponde (art. 1229) a:**
+> a) El acreedor
+> b) Quien pretende haberlo efectuado
+> c) El juez de oficio
+> d) Ambas partes por igual
+> e) Quien niega el pago
+>
+> > [!success]- Ver respuesta
+> > **b)** Quien pretende haberlo efectuado. Medio usual: el recibo; se admite cualquier medio.
+
+> [!question] Pregunta 12
+> **Si el acreedor no otorga recibo (art. 1230), el deudor:**
+> a) Queda liberado sin pagar
+> b) Debe pagar igual y probar por testigos
+> c) Puede retener el pago
+> d) Puede pagar solo la mitad
+> e) Debe consignar inmediatamente
+>
+> > [!success]- Ver respuesta
+> > **c)** Puede retener el pago. Derecho de retención.
+
+> [!question] Pregunta 13
+> **El recibo de la última cuota de una obligación periódica (art. 1231):**
+> a) Hace presumir el pago de las anteriores, salvo prueba en contrario
+> b) No dice nada sobre las anteriores
+> c) Extingue las anteriores aunque no se hayan pagado
+> d) Solo prueba el pago de esa cuota
+> e) Prueba de modo absoluto el pago de las anteriores
+>
+> > [!success]- Ver respuesta
+> > **a)** Hace presumir el pago de las anteriores, salvo prueba en contrario. Presunción iuris tantum.
+
+> [!question] Pregunta 14
+> **El recibo de pago del capital sin reserva de intereses (art. 1232):**
+> a) Obliga a pagar intereses dobles
+> b) Prueba que no se pactaron intereses
+> c) Extingue los intereses de pleno derecho
+> d) No produce presunción alguna
+> e) Hace presumir el pago de los intereses
+>
+> > [!success]- Ver respuesta
+> > **e)** Hace presumir el pago de los intereses. Presunción iuris tantum.
+
+> [!question] Pregunta 15
+> **La entrega de títulos valores que son órdenes o promesas de pago (art. 1233):**
+> a) Extingue la obligación primitiva si el título es aceptado
+> b) Extingue la obligación primitiva desde la entrega
+> c) Nova la obligación primitiva
+> d) Solo extingue la obligación primitiva cuando se pagan o se perjudican por culpa del acreedor, salvo pacto
+> e) Suspende para siempre la acción causal
+>
+> > [!success]- Ver respuesta
+> > **d)** Solo extingue la obligación primitiva cuando se pagan o se perjudican por culpa del acreedor, salvo pacto. Regla pro solvendo.
+
+> [!question] Pregunta 16
+> **Una deuda en moneda nacional, por el principio nominalista (art. 1234):**
+> a) No puede pagarse en moneda distinta ni en cantidad diferente al monto nominal pactado
+> b) Se paga ajustada a la inflación
+> c) Se paga en dólares si el deudor quiere
+> d) Se paga al valor del día del pago
+> e) Se reajusta según el índice del BCRP automáticamente
+>
+> > [!success]- Ver respuesta
+> > **a)** No puede pagarse en moneda distinta ni en cantidad diferente al monto nominal pactado. Las partes pueden pactar reajustes (1235).
+
+> [!question] Pregunta 17
+> **Cuando debe restituirse el valor de una prestación (art. 1236), se calcula:**
+> a) Al día de la sentencia
+> b) Al día en que nació la obligación
+> c) Al día del pago, salvo ley o pacto distinto
+> d) Al día de la demanda
+> e) Al día de la mora
+>
+> > [!success]- Ver respuesta
+> > **c)** Al día del pago, salvo ley o pacto distinto. Deudas de valor (Ley 26598).
+
+> [!question] Pregunta 18
+> **Una deuda en dólares, sin pacto expreso de pago en esa moneda, puede pagarse (art. 1237):**
+> a) En moneda nacional al tipo de cambio de venta del día y lugar del vencimiento
+> b) En moneda nacional al tipo de cambio de venta del día de la celebración
+> c) En moneda nacional al tipo de cambio que elija el deudor
+> d) En moneda nacional al tipo de cambio de compra del día del pago
+> e) Solo en dólares
+>
+> > [!success]- Ver respuesta
+> > **a)** En moneda nacional al tipo de cambio de venta del día y lugar del vencimiento. Si hay retraso, el acreedor elige la fecha del tipo de cambio.
+
+> [!question] Pregunta 19
+> **Salvo estipulación, ley, naturaleza o circunstancias, el pago se hace (art. 1238):**
+> a) Donde elija el acreedor
+> b) En el lugar de celebración del contrato
+> c) En el juzgado
+> d) En el domicilio del deudor
+> e) En el domicilio del acreedor
+>
+> > [!success]- Ver respuesta
+> > **d)** En el domicilio del deudor. Si hay varios lugares designados, elige el acreedor.
+
+> [!question] Pregunta 20
+> **Si el deudor cambia el domicilio que era el lugar de pago (art. 1239):**
+> a) La obligación se vuelve exigible en el domicilio del acreedor
+> b) El pago debe hacerse en el nuevo
+> c) El pago debe hacerse en el primero
+> d) El acreedor debe ir al nuevo, a costa del deudor
+> e) El acreedor puede exigir el pago en el primero o en el nuevo
+>
+> > [!success]- Ver respuesta
+> > **e)** El acreedor puede exigir el pago en el primero o en el nuevo. Concordar con el art. 40.
+
+> [!question] Pregunta 21
+> **Los gastos que ocasione el pago (art. 1241) son de cuenta de:**
+> a) El acreedor
+> b) Ambos por mitades
+> c) El deudor
+> d) Quien elija el juez
+> e) Quien los genere
+>
+> > [!success]- Ver respuesta
+> > **c)** El deudor. Los de celebración del contrato se dividen por mitades (1364).
+
+> [!question] Pregunta 22
+> **Sin plazo designado, el acreedor puede exigir el pago (art. 1240):**
+> a) A los 30 días siempre
+> b) Solo tras fijación judicial
+> c) Inmediatamente después de contraída la obligación, salvo excepciones como el plazo judicial del 182 o el mutuo (1656)
+> d) A los 10 días de intimar
+> e) Al año
+>
+> > [!success]- Ver respuesta
+> > **c)** Inmediatamente después de contraída la obligación, salvo excepciones como el plazo judicial del 182 o el mutuo (1656). En el mutuo sin plazo, a los 30 días de la entrega.
 
 
 ## Casos prácticos

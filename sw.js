@@ -1,5 +1,5 @@
 /* Guarda la app para usarla sin conexión. Sube la versión al cambiar archivos. */
-const V='aula-derecho-v1';
+const V='aula-derecho-v2';
 const CORE=['./','index.html','catalogo.js','app/estilos.css','app/motor.js','manifest.webmanifest','icon.svg','cursos/obligaciones/','cursos/obligaciones/index.html','cursos/obligaciones/curso.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

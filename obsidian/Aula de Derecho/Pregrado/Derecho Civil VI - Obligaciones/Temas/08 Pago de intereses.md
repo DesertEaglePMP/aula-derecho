@@ -105,46 +105,226 @@ Anatocismo (1249-1250)::No puede pactarse al contraer la obligación, salvo cuen
 
 Ley 31143::Extendió los topes del BCRP a ciertos créditos del sistema financiero (consumo, bajo monto, mypes).
 
-## Test
+## Cuestionario (20 preguntas)
 > [!question] Pregunta 1
-> **Préstamo de S/ 10,000 al 2 % mensual compensatorio, sin moratorio pactado. Tras la mora corre:**
-> a) Nada
-> b) El interés legal
-> c) El 2 % como interés por la mora
-> d) El doble
+> **El interés es compensatorio cuando (art. 1242):**
+> a) Se capitaliza
+> b) Lo fija el BCRP como tasa legal
+> c) Constituye la contraprestación por el uso del dinero o de cualquier otro bien
+> d) Indemniza la mora en el pago
+> e) Se pacta después de contraída la obligación
 >
 > > [!success]- Ver respuesta
-> > **c)** El 2 % como interés por la mora. Art. 1246.
+> > **c)** Constituye la contraprestación por el uso del dinero o de cualquier otro bien. El moratorio indemniza la mora.
 
 > [!question] Pregunta 2
-> **Un préstamo pacta capitalizar intereses desde la firma, entre particulares. Esa cláusula:**
-> a) Es válida
-> b) Es nula, pero el préstamo y los intereses simples subsisten
-> c) Anula todo el préstamo
-> d) Es válida si es por escrito
+> **La tasa máxima del interés convencional compensatorio y moratorio la fija (art. 1243):**
+> a) El Poder Ejecutivo por decreto
+> b) Las partes libremente
+> c) La SBS
+> d) El Banco Central de Reserva del Perú
+> e) El juez en cada caso
 >
 > > [!success]- Ver respuesta
-> > **b)** Es nula, pero el préstamo y los intereses simples subsisten. Art. 1249: nulidad parcial de la cláusula.
+> > **d)** El Banco Central de Reserva del Perú. Desde la Ley 31143 también para ciertos créditos del sistema financiero.
 
 > [!question] Pregunta 3
-> **¿Cuándo es válido pactar capitalización de intereses entre particulares?**
-> a) Nunca
-> b) Al firmar, por escrito
-> c) Después de contraída la obligación, por escrito, con un año o más de intereses atrasados
-> d) Con escritura pública
+> **Si se cobra un interés que excede la tasa máxima (art. 1243):**
+> a) Todo el pacto de intereses es nulo
+> b) El exceso se devuelve, a voluntad del acreedor
+> c) El exceso queda como pago indebido prescrito
+> d) El exceso se devuelve o se imputa al capital, a voluntad del deudor
+> e) El contrato entero es nulo
 >
 > > [!success]- Ver respuesta
-> > **c)** Después de contraída la obligación, por escrito, con un año o más de intereses atrasados. Art. 1250.
+> > **d)** El exceso se devuelve o se imputa al capital, a voluntad del deudor. Nulidad parcial.
 
 > [!question] Pregunta 4
-> **El interés moratorio en deudas de dinero exige probar el daño:**
-> a) Sí
-> b) No (1324)
-> c) Solo si es legal
-> d) Solo en dólares
+> **La tasa del interés legal la fija (art. 1244):**
+> a) El Indecopi
+> b) El BCRP
+> c) La SBS
+> d) El juez
+> e) El Congreso
 >
 > > [!success]- Ver respuesta
-> > **b)** No (1324). Se debe desde la mora sin prueba; solo el daño ulterior pactado se prueba.
+> > **b)** El BCRP. TIPMN y TIPMEX.
+
+> [!question] Pregunta 5
+> **Si debe pagarse interés pero no se fijó la tasa (art. 1245):**
+> a) Lo fija el juez
+> b) No se paga interés
+> c) Se paga el promedio del mercado
+> d) Se paga la tasa máxima convencional
+> e) Se paga el interés legal
+>
+> > [!success]- Ver respuesta
+> > **e)** Se paga el interés legal. No crea intereses donde no se pactaron.
+
+> [!question] Pregunta 6
+> **Si no se pactó interés moratorio (art. 1246), por la mora se debe:**
+> a) Nada
+> b) El doble del compensatorio
+> c) La tasa máxima convencional
+> d) Solo el interés legal
+> e) El interés compensatorio pactado y, en su defecto, el legal
+>
+> > [!success]- Ver respuesta
+> > **e)** El interés compensatorio pactado y, en su defecto, el legal. Concordar con el 1324.
+
+> [!question] Pregunta 7
+> **En las obligaciones no pecuniarias, el interés se calcula (art. 1247):**
+> a) Sobre el valor fijado por el acreedor
+> b) Sobre el valor al día de la demanda
+> c) Sobre el valor al día de celebración
+> d) Sobre el valor de los bienes en la plaza donde deba pagarse, al día siguiente del vencimiento
+> e) No hay intereses en esas obligaciones
+>
+> > [!success]- Ver respuesta
+> > **d)** Sobre el valor de los bienes en la plaza donde deba pagarse, al día siguiente del vencimiento. O por peritos si el bien pereció.
+
+> [!question] Pregunta 8
+> **Si la obligación consiste en títulos valores, el interés (art. 1248):**
+> a) Es igual a la renta que devenguen o, a falta de ella, al interés legal
+> b) Es siempre el legal
+> c) Es el máximo convencional
+> d) Lo fija la bolsa
+> e) No se debe
+>
+> > [!success]- Ver respuesta
+> > **a)** Es igual a la renta que devenguen o, a falta de ella, al interés legal. Cotización de cierre.
+
+> [!question] Pregunta 9
+> **El pacto de capitalización de intereses al momento de contraer la obligación (art. 1249):**
+> a) Está prohibido, salvo en cuentas mercantiles, bancarias o similares
+> b) Es válido si consta por escrito
+> c) Está prohibido sin excepción
+> d) Es válido si no supera la tasa máxima
+> e) Es válido entre comerciantes
+>
+> > [!success]- Ver respuesta
+> > **a)** Está prohibido, salvo en cuentas mercantiles, bancarias o similares. Norma de orden público.
+
+> [!question] Pregunta 10
+> **Es válido el convenio de capitalización de intereses (art. 1250) si:**
+> a) Se celebra por escritura pública en cualquier momento
+> b) Lo autoriza el juez
+> c) Se celebra por escrito después de contraída la obligación y hay no menos de un año de atraso en el pago de intereses
+> d) Se celebra por escrito al contraer la obligación
+> e) Se celebra verbalmente con seis meses de atraso
+>
+> > [!success]- Ver respuesta
+> > **c)** Se celebra por escrito después de contraída la obligación y hay no menos de un año de atraso en el pago de intereses. Solo alcanza a intereses ya devengados.
+
+> [!question] Pregunta 11
+> **Una cláusula de anatocismo nula en un préstamo entre particulares:**
+> a) Solo anula esa cláusula; el préstamo y los intereses simples subsisten
+> b) Anula los intereses, pero no el capital
+> c) Convierte la deuda en sin intereses
+> d) Obliga a devolver el doble
+> e) Anula todo el préstamo
+>
+> > [!success]- Ver respuesta
+> > **a)** Solo anula esa cláusula; el préstamo y los intereses simples subsisten. Nulidad parcial.
+
+> [!question] Pregunta 12
+> **¿Exige probar el daño el interés moratorio legal en una deuda de dinero?**
+> a) Solo si hay cláusula penal
+> b) Sí, si supera la tasa legal
+> c) Sí, siempre
+> d) Solo si el acreedor es comerciante
+> e) No: se devenga desde la mora sin prueba del daño (art. 1324)
+>
+> > [!success]- Ver respuesta
+> > **e)** No: se devenga desde la mora sin prueba del daño (art. 1324). Solo el daño ulterior pactado se prueba.
+
+> [!question] Pregunta 13
+> **«Tasa de interés legal» e «intereses legales» son:**
+> a) Conceptos distintos: la primera la fija el BCRP; los segundos los impone la ley en ciertos supuestos
+> b) Sinónimos
+> c) La misma tasa con distinto plazo
+> d) Ambos fijados por el juez
+> e) Ambos pactados por las partes
+>
+> > [!success]- Ver respuesta
+> > **a)** Conceptos distintos: la primera la fija el BCRP; los segundos los impone la ley en ciertos supuestos. Error frecuente.
+
+> [!question] Pregunta 14
+> **Préstamo al 2 % mensual compensatorio, sin moratorio pactado. Tras la mora:**
+> a) Corre solo el interés legal
+> b) Corre el 4 % mensual
+> c) Sigue corriendo el 2 % como interés por la mora
+> d) Corre la tasa máxima del BCRP
+> e) No corre interés alguno
+>
+> > [!success]- Ver respuesta
+> > **c)** Sigue corriendo el 2 % como interés por la mora. Art. 1246.
+
+> [!question] Pregunta 15
+> **La Ley 31143 (2021):**
+> a) Derogó el art. 1243
+> b) Fijó la tasa legal en 2 % anual
+> c) Facultó al BCRP a fijar topes para créditos de consumo, de bajo monto y a mypes del sistema financiero
+> d) Permitió el anatocismo entre particulares
+> e) Prohibió los intereses moratorios
+>
+> > [!success]- Ver respuesta
+> > **c)** Facultó al BCRP a fijar topes para créditos de consumo, de bajo monto y a mypes del sistema financiero. Circular 0008-2021-BCRP.
+
+> [!question] Pregunta 16
+> **¿Puede el acreedor elegir entre devolver o imputar al capital el exceso de intereses?**
+> a) Sí, si el deudor está en mora
+> b) No: la elección corresponde al deudor (art. 1243)
+> c) Sí, si el pacto lo dice
+> d) La decide el juez
+> e) Sí, siempre
+>
+> > [!success]- Ver respuesta
+> > **b)** No: la elección corresponde al deudor (art. 1243). Protege al deudor.
+
+> [!question] Pregunta 17
+> **El interés moratorio pactado que supera la tasa máxima:**
+> a) Se reduce a la mitad
+> b) Se convierte en cláusula penal
+> c) Vale íntegramente
+> d) Vale hasta el tope y el exceso se devuelve o imputa al capital
+> e) Es nulo y se sustituye por cero
+>
+> > [!success]- Ver respuesta
+> > **d)** Vale hasta el tope y el exceso se devuelve o imputa al capital. Art. 1243 cubre compensatorio y moratorio.
+
+> [!question] Pregunta 18
+> **El art. 1245 aplicado a una deuda dineraria sin pacto de intereses significa que:**
+> a) Se debe interés legal desde el nacimiento de la deuda
+> b) El juez fija el interés
+> c) Se debe la tasa máxima
+> d) No se debe interés ni siquiera por la mora
+> e) No hay interés compensatorio; solo habrá interés legal por la mora (1324)
+>
+> > [!success]- Ver respuesta
+> > **e)** No hay interés compensatorio; solo habrá interés legal por la mora (1324). El 1245 solo suple la tasa de un interés pactado sin tasa.
+
+> [!question] Pregunta 19
+> **Las cuentas mercantiles y bancarias, respecto del anatocismo:**
+> a) Están sujetas a la misma prohibición
+> b) Requieren autorización judicial
+> c) Son la excepción que permite pactarlo al contraer la obligación
+> d) Requieren un año de atraso
+> e) Solo pueden capitalizar intereses moratorios
+>
+> > [!success]- Ver respuesta
+> > **c)** Son la excepción que permite pactarlo al contraer la obligación. Art. 1249.
+
+> [!question] Pregunta 20
+> **El interés compensatorio pactado en dólares sin tasa fijada se paga:**
+> a) A la tasa que elija el acreedor
+> b) Al interés legal en moneda extranjera fijado por el BCRP
+> c) Al interés legal en moneda nacional
+> d) A la tasa máxima en soles
+> e) A cero
+>
+> > [!success]- Ver respuesta
+> > **b)** Al interés legal en moneda extranjera fijado por el BCRP. Arts. 1244 y 1245; el BCRP fija tasas en ambas monedas.
 
 
 ## Casos prácticos

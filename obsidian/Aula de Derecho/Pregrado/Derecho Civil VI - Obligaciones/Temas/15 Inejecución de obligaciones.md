@@ -124,46 +124,237 @@ Imposibilidad temporal (1316)::No responde por el retardo mientras dure; se exti
 
 Causalidad contractual (1321)::Consecuencias inmediatas y directas, frente a la causalidad adecuada del 1985 extracontractual.
 
-## Test
+## Cuestionario (21 preguntas)
 > [!question] Pregunta 1
-> **Una empresa de transporte pierde un equipaje por descuido común. Responde por:**
-> a) Todo daño, incluido el moral
-> b) El daño previsible al contraer (culpa leve)
-> c) Nada
-> d) Solo el flete
+> **Según el art. 1314, quien actúa con la diligencia ordinaria requerida:**
+> a) No es imputable por la inejecución, ni por el cumplimiento parcial, tardío o defectuoso
+> b) Responde si no prueba caso fortuito
+> c) Responde solo por los daños previsibles
+> d) Responde solo por culpa leve
+> e) Responde en todo caso
 >
 > > [!success]- Ver respuesta
-> > **b)** El daño previsible al contraer (culpa leve). Culpa leve presumida (1329) y límite del 1321.
+> > **a)** No es imputable por la inejecución, ni por el cumplimiento parcial, tardío o defectuoso. Sistema subjetivo.
 
 > [!question] Pregunta 2
-> **Una cláusula exonera al deudor de responder por culpa inexcusable. Es:**
-> a) Válida
-> b) Nula (1328)
-> c) Anulable
-> d) Válida si es por escrito
+> **El caso fortuito o fuerza mayor (art. 1315) es la causa no imputable consistente en un evento:**
+> a) Ordinario pero irresistible
+> b) Extraordinario o imprevisible
+> c) Imprevisible o irresistible
+> d) Extraordinario, imprevisible e irresistible
+> e) Previsible pero inevitable
 >
 > > [!success]- Ver respuesta
-> > **b)** Nula (1328). El 1328 declara nula toda estipulación que excluya o limite la responsabilidad por dolo o culpa inexcusable.
+> > **d)** Extraordinario, imprevisible e irresistible. Los tres requisitos son concurrentes.
 
 > [!question] Pregunta 3
-> **Un préstamo en 12 cuotas: el deudor deja de pagar la 3.ª, la 6.ª y la 9.ª. El acreedor:**
-> a) Solo cobra esas cuotas
-> b) Puede exigir el saldo (1323)
-> c) Debe esperar al final
-> d) Debe resolver
+> **Si la causa no imputable es temporal (art. 1316):**
+> a) La obligación se extingue de inmediato
+> b) El deudor responde por el retardo
+> c) El deudor no es responsable por el retardo mientras ella perdure
+> d) Se suspende la obligación para siempre
+> e) El acreedor debe resolver
 >
 > > [!success]- Ver respuesta
-> > **b)** Puede exigir el saldo (1323). Más de dos cuotas, sucesivas o no.
+> > **c)** El deudor no es responsable por el retardo mientras ella perdure. Se extingue si persiste hasta que el acreedor pierde justificadamente el interés.
 
 > [!question] Pregunta 4
-> **El acreedor pudo evitar parte del daño con diligencia ordinaria y no lo hizo. Esa parte:**
-> a) Se indemniza
-> b) No se indemniza (1327)
-> c) Se indemniza al doble
-> d) Se presume culpa del deudor
+> **El deudor no responde de los daños por causas no imputables (art. 1317):**
+> a) Salvo culpa leve
+> b) Salvo que lo disponga la ley o el título de la obligación
+> c) En ningún caso
+> d) Salvo que sea una deuda de dinero
+> e) Salvo que el acreedor pruebe el daño
 >
 > > [!success]- Ver respuesta
-> > **b)** No se indemniza (1327). Salvo pacto en contrario.
+> > **b)** Salvo que lo disponga la ley o el título de la obligación. Puede pactarse asumir el caso fortuito.
+
+> [!question] Pregunta 5
+> **Procede con dolo (art. 1318) quien:**
+> a) Omite la diligencia ordinaria
+> b) Deliberadamente no ejecuta la obligación
+> c) No ejecuta por caso fortuito
+> d) Ejecuta tarde por error
+> e) No ejecuta por negligencia grave
+>
+> > [!success]- Ver respuesta
+> > **b)** Deliberadamente no ejecuta la obligación. Dolo civil.
+
+> [!question] Pregunta 6
+> **Incurre en culpa inexcusable (art. 1319) quien:**
+> a) No la ejecuta por hecho de tercero
+> b) La ejecuta con un leve retraso
+> c) Omite la diligencia ordinaria
+> d) Deliberadamente no la ejecuta
+> e) Por negligencia grave no ejecuta la obligación
+>
+> > [!success]- Ver respuesta
+> > **e)** Por negligencia grave no ejecuta la obligación. Se equipara al dolo en efectos.
+
+> [!question] Pregunta 7
+> **Actúa con culpa leve (art. 1320) quien:**
+> a) Actúa con negligencia grave
+> b) Actúa deliberadamente
+> c) Actúa por caso fortuito
+> d) Omite la diligencia ordinaria exigida por la naturaleza de la obligación y que corresponda a las circunstancias de las personas, del tiempo y del lugar
+> e) Omite la diligencia extraordinaria
+>
+> > [!success]- Ver respuesta
+> > **d)** Omite la diligencia ordinaria exigida por la naturaleza de la obligación y que corresponda a las circunstancias de las personas, del tiempo y del lugar. Definición legal.
+
+> [!question] Pregunta 8
+> **Si la inejecución obedece a culpa leve (art. 1321), el resarcimiento se limita a:**
+> a) Todo daño inmediato y directo
+> b) El daño moral únicamente
+> c) El daño que podía preverse al tiempo en que la obligación fue contraída
+> d) El daño previsible al tiempo del incumplimiento
+> e) La mitad del daño probado
+>
+> > [!success]- Ver respuesta
+> > **c)** El daño que podía preverse al tiempo en que la obligación fue contraída. Con dolo o culpa inexcusable se indemniza todo daño directo.
+
+> [!question] Pregunta 9
+> **El resarcimiento del art. 1321 comprende:**
+> a) El daño emergente, el lucro cesante y todo daño indirecto
+> b) El daño emergente y el lucro cesante en cuanto sean consecuencia inmediata y directa de la inejecución
+> c) Solo el daño emergente
+> d) Todo daño, aunque sea mediato
+> e) Solo el lucro cesante
+>
+> > [!success]- Ver respuesta
+> > **b)** El daño emergente y el lucro cesante en cuanto sean consecuencia inmediata y directa de la inejecución. Causalidad contractual.
+
+> [!question] Pregunta 10
+> **El daño moral en la responsabilidad contractual (art. 1322):**
+> a) Solo procede si se pactó
+> b) Es resarcible cuando se hubiera irrogado
+> c) Solo procede en obligaciones de hacer
+> d) No es resarcible
+> e) Solo procede con dolo
+>
+> > [!success]- Ver respuesta
+> > **b)** Es resarcible cuando se hubiera irrogado. Valoración equitativa si no se prueba el monto (1332).
+
+> [!question] Pregunta 11
+> **En una obligación pagadera por cuotas, el acreedor puede exigir el saldo (art. 1323) cuando el deudor incumple:**
+> a) La mitad de las cuotas
+> b) Tres cuotas sucesivas, exclusivamente
+> c) Una cuota
+> d) Más de dos cuotas, sucesivas o no
+> e) Dos cuotas sucesivas
+>
+> > [!success]- Ver respuesta
+> > **d)** Más de dos cuotas, sucesivas o no. Salvo pacto en contrario.
+
+> [!question] Pregunta 12
+> **Las obligaciones de dar sumas de dinero devengan, desde la mora (art. 1324):**
+> a) La tasa máxima convencional
+> b) El interés legal, si se prueba el daño
+> c) Ningún interés si no se pactó
+> d) El doble del interés legal
+> e) El interés legal, sin necesidad de probar daño
+>
+> > [!success]- Ver respuesta
+> > **e)** El interés legal, sin necesidad de probar daño. Si antes se debían intereses mayores, continúan.
+
+> [!question] Pregunta 13
+> **El deudor que se vale de terceros para cumplir (art. 1325):**
+> a) Responde solo si el acreedor los conocía
+> b) Responde solo si los eligió mal
+> c) No responde por ellos
+> d) Responde solo por su dolo
+> e) Responde por los hechos dolosos o culposos de estos, salvo pacto en contrario
+>
+> > [!success]- Ver respuesta
+> > **e)** Responde por los hechos dolosos o culposos de estos, salvo pacto en contrario. Responsabilidad por auxiliares.
+
+> [!question] Pregunta 14
+> **Si el hecho doloso o culposo del acreedor concurrió a ocasionar el daño (art. 1326):**
+> a) El resarcimiento se reduce según su gravedad y la importancia de sus consecuencias
+> b) El acreedor pierde todo derecho
+> c) El deudor queda liberado totalmente
+> d) El resarcimiento se duplica
+> e) No influye
+>
+> > [!success]- Ver respuesta
+> > **a)** El resarcimiento se reduce según su gravedad y la importancia de sus consecuencias. Concausa.
+
+> [!question] Pregunta 15
+> **El resarcimiento por daños que el acreedor habría podido evitar con diligencia ordinaria (art. 1327):**
+> a) No procede, salvo pacto en contrario
+> b) Procede si el daño es moral
+> c) Procede a la mitad
+> d) Procede siempre
+> e) Procede si el deudor actuó con culpa leve
+>
+> > [!success]- Ver respuesta
+> > **a)** No procede, salvo pacto en contrario. Deber de mitigar.
+
+> [!question] Pregunta 16
+> **Es nula la estipulación que excluya o limite la responsabilidad (art. 1328) por:**
+> a) Hecho del acreedor
+> b) Culpa leve del deudor
+> c) Cualquier causa
+> d) Dolo o culpa inexcusable del deudor o de los terceros de quien se valga
+> e) Caso fortuito
+>
+> > [!success]- Ver respuesta
+> > **d)** Dolo o culpa inexcusable del deudor o de los terceros de quien se valga. También el pacto anticipado de liberación por normas de orden público.
+
+> [!question] Pregunta 17
+> **Se presume que la inejecución obedece a (art. 1329):**
+> a) Culpa inexcusable
+> b) Hecho del acreedor
+> c) Caso fortuito
+> d) Culpa leve del deudor
+> e) Dolo del deudor
+>
+> > [!success]- Ver respuesta
+> > **d)** Culpa leve del deudor. Inversión de la carga de la prueba.
+
+> [!question] Pregunta 18
+> **La prueba del dolo o de la culpa inexcusable corresponde (art. 1330) a:**
+> a) Nadie, se presumen
+> b) El juez de oficio
+> c) El deudor
+> d) Ambas partes
+> e) El perjudicado por la inejecución
+>
+> > [!success]- Ver respuesta
+> > **e)** El perjudicado por la inejecución. También la prueba de los daños y su cuantía (1331).
+
+> [!question] Pregunta 19
+> **Si el resarcimiento no puede probarse en su monto preciso (art. 1332):**
+> a) Se fija en el valor de la prestación
+> b) Lo fija un perito obligatoriamente
+> c) No hay resarcimiento
+> d) Se fija en el interés legal
+> e) El juez lo fija con valoración equitativa
+>
+> > [!success]- Ver respuesta
+> > **e)** El juez lo fija con valoración equitativa. Valoración equitativa.
+
+> [!question] Pregunta 20
+> **Una lluvia estacional que impide entregar a tiempo:**
+> a) No califica como caso fortuito porque es previsible
+> b) Libera al deudor sin más
+> c) Es fuerza mayor siempre
+> d) Es caso fortuito siempre
+> e) Convierte la obligación en natural
+>
+> > [!success]- Ver respuesta
+> > **a)** No califica como caso fortuito porque es previsible. Faltan los requisitos del 1315.
+
+> [!question] Pregunta 21
+> **La causalidad del art. 1321 (contractual) se diferencia de la del art. 1985 (extracontractual) en que:**
+> a) Ambos adoptan la causalidad adecuada
+> b) El 1985 exige consecuencias inmediatas y directas
+> c) El 1321 adopta la equivalencia de condiciones
+> d) El 1321 exige consecuencias inmediatas y directas; el 1985 adopta la causalidad adecuada
+> e) Ninguno regula la causalidad
+>
+> > [!success]- Ver respuesta
+> > **d)** El 1321 exige consecuencias inmediatas y directas; el 1985 adopta la causalidad adecuada. Crítica a la dualidad de regímenes.
 
 
 ## Casos prácticos

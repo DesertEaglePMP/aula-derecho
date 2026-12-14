@@ -127,66 +127,248 @@ Facultativa: si cae la accesoria (1170)::Se convierte en obligación simple.
 
 Duda entre alternativa y facultativa (1171)::Se presume facultativa. Favorece al deudor; la doctrina critica la regla.
 
-## Test
+## Cuestionario (22 preguntas)
 > [!question] Pregunta 1
-> **En la duda entre alternativa y facultativa, el Código presume que es:**
-> a) Alternativa
-> b) Facultativa
-> c) Conjuntiva
-> d) Simple
+> **El principio que recoge el art. 1161 para las obligaciones alternativas es:**
+> a) Pluralidad de pago: el deudor cumple todas las prestaciones
+> b) Unidad de pago: el deudor cumple por completo una sola de las prestaciones
+> c) Identidad: el deudor cumple solo la principal
+> d) Integridad: el deudor cumple todas, pero en cuotas
+> e) Concentración automática en la prestación de mayor valor
 >
 > > [!success]- Ver respuesta
-> > **b)** Facultativa. Art. 1171.
+> > **b)** Unidad de pago: el deudor cumple por completo una sola de las prestaciones. Varias prestaciones in obligatione, una sola in solutione.
 
 > [!question] Pregunta 2
-> **El deudor debía el auto A o el auto B, eligiendo él. El A se incendia sin culpa. ¿Qué debe?**
-> a) Nada, se extingue
-> b) El auto B: la obligación se concentra
-> c) El valor del A
-> d) Elige el acreedor
+> **Si nada se pactó, la elección en la obligación alternativa corresponde:**
+> a) A quien primero la comunique
+> b) Al deudor
+> c) A un tercero designado por el juez
+> d) Al acreedor
+> e) Al juez
 >
 > > [!success]- Ver respuesta
-> > **b)** El auto B: la obligación se concentra. Queda una sola posible: obligación simple (1165 y 1167).
+> > **b)** Al deudor. Art. 1162.
 
 > [!question] Pregunta 3
-> **Debe un televisor, pudiendo liberarse con una consola. El televisor se destruye por caso fortuito. ¿El acreedor puede exigir la consola?**
-> a) Sí, la accesoria subsiste
-> b) No: la obligación facultativa se extingue
-> c) Sí, con daños
-> d) Solo si lo pactó
+> **El art. 1162 remite, para el plazo de la elección, al art.:**
+> a) 1240
+> b) 1143
+> c) 1163
+> d) 1144
+> e) 1161
 >
 > > [!success]- Ver respuesta
-> > **b)** No: la obligación facultativa se extingue. Art. 1169: cae la principal, se extingue la obligación.
+> > **d)** 1144. No remite al 1143 (calidad media), sino al 1144.
 
 > [!question] Pregunta 4
-> **Si todas las prestaciones alternativas se pierden por culpa del deudor que elegía, indemniza:**
-> a) La más valiosa
-> b) La que elija el acreedor
-> c) La última que se hizo imposible
-> d) El promedio
+> **La elección mediante la ejecución de una de las prestaciones es válida:**
+> a) Solo cuando elige un tercero
+> b) Solo cuando elige el acreedor
+> c) Solo con autorización judicial
+> d) Solo cuando la elección corresponde al deudor
+> e) Siempre, cualquiera sea quien elija
 >
 > > [!success]- Ver respuesta
-> > **c)** La última que se hizo imposible. Art. 1165.1. Si elegía el acreedor, la que este señale (1166.1).
+> > **d)** Solo cuando la elección corresponde al deudor. Si elige el acreedor o un tercero, el deudor no puede adelantarse ejecutando.
 
 > [!question] Pregunta 5
-> **¿Puede el deudor pagar mitad de una prestación y mitad de otra?**
-> a) Sí, si suman lo mismo
-> b) No (1161 y 1162)
-> c) Sí, con acuerdo tácito
-> d) Solo en prestaciones periódicas
+> **Una vez efectuada y comunicada, la elección:**
+> a) Es irrevocable
+> b) Puede revocarse si la otra parte no la aceptó
+> c) Es revocable solo por el acreedor
+> d) Es revocable hasta el pago
+> e) Puede revocarse dentro de 5 días
 >
 > > [!success]- Ver respuesta
-> > **b)** No (1161 y 1162). Se cumple una sola, por completo.
+> > **a)** Es irrevocable. Art. 1163.
 
 > [!question] Pregunta 6
-> **La elección por ejecución de la prestación vale...**
-> a) Siempre
-> b) Solo cuando elige el deudor
-> c) Solo cuando elige el acreedor
-> d) Solo con un tercero
+> **En prestaciones periódicas, la elección hecha para un período (art. 1164):**
+> a) Se presume revocada al vencer el período
+> b) Debe renovarse en cada período
+> c) Obliga para los siguientes solo si lo acepta el acreedor
+> d) Solo vale para ese período
+> e) Obliga para los siguientes, salvo que otra cosa resulte de la ley, del título o de las circunstancias
 >
 > > [!success]- Ver respuesta
-> > **b)** Solo cuando elige el deudor. Si elige el acreedor o un tercero, el deudor no puede adelantarse ejecutando (1163).
+> > **e)** Obliga para los siguientes, salvo que otra cosa resulte de la ley, del título o de las circunstancias. Invierte la regla del Código de 1936.
+
+> [!question] Pregunta 7
+> **Eligiendo el deudor, TODAS las prestaciones se vuelven imposibles por su culpa. El deudor:**
+> a) Indemniza por la que elija el acreedor
+> b) Indemniza por el promedio de todas
+> c) Devuelve la contraprestación e indemniza por la última prestación que se hizo imposible
+> d) Indemniza por la prestación de mayor valor
+> e) Queda liberado sin indemnizar
+>
+> > [!success]- Ver respuesta
+> > **c)** Devuelve la contraprestación e indemniza por la última prestación que se hizo imposible. Art. 1165.1.
+
+> [!question] Pregunta 8
+> **Eligiendo el acreedor, TODAS las prestaciones se vuelven imposibles por culpa del deudor. Se indemniza:**
+> a) La de mayor valor, siempre
+> b) La última que se hizo imposible
+> c) La primera que se hizo imposible
+> d) La prestación que señale el acreedor
+> e) La de menor valor
+>
+> > [!success]- Ver respuesta
+> > **d)** La prestación que señale el acreedor. Art. 1166.1.
+
+> [!question] Pregunta 9
+> **Eligiendo el deudor, ALGUNAS prestaciones se vuelven imposibles. El deudor:**
+> a) Indemniza la perdida y cumple otra
+> b) Pierde el derecho de elegir, que pasa al acreedor
+> c) Debe cumplir la de mayor valor entre las subsistentes
+> d) Elige entre las subsistentes
+> e) Queda liberado
+>
+> > [!success]- Ver respuesta
+> > **d)** Elige entre las subsistentes. Art. 1165.2.
+
+> [!question] Pregunta 10
+> **Eligiendo el acreedor, una prestación se vuelve imposible por culpa del deudor. El acreedor puede:**
+> a) Elegir entre las subsistentes o resolver la obligación
+> b) Solo elegir entre las subsistentes
+> c) Exigir todas las subsistentes
+> d) Exigir la prestación perdida en especie
+> e) Solo resolver la obligación
+>
+> > [!success]- Ver respuesta
+> > **a)** Elegir entre las subsistentes o resolver la obligación. Art. 1166.2; puede resolver solo porque hubo culpa del deudor.
+
+> [!question] Pregunta 11
+> **Todas las prestaciones alternativas se vuelven imposibles sin culpa de las partes:**
+> a) La obligación se extingue
+> b) La obligación se vuelve facultativa
+> c) El acreedor elige cuál indemnizar
+> d) El deudor debe el valor de la más barata
+> e) La obligación se concentra en la última
+>
+> > [!success]- Ver respuesta
+> > **a)** La obligación se extingue. Arts. 1165.3 y 1166.4.
+
+> [!question] Pregunta 12
+> **Todas las prestaciones alternativas, salvo una, son nulas o imposibles sin culpa. La obligación:**
+> a) Se convierte en conjuntiva
+> b) Se vuelve facultativa
+> c) Sigue siendo alternativa
+> d) Se extingue
+> e) Se considera simple
+>
+> > [!success]- Ver respuesta
+> > **e)** Se considera simple. Art. 1167: concentración anormal.
+
+> [!question] Pregunta 13
+> **La concentración «normal» de una obligación alternativa se produce por:**
+> a) La imposibilidad de las demás prestaciones
+> b) La nulidad de las demás
+> c) La mora del deudor
+> d) La elección
+> e) Una sentencia judicial
+>
+> > [!success]- Ver respuesta
+> > **d)** La elección. La «anormal» es la del 1167.
+
+> [!question] Pregunta 14
+> **La obligación facultativa se determina (art. 1168) por:**
+> a) Ambas prestaciones por igual
+> b) La prestación principal
+> c) La prestación accesoria
+> d) La de mayor valor
+> e) La elección del acreedor
+>
+> > [!success]- Ver respuesta
+> > **b)** La prestación principal. Una in obligatione, otra in facultate solutionis.
+
+> [!question] Pregunta 15
+> **En la facultativa, la prestación principal se vuelve imposible por causa no imputable. El acreedor:**
+> a) Puede exigir la accesoria
+> b) No puede exigir nada: la obligación se extingue aunque la accesoria sea posible
+> c) Puede elegir entre la accesoria y el valor de la principal
+> d) Puede exigir la accesoria más daños
+> e) Puede exigir el valor de la principal
+>
+> > [!success]- Ver respuesta
+> > **b)** No puede exigir nada: la obligación se extingue aunque la accesoria sea posible. Art. 1169.
+
+> [!question] Pregunta 16
+> **En la facultativa, la prestación accesoria se vuelve imposible. La obligación:**
+> a) Se extingue
+> b) Se convierte en simple
+> c) Se vuelve conjuntiva
+> d) Queda en suspenso
+> e) Se vuelve alternativa
+>
+> > [!success]- Ver respuesta
+> > **b)** Se convierte en simple. Art. 1170.
+
+> [!question] Pregunta 17
+> **Si la prestación principal de una facultativa se pierde por culpa del deudor:**
+> a) Se vuelve simple respecto de la accesoria
+> b) El acreedor elige entre la accesoria y daños
+> c) La obligación se extingue y el deudor responde por daños
+> d) El deudor queda liberado sin responsabilidad
+> e) El deudor debe cumplir con la accesoria
+>
+> > [!success]- Ver respuesta
+> > **c)** La obligación se extingue y el deudor responde por daños. Error frecuente: el acreedor nunca puede exigir la accesoria.
+
+> [!question] Pregunta 18
+> **En caso de duda sobre si la obligación es alternativa o facultativa:**
+> a) Se presume conjuntiva
+> b) Decide el juez libremente
+> c) Se presume alternativa
+> d) Se presume la más favorable al acreedor
+> e) Se presume facultativa
+>
+> > [!success]- Ver respuesta
+> > **e)** Se presume facultativa. Art. 1171; Osterling y Castillo critican que favorece solo al deudor.
+
+> [!question] Pregunta 19
+> **¿Quién puede exigir la prestación accesoria en una obligación facultativa?**
+> a) El acreedor, previo requerimiento
+> b) Nadie: es solo una facultad de pago del deudor
+> c) El acreedor, si la principal es más costosa
+> d) El acreedor, si el deudor está en mora
+> e) Cualquiera de las partes
+>
+> > [!success]- Ver respuesta
+> > **b)** Nadie: es solo una facultad de pago del deudor. In facultate solutionis.
+
+> [!question] Pregunta 20
+> **Una obligación conjuntiva:**
+> a) Se cumple con una de las prestaciones, a elección del deudor
+> b) Exige cumplir todas las prestaciones; no está regulada expresamente en el Código
+> c) Está regulada en los arts. 1161 a 1167
+> d) Se extingue si una prestación se vuelve imposible sin culpa
+> e) Se presume en caso de duda
+>
+> > [!success]- Ver respuesta
+> > **b)** Exige cumplir todas las prestaciones; no está regulada expresamente en el Código. Si una se vuelve imposible sin culpa, subsisten las demás.
+
+> [!question] Pregunta 21
+> **¿Puede quien elige cumplir parte de una prestación y parte de otra?**
+> a) Sí, si elige un tercero
+> b) Sí, si el valor total es el mismo
+> c) No, el art. 1162 lo prohíbe
+> d) Sí, si lo acepta el acreedor tácitamente
+> e) Sí, en prestaciones periódicas
+>
+> > [!success]- Ver respuesta
+> > **c)** No, el art. 1162 lo prohíbe. Unidad de pago.
+
+> [!question] Pregunta 22
+> **Diferencia esencial entre obligación facultativa y dación en pago:**
+> a) No hay diferencia
+> b) La facultativa es de dar y la dación de hacer
+> c) En la facultativa la opción de pagar con otra prestación existe desde el origen; en la dación hace falta un acuerdo posterior
+> d) En la dación la opción existe desde el origen; en la facultativa hace falta acuerdo posterior
+> e) Ambas requieren el acuerdo del acreedor al pagar
+>
+> > [!success]- Ver respuesta
+> > **c)** En la facultativa la opción de pagar con otra prestación existe desde el origen; en la dación hace falta un acuerdo posterior. Ver arts. 1168 y 1265.
 
 
 ## Casos prácticos

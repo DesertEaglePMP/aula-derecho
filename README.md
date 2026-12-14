@@ -15,11 +15,14 @@ app/
 cursos/
   obligaciones/
     index.html             Página del curso
-    curso.js               Contenido del curso (fuente de verdad)
+    curso.js               Contenido del curso (fuente de verdad): 17 temas, 350 preguntas de 5 alternativas
+    materiales/            PDFs por tema: diapositivas Beamer, resumen imprimible y su código .tex
 obsidian/Aula de Derecho/  Bóveda de Obsidian generada (también se importa en Notion)
 tools/
   obsidian.js              Genera la bóveda desde curso.js
   build-artifact.js        Genera una sola página HTML del curso (dist/)
+  diagramas.js             Dibuja los mapas mentales y flujos en PNG (Mermaid + Playwright)
+  latex.js                 Genera las diapositivas Beamer y los resúmenes PDF (pdflatex)
 manifest.webmanifest, sw.js, icon.*   App instalable y uso sin conexión
 ```
 
@@ -37,6 +40,16 @@ Settings → Pages → Source: *Deploy from a branch* → rama `main`, carpeta `
 La web queda en `https://<usuario>.github.io/<repositorio>/`. En el celular, ábrela y usa «Agregar a la pantalla de inicio» para tenerla como app.
 
 GitHub Pages es gratis en repositorios públicos; en uno privado requiere un plan de pago.
+
+## Regenerar PDFs y diapositivas
+
+Requisitos: Node, `npm i mermaid playwright` y TeX Live con `beamer`, `tcolorbox`, `babel-spanish` y `poppler-utils`.
+
+```
+node tools/diagramas.js obligaciones     # build/obligaciones/img/*.png
+node tools/latex.js obligaciones         # cursos/obligaciones/materiales/*.pdf
+node tools/latex.js obligaciones mora    # solo un tema
+```
 
 ## Obsidian y Notion
 
