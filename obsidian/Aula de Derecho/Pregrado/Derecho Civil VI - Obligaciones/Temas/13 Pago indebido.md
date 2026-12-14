@@ -30,7 +30,8 @@ mindmap
       Si vendió a tercero de buena fe: devuelve el precio o cede la acción · 1272
     Accipiens de mala fe
       Debe interés legal o frutos desde el pago; responde por pérdida por cualquier causa · 1269
-      Si enajena a tercero de mala fe: restitución e indemnización solidaria · 1270
+      Si enajena a tercero de mala fe: restitución del bien y, de ambos, indemnización solidaria · 1270
+      Si enajena a título oneroso a tercero de buena fe: devuelve el valor del bien más la indemnización · 1270
     Límites
       Prescribe a los 5 años del pago · 1274
       No se repite: deuda prescrita, deberes morales o de solidaridad social, fin inmoral o ilícito · 1275
@@ -52,7 +53,8 @@ mindmap
   - Si vendió a tercero de buena fe: devuelve el precio o cede la acción (1272)
 - **Accipiens de mala fe**
   - Debe interés legal o frutos desde el pago; responde por pérdida por cualquier causa (1269)
-  - Si enajena a tercero de mala fe: restitución e indemnización solidaria (1270)
+  - Si enajena a tercero de mala fe: restitución del bien y, de ambos, indemnización solidaria (1270)
+  - Si enajena a título oneroso a tercero de buena fe: devuelve el valor del bien más la indemnización (1270)
 - **Límites**
   - Prescribe a los 5 años del pago (1274)
   - No se repite: deuda prescrita, deberes morales o de solidaridad social, fin inmoral o ilícito (1275)
@@ -68,7 +70,7 @@ flowchart TD
   r2(["No hay repetición.<br><b>Art. 1275</b>"])
   r3(["El que recibió queda exento de<br>restituir; el que pagó solo se dirige<br>contra el verdadero deudor.<br><b>Art. 1268</b>"])
   r4(["Restituye lo recibido con frutos o<br>intereses; responde por pérdida solo<br>en lo que se enriqueció. El error se<br>presume.<br><b>Art. 1267, 1271, 1273</b>"])
-  r5(["Restituye con interés legal o frutos<br>desde el pago y responde por pérdida o<br>deterioro por cualquier causa.<br><b>Art. 1269, 1270</b>"])
+  r5(["Restituye con interés legal o frutos<br>desde el pago y responde por pérdida o<br>deterioro por cualquier causa. Si<br>enajenó: a tercero de mala fe,<br>restitución y ambos indemnizan<br>solidariamente; a tercero de buena fe<br>a título oneroso, devuelve el valor<br>más la indemnización.<br><b>Art. 1269, 1270</b>"])
   r6(["Falta el error, requisito del pago<br>indebido: no hay repetición. Quien<br>recibió puede alegar liberalidad u<br>otra causa justificada.<br><b>Art. 1267, 1273</b>"])
   a -->|"Sí"| r1
   a -->|"No"| b

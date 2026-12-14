@@ -17,7 +17,7 @@ estado: por-estudiar
 mindmap
   root((Otros medios extintivos))
     Novación · 1277-1287
-      Sustituye una obligación por otra: animus novandi expreso o incompatibilidad · 1277
+      Sustituye una obligación por otra: la voluntad de novar se manifiesta indubitablemente en la nueva obligación, o la anterior es incompatible con la nueva · 1277
       Objetiva: cambia la prestación o el título · 1278
       No nova: emitir o renovar títulos valores, cambiar plazo, lugar u otro accesorio · 1279
       Subjetiva: cambio de acreedor con asentimiento del deudor · 1280; delegación con asentimiento del acreedor · 1281; expromisión sin asentimiento del deudor · 1282
@@ -47,7 +47,7 @@ mindmap
 
 ## Esquema
 - **Novación (1277-1287)**
-  - Sustituye una obligación por otra: animus novandi expreso o incompatibilidad (1277)
+  - Sustituye una obligación por otra: la voluntad de novar se manifiesta indubitablemente en la nueva obligación, o la anterior es incompatible con la nueva (1277)
   - Objetiva: cambia la prestación o el título (1278)
   - No nova: emitir o renovar títulos valores, cambiar plazo, lugar u otro accesorio (1279)
   - Subjetiva: cambio de acreedor con asentimiento del deudor (1280); delegación con asentimiento del acreedor (1281); expromisión sin asentimiento del deudor (1282)

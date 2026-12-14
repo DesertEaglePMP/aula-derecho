@@ -30,7 +30,7 @@ mindmap
       Cualquier acreedor exige el todo a cualquier deudor · 1176
       El deudor paga a todos juntos o a uno que garantice el reembolso · 1176
       Pasa a los herederos · 1177
-      Consolidación o novación con uno no extingue para los demás · 1178, 1179
+      Consolidación, novación, compensación, condonación o transacción con uno no extingue para los demás; el acreedor solo cobra reembolsando o garantizando el valor de la parte de ese codeudor · 1178, 1179
     Incumplimiento · 1180
       Se resuelve en indemnizar
       Cada deudor debe el íntegro, salvo el que estuvo dispuesto a cumplir: solo su porción
@@ -52,7 +52,7 @@ mindmap
   - Cualquier acreedor exige el todo a cualquier deudor (1176)
   - El deudor paga a todos juntos o a uno que garantice el reembolso (1176)
   - Pasa a los herederos (1177)
-  - Consolidación o novación con uno no extingue para los demás (1178, 1179)
+  - Consolidación, novación, compensación, condonación o transacción con uno no extingue para los demás; el acreedor solo cobra reembolsando o garantizando el valor de la parte de ese codeudor (1178, 1179)
 - **Incumplimiento (1180)**
   - Se resuelve en indemnizar
   - Cada deudor debe el íntegro, salvo el que estuvo dispuesto a cumplir: solo su porción

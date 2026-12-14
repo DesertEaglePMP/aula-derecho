@@ -91,7 +91,7 @@ flowchart TD
 
 ## Ejemplo práctico
 > [!example]
-> Un proveedor debe entregar 500 cajas de panetones el 1 de diciembre, sin pacto de mora automática. El 3 la tienda lo intima por carta notarial: desde ese día hay mora (1333). Si el 20 un incendio fortuito destruye las cajas, el proveedor responde (1336). Si entrega el 30, la tienda puede rechazarlas por inútiles y pedir daños compensatorios (1337).
+> Un proveedor debe entregar 500 cajas de panetones el 1 de diciembre, sin pacto de mora automática. El 3 la tienda lo intima por carta notarial: desde ese día hay mora (1333). Si el 20 un incendio fortuito destruye las cajas, el proveedor responde, salvo que pruebe que se habrían quemado igual de haber entregado a tiempo (1336). Si entrega el 30, la tienda puede rechazarlas por inútiles y pedir daños compensatorios (1337).
 
 ## Fichas de recuerdo activo
 #flashcards/obligaciones/mora
@@ -338,12 +338,12 @@ Dinero de monto judicial (1334)::La mora corre desde la citación con la demanda
 >
 > **¿Responde el proveedor?**
 > a) No, fue caso fortuito
-> b) Sí: estaba en mora desde el 3 y asume el riesgo (1336)
+> b) Sí: estaba en mora desde el 3 y asume el riesgo, salvo que pruebe que las cajas se habrían perdido igual (1336)
 > c) Solo si hubo culpa
 > d) No, porque no hubo pacto
 >
 > > [!success]- Ver respuesta
-> > **b)** Sí: estaba en mora desde el 3 y asume el riesgo (1336). Además, si entregara el 30, la tienda podría rechazar por inutilidad y pedir daños (1337).
+> > **b)** Sí: estaba en mora desde el 3 y asume el riesgo, salvo que pruebe que las cajas se habrían perdido igual (1336). Además, si entregara el 30, la tienda podría rechazar por inutilidad y pedir daños (1337).
 
 > [!question] Caso 2
 > Una orquesta contratada para una boda el 20 de diciembre no llega. No hubo intimación.
